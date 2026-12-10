@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 
-type Passage = { n: number; title: string; heading: string; url: string; publisher: string }
+type Passage = { n: number; title: string; heading: string; url: string; publisher: string; system?: string; snippet?: string }
 type Turn = { role: 'you' | 'car'; text: string; passages?: Passage[]; mode?: string; ms?: number }
 
 const SUGGEST = [
@@ -35,7 +35,9 @@ export default function Chat({ open, onClose, system }: { open: boolean; onClose
       const d = await r.json()
       setTurns((t) => [...t, { role: 'car', text: d.answer, passages: d.passages, mode: d.mode, ms: d.ms }])
     } catch {
-      setTurns((t) => [...t, { role: 'car', text: 'The answer service is not running. Start it with: python3 server/rag.py' }])
+      setTurns((t) => [...t, { role: 'car', text: import.meta.env.DEV
+        ? 'The answer service is not running. Start it with: npm run api'
+        : 'The answer service is unavailable right now. Please try again in a moment.' }])
     } finally {
       setBusy(false)
     }
