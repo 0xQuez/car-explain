@@ -219,7 +219,7 @@ function Hotspot({ system, bounds, active, onSelect }: {
     () => [(fx - 0.5) * bounds.w, fy * bounds.h, (fz - 0.5) * bounds.l], [fx, fy, fz, bounds])
   return (
     <group position={pos}>
-      <Pin active={active} hover={hover} label={(system as any).short ?? system.name}
+      <Pin active={active} hover={hover} label={system.short}
         onOver={() => setHover(true)} onOut={() => setHover(false)} onClick={onSelect} />
     </group>
   )
@@ -247,7 +247,7 @@ function FanChild({ system, bounds, centre, open, active, onSelect }: {
 
   return (
     <group ref={g}>
-      <Pin active={active} hover={hover || open} label={(system as any).short ?? system.name} size={1}
+      <Pin active={active} hover={hover || open} label={system.short} size={1}
         onOver={() => setHover(true)} onOut={() => setHover(false)} onClick={onSelect} />
     </group>
   )
