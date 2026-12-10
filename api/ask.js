@@ -24,7 +24,7 @@ function score(qt, text, weight) {
   return hit * weight
 }
 
-function collect(question) {
+function collect(question, systemId) {
   const qt = tokens(question)
   const rows = []
   for (const sys of kb.systems || []) {
@@ -38,17 +38,27 @@ function collect(question) {
     }
   }
   rows.sort((a, b) => b.s - a.s)
-  const best = rows[0]
-  if (!best || best.s === 0) return []
+  const known = (kb.systems || []).some((sys) => sys.id === systemId)
+  /* Same rule as server/rag.py: when the chat is focused on a system, its passages come first. */
+  const scored = rows.filter((r) => r.s > 0)
+  const ranked = known
+    ? [...scored.filter((r) => r.system === systemId), ...scored.filter((r) => r.system !== systemId)]
+    : scored
+  if (!ranked.length && known) {
+    const overview = rows.find((r) => r.kind === 'system' && r.system === systemId)
+    return overview ? [overview] : []
+  }
+  const best = ranked[0]
+  if (!best) return []
   const out = []
   if (best.kind === 'part') {
     const sys = rows.find((r) => r.kind === 'system' && r.system === best.system)
     if (sys) out.push(sys)
   }
   out.push(best)
-  for (const r of rows) {
+  for (const r of ranked) {
     if (out.length >= 3) break
-    if (!out.includes(r) && r.s > 0) out.push(r)
+    if (!out.includes(r)) out.push(r)
   }
   return out
 }
@@ -105,7 +115,8 @@ module.exports = async function handler(req, res) {
     res.status(400).json({ error: 'question required' })
     return
   }
-  const found = collect(question)
+  const systemId = typeof (body && body.system) === 'string' ? body.system : ''
+  const found = collect(question, systemId)
   if (!found.length) {
     res.status(200).json({ answer: 'No part in the library matches that question.', mode: 'none', ms: Date.now() - t0, passages: [] })
     return
@@ -113,9 +124,11 @@ module.exports = async function handler(req, res) {
   const passages = found.map((p, i) => ({
     n: i + 1,
     title: p.title,
-    snippet: String(p.text).slice(0, 900),
+    heading: '',
     url: (p.sources[0] && p.sources[0].url) || '',
-    host: (p.sources[0] && p.sources[0].host) || '',
+    publisher: (p.sources[0] && p.sources[0].host) || '',
+    system: p.system,
+    snippet: String(p.text).slice(0, 900),
   }))
   try {
     const out = await compose(question, found)
