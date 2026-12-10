@@ -13,12 +13,6 @@ class Boundary extends Component<{ children: ReactNode }, { err: string | null }
   }
 }
 
-const SHORT: Record<string, string> = {
-  'fuel-system': 'Fuel & Air', cooling: 'Cooling', transmission: 'Transmission',
-  drivetrain: 'Drivetrain', suspension: 'Suspension', 'body-safety': 'Body & Safety',
-  'wheels-tires': 'Wheels & Tyres', electrical: 'Electrical',
-}
-
 export default function App() {
   const [active, setActive] = useState<string | null>(null)
   const [mode, setMode] = useState<'showroom' | 'cockpit'>('showroom')
@@ -73,7 +67,7 @@ export default function App() {
         {kb.systems.map((s) => (
           <button key={s.id} className="chip" aria-pressed={active === s.id}
             onClick={() => open(active === s.id ? null : s.id)}>
-            {SHORT[s.id] ?? s.name}
+            {s.short}
           </button>
         ))}
       </nav>
