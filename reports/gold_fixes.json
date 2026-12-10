@@ -1,0 +1,42 @@
+[
+ {
+  "id": "alternator-failure",
+  "old": "The vehicle operates on battery power alone until the battery is drained.",
+  "new": "The alternator charges the battery and powers the vehicle's electrical loads while the engine runs."
+ },
+ {
+  "id": "crumple-zone-failure",
+  "old": "More crash energy is transferred to the passenger compartment and occupants.",
+  "new": "Crumple zones absorb crash energy and reduce the energy and forces transferred to the passenger compartment and occupants."
+ },
+ {
+  "id": "crumple-zone-failure",
+  "old": "Occupant deceleration forces and structural intrusion can increase.",
+  "new": "Crumple zones reduce occupant deceleration forces and structural intrusion by absorbing crash energy through controlled deformation."
+ },
+ {
+  "id": "ecu-failure",
+  "old": "The check engine light typically illuminates when the ECU fails.",
+  "new": "The check engine light is typically turned on by the ECU when it detects an engine or emissions fault, not when the ECU itself fails."
+ },
+ {
+  "id": "fuel-system-overview",
+  "old": "Fuel is sprayed in by injectors, one per cylinder, timed to the moment the intake valve opens.",
+  "new": "Fuel is sprayed by injectors, typically one per cylinder, with injection timing depending on the system and not necessarily at intake valve opening."
+ },
+ {
+  "id": "fuel-tank-role",
+  "old": "It supplies fuel to the fuel pump and injectors.",
+  "new": "The fuel tank stores fuel and supplies it to the fuel pump, which delivers it to the injectors."
+ },
+ {
+  "id": "lsd-role",
+  "old": "An open differential sends torque to the wheel with less resistance, unlike a limited-slip unit.",
+  "new": "A limited-slip differential transfers torque toward the wheel with more traction when one wheel slips, while an open differential applies approximately equal torque to both driven wheels."
+ },
+ {
+  "id": "oil-filter-failure",
+  "old": "External leakage or bypass can cause oil pressure loss and severe engine damage.",
+  "new": "External leakage can cause oil pressure loss and severe engine damage, but a filter bypass valve opens to maintain oil flow when the filter is clogged."
+ }
+]

@@ -1,0 +1,2246 @@
+{
+  "generated_for": "Generic front-engine, front-wheel-drive internal-combustion sedan (2020 Toyota Corolla class)",
+  "totals": {
+    "documents": 560,
+    "articles": 529,
+    "diagrams": 31,
+    "words": 1816704,
+    "chunks": 8032,
+    "avg_chunk_chars": 1163,
+    "duplicate_chunks": 315
+  },
+  "licenses": {
+    "cc-by-sa": 215,
+    "public-domain": 12,
+    "all-rights-reserved": 302
+  },
+  "publishers": {
+    "Wikimedia Foundation": 215,
+    "U.S. Department of Energy": 3,
+    "U.S. Department of the Army": 1,
+    "www.howacarworks.com": 84,
+    "www.aa1car.com": 192,
+    "www.theautopian.com": 1,
+    "classx.org": 1,
+    "www.drivingfast.net": 1,
+    "www.matfoundrygroup.com": 1,
+    "www.hrparts.com": 1,
+    "4x4andoverlanding.com": 1,
+    "www.evo.co.uk": 1,
+    "mechanicary.com": 1,
+    "motorphilia.com": 1,
+    "archive.org (U.S. Navy NEETS)": 8,
+    "www.counterman.com": 2,
+    "auto.howstuffworks.com": 1,
+    "generaltruckparts.com": 1,
+    "www.globaldifferentialsupply.com": 1,
+    "counterman.com": 2,
+    "tomorrowstechnician.com": 2,
+    "ricksfreeautorepairadvice.com": 6,
+    "brakeandfrontend.com": 2
+  },
+  "single_source_dependency": 0.41,
+  "integrity_violations": [
+    {
+      "kind": "licence_not_open",
+      "doc_id": "diagram-fuel-system-1",
+      "license": "Public domain"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "diagram-fuel-system-2",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "diagram-cooling-2",
+      "license": "CC BY-SA 2.5"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-howacarworks-com-untitled",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-ac-no-cooling-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-ac-recharging-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-wheel-alignment-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-self-test-wheel-alignment-pdf",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-strut-suspensions-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-steerpul-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-self-test-steering-suspension-pdf",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-brake-pad-installation-tips-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-no-brakes-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-brake-line-failure-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-brake-warning-light-on-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-brake-pedal-low-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-2005-ic80560-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-bsqueal-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-2003-bf90318-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-2004-bf40468-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-ceramic-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-2003-bf30322-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-brake-rotors-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-disc-brakes-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-disc-brake-repair-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-drum-brakes-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-2003-bf90347-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-abs-bleeding-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-trtu796-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-2004-ic30444-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-brake-master-cylinder-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-brake-balance-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-brake-calipers-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-2004-bf20426-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-pwrsteer-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-2003-bf40358-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-electronic-parking-brake-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-abs98-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-diagnosing-abs-wheels-speed-sensors-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-abs-bendix10-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-abs-delphi-dbc7-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-abs-honda-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-honda-accord-rear-brake-wear-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-abs-bendix9-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-abs-kelseyhayes-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-stability-control-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-howacarworks-com-untitled",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-self-test-battery-charging-starting-pdf",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-strut-suspensions-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-self-test-steering-suspension-pdf",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-how-fuel-injection-affects-emissions-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-ac-no-cooling-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-ac-recharging-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-brake-pad-installation-tips-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-no-brakes-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-brake-line-failure-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-brake-warning-light-on-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-brake-pedal-low-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-brake-rotors-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-disc-brakes-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-disc-brake-repair-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-drum-brakes-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-abs-bleeding-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-brake-master-cylinder-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-brake-balance-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-brake-calipers-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-electronic-parking-brake-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-abs98-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-diagnosing-abs-wheels-speed-sensors-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-abs-bendix10-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-abs-delphi-dbc7-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-abs-honda-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-honda-accord-rear-brake-wear-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-abs-bendix9-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-abs-kelseyhayes-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-self-test-brakes-pdf",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-self-test-cooling-system-pdf",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-cooling-system-electrolysis-corrosion-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-radiator-repair-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-electric-cooling-fan-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-cooling-fan-relay-problems-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-cooling-fan-clutch-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-poor-fuel-economy-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-ignition-switch-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-air-fuel-ratios-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-self-test-emission-controls-pdf",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-spark-knock-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-fuel-injection-basics-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-self-test-fuel-injection-pdf",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-what-is-fuel-trim-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-fuel-injection-toyota-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-self-test-ignition-systems-pdf",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-ignition-coils-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-electrical-amp-loads-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-spark-plug-fouling-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-original-equipment-spark-plugs-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-ruthenium-spark-plugs-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-ford-broken-spark-plug-problem-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-diesel-fuel-treatments-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-battery-safety-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-battery-faqs-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-battery-runs-down-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-battery-replace-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-battery-disconnect-problems-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-charging-checks-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-automotive-electrical-circuits-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-self-test-electrical-basics-pdf",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-diagnose-buick-3800-engine-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-engine-failure-gm-62-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-diagnose-ford-30v6-engine-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-ford-engine-valve-failure-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-kia-seltos-soul-engine-recall-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-engine-repair-or-replace-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-self-test-engine-components-pdf",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-saturn-vibration-engine-mount-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-engine2t-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-engine-balance-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-engine2-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-engine-displacement-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-timing-belts-interference-engines-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-problem-engine-oil-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-engine-blowby-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-problem-engine-smoke-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-engine-noise-minivan-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-exhaust-backpressure-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-fuel-contamination-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-fuel-pump-mechanical-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-fuel-pump-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-fuel-pump-diagnose-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-fuel-pump-replace-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-ford-fuel-pump-recall-7-2025-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-fuel-gauge-diagnosis-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-intake-valve-deposits-gdi-engines-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-gasoline-fuel-treatments-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-fuel-filters-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-spark-plug-wires-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-no-spark-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-sparkplugs-for-dis-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-trailer-brakes-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-honda-civic-hybrid-battery-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-steering-power-electric-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-power-steering-fluid-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-steering-rack-inner-sockets-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-toyota-steering-recall-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-transmission-slipping-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-transmission-chrysler-45rfe-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-transmission-ford-ax4s-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-transmission-recall-hyundai-kia-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-self-test-automatic-transmission-pdf",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-fuel-trim-wellsmfg-pdf",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-abs-kelseyhayes-rwal-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-abs-list-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-abs-teves-mk20-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-abs1-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-fuel-saving-tips-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-reading-spark-plugs-jpg",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-gm-62-engine-recall-n252494001-pdf",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-engine-noise-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-fuel-pump-diagnosis-airtex-pdf",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-power-steering-fluid-applications-pdf",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-abs-bendix9-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-abs-bendix10-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-abs-delphi-dbc7-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-aa1car-com-library-abs-honda-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-aa1car-library-coolant-leaks-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-aa1car-library-coolant-recovery-systems-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-aa1car-library-coolant-sensors-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-aa1car-library-air-temp-sensors-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-aa1car-library-alternator-failure-causes-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-aa1car-library-alternator-highoutput-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-aa1car-library-airbag-recalls-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-aa1car-library-replace-windshield-wiper-blades-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-aa1car-library-alternative-fuels-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-aa1car-library-carburetor-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-aa1car-library-carburetor-honda-keihin-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-aa1car-library-cold-air-intake-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-aa1car-library-camshafts-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-aa1car-library-cylinder-head-components-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-aa1car-library-diesel-piston-damage-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-aa1car-library-converter-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-aa1car-library-torque-converters-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-aa1car-library-torque-converters-performance-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-aa1car-library-tire-care-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-aa1car-library-tire-dots-what-are-they-for-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-aa1car-library-tire-expire-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-aa1car-library-tire-flat-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-aa1car-library-tire-monitors-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-aa1car-library-tire-rotation-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-aa1car-library-distributor-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-aa1car-library-misfire-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-aa1car-library-misfire-chrysler-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-aa1car-library-egr-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-aa1car-library-muffler-how-to-replace-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-aa1car-library-oxygen-sensor-locations-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-aa1car-library-performance-mufflers-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-aa1car-library-valve-spring-diagnosis-htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-www-howacarworks-com-untitled",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-basics-how-a-car-clutch-works",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-basics-how-a-diesel-engine-works",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-basics-how-a-fuel-injection-system-works",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-basics-how-a-fuel-pump-works",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-basics-how-an-engine-cooling-system-works",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-basics-how-automatic-gearboxes-work",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-basics-how-car-electrical-systems-work",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-basics-how-car-heating-and-ventilation-systems-work",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-basics-how-car-springs-and-dampers-work",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-basics-how-car-suspension-works",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-basics-how-engine-timing-works",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-basics-how-manual-gearboxes-work",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-basics-how-the-charging-system-works",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-basics-how-the-fuel-system-works-fixed-jet-carburettors",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-basics-how-the-ignition-system-works",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-basics-how-the-steering-system-works",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-basics-how-the-transmission-works",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-basics-the-engine",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-basics-the-engine-how-it-drives-its-ancillary-parts",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-basics-the-engine-how-power-is-created",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-basics-the-engine-how-the-valves-open-and-close",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-bodywork-adjusting-and-replacing-window-winding-mechanisms",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-bodywork-adjusting-catches-and-hinges",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-bodywork-applying-underbody-sealant",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-bodywork-checking-windscreen-wipers-and-washers",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-bodywork-cleaning-and-checking-the-underside",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-bodywork-cleaning-the-outside-and-checking-for-rust",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-bodywork-drilling-holes-in-car-bodywork",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-bodywork-eliminating-rust-before-painting",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-bodywork-fitting-a-new-windscreen-washer-motor",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-bodywork-how-to-clean-a-car-interior",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-bodywork-how-to-fit-a-new-exhaust",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-bodywork-how-to-replace-an-exhaust",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-bodywork-lubricating-hinges-pedals-and-locks",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-bodywork-painting",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-bodywork-patching-rust-holes",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-bodywork-removing-a-door-trim-panel",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-bodywork-renewing-hinge-pins-and-hinges",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-bodywork-repairing-an-electric-window",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-bodywork-repairing-quarterlights",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-bodywork-replacing-a-car-door",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-bodywork-replacing-and-adjusting-windscreen-wipers",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-bodywork-replacing-rear-quarterlights",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-bodywork-smoothing-out-a-dent",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-brakes-adjusting-a-disc-handbrake",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-brakes-adjusting-the-brakes",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-brakes-adjusting-the-handbrake",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-brakes-bleeding-the-brakes",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-brakes-checking-and-renewing-brake-cables",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-brakes-checking-the-brake-light-circuit",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-brakes-fitting-new-flexible-brake-hoses",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-brakes-fitting-new-metal-brake-pipes",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-brakes-looking-for-leaks-in-the-brake-system",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-brakes-renewing-disc-brake-pads",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-brakes-renewing-drum-brake-shoes",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-brakes-replacing-a-drum-brake-wheel-cylinder",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-brakes-replacing-a-handbrake-cable",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-brakes-replacing-a-master-cylinder-and-servo-unit",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-suspension-checking-damper-units",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-suspension-checking-engine-dampers",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-suspension-checking-suspension-joints-and-pivots",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-suspension-cleaning-and-checking-leaf-springs",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-suspension-coil-springs-replacement",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-suspension-fitting-new-dampers",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-suspension-how-to-replace-anti-roll-bar-bushes",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-suspension-renewing-macpherson-strut-inserts",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-suspension-replacing-lever-arm-dampers",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-transmission-adjusting-the-clutch",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-transmission-bleeding-the-clutch",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-transmission-checking-and-removing-a-clutch-master-cylinder",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-transmission-checking-the-clutch-cable",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-transmission-checking-the-gearbox-oil-level-draining-and-refilling",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-transmission-checking-the-half-shafts",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-transmission-checking-the-rear-axle-for-leaks-and-changing-the-oil",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-transmission-diagnosing-faults-in-automatic-transmission",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-transmission-driven-wheel-hubs",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-transmission-fitting-new-clutch-seals-and-removing-a-slave-cylinder",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-transmission-how-to-check-and-change-automatic-transmission-fluid",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-transmission-how-to-check-u-joints",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-transmission-replacing-and-renewing-clutch-cables",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-hcw-transmission-replacing-transmission-oil-seals",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-drivetrain-cv-joints-construction-and-failure",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-drivetrain-how-power-reaches-wheels-that-move-and-steer",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-drivetrain-differential-explained-open-and-limited-slip",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-drivetrain-differentials-explained",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-drivetrain-how-a-differential-works",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-drivetrain-differential-diagram-and-function",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-drivetrain-transfer-case-4-high-and-4-low",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-drivetrain-differentials-explained-evo",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-drivetrain-how-a-cv-axle-works",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-drivetrain-cv-axles-function-and-failure",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-10-brake-lathe-myths",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-10-brake-lathe-myths-2",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-brake.htm",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-Dana-Differentials-Manual.pdf",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-dana-spicer-axsm-0020-service-manual.pdf",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-constant-velocity-joints-smooth-operator",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-an-in-depth-look-at-cv-axles",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-how-do-different-transfer-cases-work",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-what-is-a-cv-joint-and-how-does-it-work",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-reading-brake-pad-and-rotor-wear-a-diagn",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-electronic-parking-brake-problems-causes",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-the-truth-about-warped-brake-rotors",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-understanding-brake-pad-quality-levels-a",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-stop-brake-noise-for-good-the-real-cause",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-is-it-just-a-brake-pad-imprint-or-a-crac",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-understanding-brake-pad-wear-sensors-for",
+      "license": "all-rights-reserved"
+    },
+    {
+      "kind": "licence_not_open",
+      "doc_id": "ref-how-brake-based-traction-control-helps-a",
+      "license": "all-rights-reserved"
+    }
+  ],
+  "warnings": [
+    {
+      "kind": "thin_source",
+      "doc_id": "wiki-386775",
+      "wordcount": 469
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "wiki-3002380",
+      "wordcount": 470
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "wiki-12480236",
+      "wordcount": 375
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "wiki-3923516",
+      "wordcount": 411
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "wiki-362222",
+      "wordcount": 474
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "wiki-2528024",
+      "wordcount": 478
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "wiki-18467593",
+      "wordcount": 419
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "wiki-710773",
+      "wordcount": 449
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "wiki-23091839",
+      "wordcount": 361
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "wiki-11851776",
+      "wordcount": 490
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "wiki-2793268",
+      "wordcount": 439
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "wiki-18435336",
+      "wordcount": 341
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "wiki-81786019",
+      "wordcount": 482
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "wiki-3145000",
+      "wordcount": 396
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "wiki-12960401",
+      "wordcount": 460
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "wiki-13836950",
+      "wordcount": 298
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "wiki-8655614",
+      "wordcount": 485
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "wiki-17178621",
+      "wordcount": 375
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "gov-fueleconomy-diesel",
+      "wordcount": 227
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "gov-fueleconomy-hybrid",
+      "wordcount": 207
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "ref-www-howacarworks-com-untitled",
+      "wordcount": 321
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "ref-www-howacarworks-com-untitled",
+      "wordcount": 321
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "ref-www-aa1car-com-library-ruthenium-spark-plugs-htm",
+      "wordcount": 433
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "ref-www-aa1car-com-library-toyota-steering-recall-htm",
+      "wordcount": 389
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "ref-www-aa1car-com-library-transmission-recall-hyundai-kia-htm",
+      "wordcount": 364
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "ref-www-howacarworks-com-untitled",
+      "wordcount": 321
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "ref-hcw-transmission-checking-the-half-shafts",
+      "wordcount": 355
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "ref-hcw-transmission-how-to-check-u-joints",
+      "wordcount": 443
+    }
+  ],
+  "systems": [
+    {
+      "system": "engine",
+      "name": "Engine",
+      "docs": 81,
+      "chunks": 1145,
+      "words": 226498,
+      "publishers": [
+        "U.S. Department of the Army",
+        "Wikimedia Foundation",
+        "www.aa1car.com",
+        "www.howacarworks.com"
+      ],
+      "top_publisher_share": 0.46,
+      "licenses": {
+        "cc-by-sa": 39,
+        "public-domain": 1,
+        "all-rights-reserved": 44
+      },
+      "diagrams": 3,
+      "components_total": 9,
+      "components_mentioned": 9,
+      "components_explained": 9,
+      "components_missing": [],
+      "components_thin": [
+        "engine-mount",
+        "valves"
+      ],
+      "thin_chunk_share": 0.08,
+      "coverage_score": 77.7,
+      "coverage_grade": "B",
+      "corroboration_score": 66.3,
+      "corroboration_grade": "B",
+      "grade": "B",
+      "score_breakdown": {
+        "source_depth": 15.0,
+        "explained_components": 35.0,
+        "volume": 15.0,
+        "licence_clean": 4.761904761904762,
+        "diagrams": 10.0,
+        "thin_penalty": -2.1,
+        "corroboration_share": 26.8,
+        "crosscheck_sources": 30.0
+      }
+    },
+    {
+      "system": "fuel-system",
+      "name": "Fuel and Air Delivery",
+      "docs": 55,
+      "chunks": 569,
+      "words": 110818,
+      "publishers": [
+        "U.S. Department of the Army",
+        "Wikimedia Foundation",
+        "www.aa1car.com",
+        "www.howacarworks.com"
+      ],
+      "top_publisher_share": 0.51,
+      "licenses": {
+        "cc-by-sa": 28,
+        "public-domain": 1,
+        "all-rights-reserved": 26
+      },
+      "diagrams": 2,
+      "components_total": 8,
+      "components_mentioned": 8,
+      "components_explained": 8,
+      "components_missing": [],
+      "components_thin": [],
+      "thin_chunk_share": 0.12,
+      "coverage_score": 77.3,
+      "coverage_grade": "B",
+      "corroboration_score": 65.1,
+      "corroboration_grade": "B",
+      "grade": "B",
+      "score_breakdown": {
+        "source_depth": 15.0,
+        "explained_components": 35.0,
+        "volume": 15.0,
+        "licence_clean": 5.2727272727272725,
+        "diagrams": 10.0,
+        "thin_penalty": -3.0,
+        "corroboration_share": 24.5,
+        "crosscheck_sources": 30.0
+      }
+    },
+    {
+      "system": "ignition",
+      "name": "Ignition",
+      "docs": 31,
+      "chunks": 225,
+      "words": 39607,
+      "publishers": [
+        "Wikimedia Foundation",
+        "www.aa1car.com",
+        "www.howacarworks.com"
+      ],
+      "top_publisher_share": 0.48,
+      "licenses": {
+        "cc-by-sa": 15,
+        "all-rights-reserved": 16
+      },
+      "diagrams": 5,
+      "components_total": 4,
+      "components_mentioned": 4,
+      "components_explained": 4,
+      "components_missing": [],
+      "components_thin": [],
+      "thin_chunk_share": 0.15,
+      "coverage_score": 76.1,
+      "coverage_grade": "B",
+      "corroboration_score": 65.5,
+      "corroboration_grade": "B",
+      "grade": "B",
+      "score_breakdown": {
+        "source_depth": 15.0,
+        "explained_components": 35.0,
+        "volume": 15.0,
+        "licence_clean": 4.838709677419355,
+        "diagrams": 10.0,
+        "thin_penalty": -3.7,
+        "corroboration_share": 25.8,
+        "crosscheck_sources": 30.0
+      }
+    },
+    {
+      "system": "cooling",
+      "name": "Cooling and Lubrication",
+      "docs": 27,
+      "chunks": 271,
+      "words": 51358,
+      "publishers": [
+        "U.S. Department of the Army",
+        "Wikimedia Foundation",
+        "www.aa1car.com"
+      ],
+      "top_publisher_share": 0.61,
+      "licenses": {
+        "cc-by-sa": 17,
+        "public-domain": 1,
+        "all-rights-reserved": 10
+      },
+      "diagrams": 2,
+      "components_total": 5,
+      "components_mentioned": 5,
+      "components_explained": 5,
+      "components_missing": [],
+      "components_thin": [
+        "water-pump"
+      ],
+      "thin_chunk_share": 0.07,
+      "coverage_score": 79.7,
+      "coverage_grade": "B",
+      "corroboration_score": 62.5,
+      "corroboration_grade": "C",
+      "grade": "C",
+      "score_breakdown": {
+        "source_depth": 15.0,
+        "explained_components": 35.0,
+        "volume": 15.0,
+        "licence_clean": 6.428571428571429,
+        "diagrams": 10.0,
+        "thin_penalty": -1.7,
+        "corroboration_share": 19.6,
+        "crosscheck_sources": 30.0
+      }
+    },
+    {
+      "system": "exhaust",
+      "name": "Exhaust and Emissions",
+      "docs": 24,
+      "chunks": 163,
+      "words": 31728,
+      "publishers": [
+        "U.S. Department of Energy",
+        "U.S. Department of the Army",
+        "Wikimedia Foundation",
+        "www.aa1car.com",
+        "www.howacarworks.com"
+      ],
+      "top_publisher_share": 0.62,
+      "licenses": {
+        "cc-by-sa": 15,
+        "public-domain": 2,
+        "all-rights-reserved": 7
+      },
+      "diagrams": 2,
+      "components_total": 5,
+      "components_mentioned": 5,
+      "components_explained": 5,
+      "components_missing": [],
+      "components_thin": [],
+      "thin_chunk_share": 0.12,
+      "coverage_score": 79.0,
+      "coverage_grade": "B",
+      "corroboration_score": 62.9,
+      "corroboration_grade": "C",
+      "grade": "C",
+      "score_breakdown": {
+        "source_depth": 15.0,
+        "explained_components": 35.0,
+        "volume": 15.0,
+        "licence_clean": 7.083333333333334,
+        "diagrams": 10.0,
+        "thin_penalty": -3.1,
+        "corroboration_share": 18.8,
+        "crosscheck_sources": 30.0
+      }
+    },
+    {
+      "system": "transmission",
+      "name": "Transmission and Clutch",
+      "docs": 41,
+      "chunks": 595,
+      "words": 123811,
+      "publishers": [
+        "U.S. Department of Energy",
+        "U.S. Department of the Army",
+        "Wikimedia Foundation",
+        "www.aa1car.com",
+        "www.howacarworks.com"
+      ],
+      "top_publisher_share": 0.39,
+      "licenses": {
+        "cc-by-sa": 15,
+        "public-domain": 2,
+        "all-rights-reserved": 24
+      },
+      "diagrams": 5,
+      "components_total": 5,
+      "components_mentioned": 5,
+      "components_explained": 5,
+      "components_missing": [],
+      "components_thin": [],
+      "thin_chunk_share": 0.07,
+      "coverage_score": 77.3,
+      "coverage_grade": "B",
+      "corroboration_score": 68.8,
+      "corroboration_grade": "B",
+      "grade": "B",
+      "score_breakdown": {
+        "source_depth": 15.0,
+        "explained_components": 35.0,
+        "volume": 15.0,
+        "licence_clean": 4.146341463414634,
+        "diagrams": 10.0,
+        "thin_penalty": -1.8,
+        "corroboration_share": 30.5,
+        "crosscheck_sources": 30.0
+      }
+    },
+    {
+      "system": "drivetrain",
+      "name": "Drivetrain and Axles",
+      "docs": 37,
+      "chunks": 388,
+      "words": 86513,
+      "publishers": [
+        "4x4andoverlanding.com",
+        "U.S. Department of the Army",
+        "Wikimedia Foundation",
+        "brakeandfrontend.com",
+        "classx.org",
+        "counterman.com",
+        "generaltruckparts.com",
+        "mechanicary.com",
+        "motorphilia.com",
+        "ricksfreeautorepairadvice.com",
+        "tomorrowstechnician.com",
+        "www.aa1car.com",
+        "www.drivingfast.net",
+        "www.evo.co.uk",
+        "www.globaldifferentialsupply.com",
+        "www.hrparts.com",
+        "www.matfoundrygroup.com",
+        "www.theautopian.com"
+      ],
+      "top_publisher_share": 0.51,
+      "licenses": {
+        "cc-by-sa": 19,
+        "public-domain": 1,
+        "all-rights-reserved": 17
+      },
+      "diagrams": 2,
+      "components_total": 4,
+      "components_mentioned": 4,
+      "components_explained": 4,
+      "components_missing": [],
+      "components_thin": [
+        "half-shaft"
+      ],
+      "thin_chunk_share": 0.06,
+      "coverage_score": 78.8,
+      "coverage_grade": "B",
+      "corroboration_score": 65.1,
+      "corroboration_grade": "B",
+      "grade": "B",
+      "score_breakdown": {
+        "source_depth": 15.0,
+        "explained_components": 35.0,
+        "volume": 15.0,
+        "licence_clean": 5.405405405405405,
+        "diagrams": 10.0,
+        "thin_penalty": -1.6,
+        "corroboration_share": 24.3,
+        "crosscheck_sources": 30.0
+      }
+    },
+    {
+      "system": "suspension",
+      "name": "Suspension and Steering",
+      "docs": 49,
+      "chunks": 481,
+      "words": 91194,
+      "publishers": [
+        "U.S. Department of the Army",
+        "Wikimedia Foundation",
+        "www.aa1car.com",
+        "www.howacarworks.com"
+      ],
+      "top_publisher_share": 0.53,
+      "licenses": {
+        "cc-by-sa": 27,
+        "public-domain": 1,
+        "all-rights-reserved": 23
+      },
+      "diagrams": 2,
+      "components_total": 6,
+      "components_mentioned": 6,
+      "components_explained": 6,
+      "components_missing": [],
+      "components_thin": [],
+      "thin_chunk_share": 0.1,
+      "coverage_score": 78.0,
+      "coverage_grade": "B",
+      "corroboration_score": 64.5,
+      "corroboration_grade": "C",
+      "grade": "C",
+      "score_breakdown": {
+        "source_depth": 15.0,
+        "explained_components": 35.0,
+        "volume": 15.0,
+        "licence_clean": 5.490196078431373,
+        "diagrams": 10.0,
+        "thin_penalty": -2.5,
+        "corroboration_share": 23.5,
+        "crosscheck_sources": 30.0
+      }
+    },
+    {
+      "system": "brakes",
+      "name": "Brakes",
+      "docs": 77,
+      "chunks": 690,
+      "words": 151750,
+      "publishers": [
+        "U.S. Department of the Army",
+        "Wikimedia Foundation",
+        "auto.howstuffworks.com",
+        "brakeandfrontend.com",
+        "ricksfreeautorepairadvice.com",
+        "tomorrowstechnician.com",
+        "www.aa1car.com",
+        "www.counterman.com",
+        "www.howacarworks.com"
+      ],
+      "top_publisher_share": 0.64,
+      "licenses": {
+        "cc-by-sa": 14,
+        "public-domain": 1,
+        "all-rights-reserved": 87
+      },
+      "diagrams": 2,
+      "components_total": 5,
+      "components_mentioned": 5,
+      "components_explained": 5,
+      "components_missing": [],
+      "components_thin": [
+        "brake-booster"
+      ],
+      "thin_chunk_share": 0.06,
+      "coverage_score": 75.1,
+      "coverage_grade": "B",
+      "corroboration_score": 51.1,
+      "corroboration_grade": "C",
+      "grade": "C",
+      "score_breakdown": {
+        "source_depth": 15.0,
+        "explained_components": 35.0,
+        "volume": 15.0,
+        "licence_clean": 1.4705882352941178,
+        "diagrams": 10.0,
+        "thin_penalty": -1.4,
+        "corroboration_share": 18.1,
+        "crosscheck_sources": 30.0
+      }
+    },
+    {
+      "system": "electrical",
+      "name": "Electrical System",
+      "docs": 37,
+      "chunks": 2762,
+      "words": 502845,
+      "publishers": [
+        "U.S. Department of Energy",
+        "U.S. Department of the Army",
+        "Wikimedia Foundation",
+        "archive.org (U.S. Navy NEETS)",
+        "www.aa1car.com",
+        "www.howacarworks.com"
+      ],
+      "top_publisher_share": 0.42,
+      "licenses": {
+        "cc-by-sa": 10,
+        "public-domain": 10,
+        "all-rights-reserved": 18
+      },
+      "diagrams": 2,
+      "components_total": 5,
+      "components_mentioned": 5,
+      "components_explained": 5,
+      "components_missing": [],
+      "components_thin": [
+        "can-bus",
+        "fuse-box",
+        "starter"
+      ],
+      "thin_chunk_share": 0.11,
+      "coverage_score": 77.5,
+      "coverage_grade": "B",
+      "corroboration_score": 69.5,
+      "corroboration_grade": "B",
+      "grade": "B",
+      "score_breakdown": {
+        "source_depth": 15.0,
+        "explained_components": 35.0,
+        "volume": 15.0,
+        "licence_clean": 5.263157894736842,
+        "diagrams": 10.0,
+        "thin_penalty": -2.8,
+        "corroboration_share": 28.9,
+        "crosscheck_sources": 30.0
+      }
+    },
+    {
+      "system": "body-safety",
+      "name": "Body, Structure and Safety",
+      "docs": 43,
+      "chunks": 454,
+      "words": 89247,
+      "publishers": [
+        "U.S. Department of the Army",
+        "Wikimedia Foundation",
+        "www.aa1car.com",
+        "www.howacarworks.com"
+      ],
+      "top_publisher_share": 0.51,
+      "licenses": {
+        "cc-by-sa": 18,
+        "public-domain": 1,
+        "all-rights-reserved": 24
+      },
+      "diagrams": 2,
+      "components_total": 5,
+      "components_mentioned": 5,
+      "components_explained": 5,
+      "components_missing": [],
+      "components_thin": [
+        "hvac",
+        "unibody"
+      ],
+      "thin_chunk_share": 0.13,
+      "coverage_score": 76.2,
+      "coverage_grade": "B",
+      "corroboration_score": 63.3,
+      "corroboration_grade": "C",
+      "grade": "C",
+      "score_breakdown": {
+        "source_depth": 15.0,
+        "explained_components": 35.0,
+        "volume": 15.0,
+        "licence_clean": 4.4186046511627906,
+        "diagrams": 10.0,
+        "thin_penalty": -3.2,
+        "corroboration_share": 24.4,
+        "crosscheck_sources": 30.0
+      }
+    },
+    {
+      "system": "wheels-tires",
+      "name": "Wheels and Tires",
+      "docs": 24,
+      "chunks": 289,
+      "words": 52142,
+      "publishers": [
+        "Wikimedia Foundation",
+        "www.aa1car.com"
+      ],
+      "top_publisher_share": 0.75,
+      "licenses": {
+        "cc-by-sa": 18,
+        "all-rights-reserved": 6
+      },
+      "diagrams": 2,
+      "components_total": 3,
+      "components_mentioned": 3,
+      "components_explained": 3,
+      "components_missing": [],
+      "components_thin": [
+        "wheel-rim"
+      ],
+      "thin_chunk_share": 0.12,
+      "coverage_score": 79.5,
+      "coverage_grade": "B",
+      "corroboration_score": 57.5,
+      "corroboration_grade": "C",
+      "grade": "C",
+      "score_breakdown": {
+        "source_depth": 15.0,
+        "explained_components": 35.0,
+        "volume": 15.0,
+        "licence_clean": 7.5,
+        "diagrams": 10.0,
+        "thin_penalty": -3.0,
+        "corroboration_share": 12.5,
+        "crosscheck_sources": 30.0
+      }
+    }
+  ],
+  "global_coverage_score": 77.7,
+  "global_coverage_grade": "B",
+  "global_corroboration_score": 63.5,
+  "global_corroboration_grade": "C",
+  "global_grade": "C"
+}

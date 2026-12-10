@@ -1,0 +1,289 @@
+[
+  {
+    "component_id": "valves",
+    "system": "engine",
+    "title": "Valves and valvetrain",
+    "status": "draft",
+    "text": "Every cylinder needs a way in and a way out. Two valves do that job. The intake valve opens to let air and fuel in. The exhaust valve opens to let burnt gas out. A camshaft, a shaft with egg-shaped lobes, pushes each valve open as it turns. A spring pulls the valve shut again. Because the camshaft is geared to the crankshaft, the valves move in step with the pistons, and that relationship is engine timing. If the belt or chain that links them slips, a piston can hit a valve. Older engines used pushrods and rocker arms to pass the cam's push up to the valves. Most modern engines put one or two camshafts directly above the valves. That removes those parts and allows higher engine speeds.",
+    "sources": [
+      {
+        "host": "www.howacarworks.com",
+        "title": "The engine — how the valves open and close",
+        "url": "https://www.howacarworks.com/basics/the-engine-how-the-valves-open-and-close"
+      }
+    ],
+    "facts_used": [
+      "two valves per cylinder: intake and exhaust",
+      "camshaft lobes open valves, springs close them",
+      "camshaft is driven from the crankshaft, which sets timing",
+      "pushrod/rocker (OHV) versus overhead cam layouts"
+    ]
+  },
+  {
+    "component_id": "brake-booster",
+    "system": "brakes",
+    "title": "Brake booster",
+    "status": "draft",
+    "text": "The pedal alone cannot produce enough force to stop a car quickly, so most cars use a brake booster. It is a round canister between the pedal and the master cylinder. Inside, a flexible diaphragm divides the canister into two chambers. The engine supplies vacuum to the front chamber. When you press the pedal, a valve lets air into the rear chamber. The pressure difference across the diaphragm pushes it forward, and that push adds to your foot. A light pedal force becomes a large force at the master cylinder. The booster stores nothing. It only works while the engine runs and vacuum is present. If the engine stops, the pedal feels hard and the car takes longer to stop.",
+    "sources": [
+      {
+        "host": "en.wikipedia.org",
+        "title": "Power brakes — vacuum booster",
+        "url": "https://en.wikipedia.org/wiki/Power_brakes"
+      }
+    ],
+    "facts_used": [
+      "booster sits between pedal and master cylinder",
+      "diaphragm divides the housing into two chambers",
+      "engine vacuum on one side, atmospheric air admitted on the other",
+      "pressure difference multiplies pedal force",
+      "no assist when the engine is off"
+    ]
+  },
+  {
+    "component_id": "half-shaft",
+    "system": "drivetrain",
+    "title": "Half shaft",
+    "status": "draft",
+    "text": "In a front-wheel-drive car, each front wheel is driven by a shaft called a half shaft, or drive axle. One end connects to the transaxle, the other to the wheel hub. The shaft must keep turning while the wheel steers and while the suspension moves up and down. A simple hinge cannot do that smoothly, because its output speed rises and falls twice per turn. Constant-velocity joints solve the problem. A ball-type joint at the wheel end lets the shaft bend through a wide angle. A tripod joint at the gearbox end lets the length change as the suspension moves. Rubber boots keep grease in and grit out. A split boot lets dirt reach the joint, and it fails soon after, usually clicking on turns.",
+    "sources": [
+      {
+        "host": "www.aa1car.com",
+        "title": "CV joints: construction and failure",
+        "url": "https://www.aa1car.com/library/cvjoint1.htm"
+      },
+      {
+        "host": "www.theautopian.com",
+        "title": "How power reaches wheels that move and steer",
+        "url": "https://www.theautopian.com/suspension-engineer-describes-how-your-cars-engine-sends-power-to-wheels-that-move-up-and-down-and-steer/"
+      },
+      {
+        "host": "www.howacarworks.com",
+        "title": "How the transmission works",
+        "url": "https://www.howacarworks.com/basics/how-the-transmission-works"
+      }
+    ],
+    "facts_used": [
+      "half shaft links transaxle to wheel hub on a front-drive car",
+      "shaft must work through steering and suspension angles",
+      "a single universal joint gives uneven output speed, twice per revolution",
+      "ball joint at wheel end, tripod joint at gearbox end",
+      "boot retains grease and excludes grit; failure causes clicking on turns"
+    ]
+  },
+  {
+    "component_id": "water-pump",
+    "system": "cooling",
+    "title": "Water pump",
+    "status": "draft",
+    "text": "The water pump moves coolant around the engine. It is a small centrifugal pump, usually driven by the same belt that turns the alternator. Coolant enters at the centre of a spinning impeller and is thrown outward, so the pump pushes a steady flow rather than building high pressure. The coolant leaves the pump, passes through the engine block and cylinder head, and takes heat with it. It then reaches the radiator, gives up that heat to the air, and returns. A seal keeps coolant away from the bearing. When the seal starts to fail, coolant drips from a small weep hole underneath, which is a warning rather than a fault in itself. A worn bearing usually makes a whining or grinding noise before it lets go.",
+    "sources": [
+      {
+        "host": "www.aa1car.com",
+        "title": "AA1Car automotive library",
+        "url": "https://www.aa1car.com/library.htm"
+      },
+      {
+        "host": "en.wikipedia.org",
+        "title": "Water pump",
+        "url": "https://en.wikipedia.org/wiki/Water_pump"
+      },
+      {
+        "host": "www.howacarworks.com",
+        "title": "How an engine cooling system works",
+        "url": "https://www.howacarworks.com/basics/how-an-engine-cooling-system-works"
+      }
+    ],
+    "facts_used": [
+      "centrifugal impeller moves coolant",
+      "belt driven",
+      "weep hole signals seal failure",
+      "bearing noise precedes failure"
+    ]
+  },
+  {
+    "component_id": "engine-mount",
+    "system": "engine",
+    "title": "Engine mount",
+    "status": "draft",
+    "text": "An engine is heavy and it twists. Every time you press the accelerator, the engine tries to rotate in the opposite direction to its spinning parts. Engine mounts hold it in place and absorb that movement. A mount is a block of rubber bonded between two metal plates. One plate bolts to the engine, the other to the body. The rubber takes the vibration that would otherwise reach the cabin, and it allows a small amount of movement so the engine does not fight the chassis. Many cars use mounts filled with fluid, which damp larger shakes better than rubber alone. When a mount splits, the engine moves further than it should. You feel a clunk when you pull away or change gear, and the whole car shakes at idle.",
+    "sources": [
+      {
+        "host": "www.aa1car.com",
+        "title": "AA1Car automotive library",
+        "url": "https://www.aa1car.com/library.htm"
+      },
+      {
+        "host": "en.wikipedia.org",
+        "title": "Internal combustion engine",
+        "url": "https://en.wikipedia.org/wiki/Internal_combustion_engine"
+      }
+    ],
+    "facts_used": [
+      "mount restrains torque reaction",
+      "rubber bonded between plates",
+      "hydraulic mounts damp larger motion",
+      "failed mount causes clunk and idle vibration"
+    ]
+  },
+  {
+    "component_id": "can-bus",
+    "system": "electrical",
+    "title": "CAN bus",
+    "status": "draft",
+    "text": "Modern cars have dozens of computers, and wiring every one to every other one would need a huge amount of copper. The controller area network, or CAN bus, replaces that with two wires. Every computer taps into the same pair. Each message carries an identifier that says what it is about, not who sent it, and every computer decides for itself whether to listen. When two send at once, the one with the higher priority wins and the other waits, so messages do not collide. A typical car network runs at 500 kilobits per second, which is fast enough for wheel speeds and engine data. Because all traffic is shared, a fault on the bus can affect many systems at once, which is why diagnosis starts with the wiring.",
+    "sources": [
+      {
+        "host": "en.wikipedia.org",
+        "title": "CAN bus",
+        "url": "https://en.wikipedia.org/wiki/CAN_bus"
+      },
+      {
+        "host": "archive.org",
+        "title": "NEETS Module 22: Digital Computers",
+        "url": "https://archive.org/download/neetsmodules_202003/NEETS%20MOD%2022%20NAVEDTRA%2014194A.pdf"
+      }
+    ],
+    "facts_used": [
+      "two-wire shared bus",
+      "identifiers describe content, not sender",
+      "priority arbitration",
+      "500 kbit/s typical",
+      "shared faults hit many systems"
+    ]
+  },
+  {
+    "component_id": "fuse-box",
+    "system": "electrical",
+    "title": "Fuse box",
+    "status": "draft",
+    "text": "A fuse is a deliberate weak point. Current passes through a thin metal strip, and if too much current flows, the strip melts and breaks the circuit. That stops the wire behind it from overheating and starting a fire. The fuse box holds these fuses together, usually with relays beside them. Each fuse is rated in amps and protects one circuit, so the label on the lid matters more than the number on the fuse. Replacing a blown fuse with a larger one removes the protection and may damage the wiring instead. If a fuse blows again immediately, the fault is downstream: a short circuit or a component drawing too much current. Testing a fuse means checking for continuity, not just looking at it.",
+    "sources": [
+      {
+        "host": "archive.org",
+        "title": "NEETS Module 03: Circuit Protection, Control, and Measurement",
+        "url": "https://archive.org/download/neetsmodules_202003/NEETS%20MOD%203%20NAVEDTRA%2014175A.pdf"
+      },
+      {
+        "host": "en.wikipedia.org",
+        "title": "Fuse (electrical)",
+        "url": "https://en.wikipedia.org/wiki/Fuse_(electrical)"
+      }
+    ],
+    "facts_used": [
+      "fuse strip melts on overcurrent",
+      "one rated circuit per fuse",
+      "larger fuse removes protection",
+      "repeat failure means downstream fault",
+      "continuity test"
+    ]
+  },
+  {
+    "component_id": "starter",
+    "system": "electrical",
+    "title": "Starter motor",
+    "status": "draft",
+    "text": "An engine cannot start itself. The starter is a powerful electric motor that turns the engine until it fires. It draws a very large current from the battery, often several hundred amps, which is why the cables to it are thick. When you turn the key, a solenoid pulls a small gear forward so it meshes with a toothed ring on the flywheel. Only then does the motor spin. The small gear drives a much larger toothed ring, so the motor turns fast while the engine turns slowly with far more force. Once the engine runs, the gear retracts so it is not driven at engine speed. A single click with no cranking usually means the battery is flat or the solenoid contacts are worn. A slow, laboured crank points to the battery or the cables rather than the motor itself.",
+    "sources": [
+      {
+        "host": "archive.org",
+        "title": "NEETS Module 05: Generators and Motors",
+        "url": "https://archive.org/download/neetsmodules_202003/NEETS%20MOD%205%20NAVEDTRA%2014177A.pdf"
+      },
+      {
+        "host": "www.aa1car.com",
+        "title": "AA1Car automotive library",
+        "url": "https://www.aa1car.com/library.htm"
+      },
+      {
+        "host": "en.wikipedia.org",
+        "title": "Starter (engine)",
+        "url": "https://en.wikipedia.org/wiki/Starter_(engine)"
+      }
+    ],
+    "facts_used": [
+      "starter cranks until the engine fires",
+      "hundreds of amps",
+      "solenoid engages pinion with ring gear",
+      "pinion retracts after start",
+      "click vs slow crank diagnosis"
+    ]
+  },
+  {
+    "component_id": "hvac",
+    "system": "body-safety",
+    "title": "Heating and air conditioning",
+    "status": "draft",
+    "text": "The heater and the air conditioner are two separate systems that share one box under the dashboard. The heater takes hot coolant from the engine and passes it through a small radiator called a heater core. A fan blows air over it, and the warmed air enters the cabin. That is why the heater only works once the engine is warm. The air conditioner works the other way. A compressor, driven by the engine belt, squeezes refrigerant gas so it releases heat at a condenser in front of the radiator. The cooled refrigerant then passes through an evaporator, and air blown across it loses heat. A blend door mixes hot and cold air to reach the temperature you asked for. The evaporator also dries the air, which is why the windscreen clears faster.",
+    "sources": [
+      {
+        "host": "www.howacarworks.com",
+        "title": "How car heating and ventilation systems work",
+        "url": "https://www.howacarworks.com/basics/how-car-heating-and-ventilation-systems-work"
+      },
+      {
+        "host": "en.wikipedia.org",
+        "title": "Automotive air conditioning",
+        "url": "https://en.wikipedia.org/wiki/Automotive_air_conditioning"
+      }
+    ],
+    "facts_used": [
+      "heater core uses engine coolant",
+      "compressor driven by belt",
+      "condenser rejects heat, evaporator absorbs it",
+      "blend door mixes air",
+      "evaporator dehumidifies"
+    ]
+  },
+  {
+    "component_id": "unibody",
+    "system": "body-safety",
+    "title": "Unibody structure",
+    "status": "draft",
+    "text": "Most cars do not sit on a separate frame. The body panels are welded together into one stiff box, and that box carries the loads. This is a unibody, and it saves a great deal of weight. Because the structure is the body, it is shaped to do two opposite jobs. In a crash, the front and rear sections are designed to fold and absorb energy, while the passenger cell stays rigid. That is why a bent crumple zone is not simply straightened out: the metal has already done its work and lost the shape that made it predictable. Repairs are made to measured points, and the seams where panels join are the places to inspect for rust and for earlier accident damage.",
+    "sources": [
+      {
+        "host": "en.wikipedia.org",
+        "title": "Vehicle frame",
+        "url": "https://en.wikipedia.org/wiki/Vehicle_frame"
+      },
+      {
+        "host": "www.howacarworks.com",
+        "title": "How a car works: body and chassis",
+        "url": "https://www.howacarworks.com/basics"
+      }
+    ],
+    "facts_used": [
+      "welded body carries the loads",
+      "crumple zones absorb energy, cabin stays rigid",
+      "deformed structure is not simply straightened",
+      "seams are rust and repair check points"
+    ]
+  },
+  {
+    "component_id": "wheel-rim",
+    "system": "wheels-tires",
+    "title": "Wheel rim",
+    "status": "draft",
+    "text": "The rim is the metal hoop that the tyre sits on. It holds the tyre's beads against the edges so the tyre stays inflated and does not walk off the wheel in a corner. Three numbers describe it. Diameter is the size of the hoop. Width is how far apart the beads sit. Offset is where the mounting face sits relative to the centre line, and it decides how far the wheel sticks out and how the steering feels. The bolt pattern must match the hub, and on most cars the wheel centres on the hub bore rather than on the studs. Alloy rims are lighter and stiffer than steel. Lighter wheels help the suspension do its job, because less mass has to be controlled over every bump.",
+    "sources": [
+      {
+        "host": "en.wikipedia.org",
+        "title": "Rim (wheel)",
+        "url": "https://en.wikipedia.org/wiki/Rim_(wheel)"
+      },
+      {
+        "host": "www.aa1car.com",
+        "title": "AA1Car automotive library",
+        "url": "https://www.aa1car.com/library.htm"
+      }
+    ],
+    "facts_used": [
+      "rim holds tyre beads",
+      "diameter, width, offset",
+      "bolt pattern and hub bore centring",
+      "alloy lighter than steel",
+      "lower unsprung mass helps suspension"
+    ]
+  }
+]

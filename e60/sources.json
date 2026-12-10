@@ -1,0 +1,97 @@
+{
+  "vehicle": {
+    "make": "BMW",
+    "model": "M5",
+    "chassis": "E60",
+    "model_year_range": "2005-2010",
+    "production": "2004-2010",
+    "engine": "S85B50",
+    "research_folder": "e60/",
+    "built_into_app": false
+  },
+  "sources": [
+    {
+      "id": "m",
+      "title": "BMW M5 Owner's Manual, US, 2006",
+      "publisher": "BMW AG",
+      "type": "manufacturer_document",
+      "url": "https://5series.net/info/2006_M5_Owners_Manual_US.pdf",
+      "local_file": "e60/manuals/2006_M5_Owners_Manual_US.pdf",
+      "extracted_text": "e60/notes/manual.txt",
+      "pages": 231,
+      "licence": "BMW copyright, personal reference only",
+      "usable_in_corpus": false,
+      "usable_for_verification": true
+    },
+    {
+      "id": "w_s85",
+      "title": "BMW S85",
+      "publisher": "Wikipedia",
+      "type": "encyclopaedia",
+      "url": "https://en.wikipedia.org/wiki/BMW_S85",
+      "licence": "CC BY-SA 4.0",
+      "usable_in_corpus": true
+    },
+    {
+      "id": "w_m5",
+      "title": "BMW M5",
+      "publisher": "Wikipedia",
+      "type": "encyclopaedia",
+      "url": "https://en.wikipedia.org/wiki/BMW_M5",
+      "licence": "CC BY-SA 4.0",
+      "usable_in_corpus": true
+    },
+    {
+      "id": "ie",
+      "title": "BMW S85 Engine Guide",
+      "publisher": "IA Euro",
+      "type": "specialist_shop",
+      "url": "https://ia-euro.com/pages/bmw-s85",
+      "usable_in_corpus": false,
+      "usable_for_verification": true,
+      "note": "Quotes BMW training and service data, and states where BMW documents disagree"
+    },
+    {
+      "id": "bp",
+      "title": "The Definitive BMW E60 M5 Guide",
+      "publisher": "BIMMER+",
+      "type": "buyers_guide",
+      "url": "https://bimmer.plus/en/blogs/bmw-buyers-guides/bmw-e60-m5-complete-guide-the-v10-legend-its-glory-its-flaws-and-what-it-costs",
+      "usable_in_corpus": false,
+      "usable_for_verification": true
+    },
+    {
+      "id": "bmw_m",
+      "title": "The BMW M5 of 2005",
+      "publisher": "BMW M GmbH",
+      "type": "manufacturer_marketing",
+      "url": "https://www.bmw-m.com/en/topics/magazine-article-pool/the-bmw-m5-of-2005.html",
+      "usable_in_corpus": false,
+      "usable_for_verification": true
+    },
+    {
+      "id": "p",
+      "title": "BMW M5 (E60) buyer's guide",
+      "publisher": "Prestige & Performance Car",
+      "type": "buyers_guide",
+      "url": "https://prestigeandperformancecar.com/bmw/bmw-m5-e60-buyers-guide/",
+      "usable_in_corpus": false,
+      "usable_for_verification": true
+    },
+    {
+      "id": "cl",
+      "title": "BMW E60/E63 M5/M6 common problems and solutions",
+      "publisher": "Classic Listings",
+      "type": "buyers_guide",
+      "url": "https://classiclistings.pages.dev/guides/bmw-e60-e63-m5-m6/common-problems-and-solutions/",
+      "usable_in_corpus": false,
+      "usable_for_verification": false,
+      "note": "Site was offline when checked on 2026-12-03; cited only where a second source agrees"
+    }
+  ],
+  "excluded": [
+    {"what": "Owner forums (M5Board, Bimmerfest)", "why": "noisy, unverifiable, unattributable"},
+    {"what": "BMW TIS / ISTA", "why": "not public"},
+    {"what": "content-farm guides", "why": "repeat each other, at least one confuses S65 and S85"}
+  ]
+}

@@ -1,0 +1,167 @@
+Home
+,
+
+ Auto Repair Library
+, 
+ Auto Parts
+, 
+
+Accessories
+, 
+ Tools
+, 
+
+Manuals & Books
+, 
+Car BLOG
+,
+
+Links
+, 
+Index
+
+Dodge Caravan & Chrysler Minivan Engine Noise
+
+by 
+Larry Carley
+ copyright AA1Car.com
+
+ Engine noise is a common complaint on 1991 and newer Dodge Caravans and Chrysler minivans with 3.3L and 3.8L V6 engines. A variety of things can cause engine noise on these vehicles, some of which are a relatively minor concern while others may indicate a need for major repairs.
+
+ Common engine noise complaints on these minivans include tapping, ticking, clattering, rattling, knocking, rapping, buzzing, whistling, squealing and groaning sounds from the engine compartment. In some cases, the noise is only noticeable immediately after starting the engine. Other times, the noise comes and goes, changing with engine speed or vehicle speed. With some minivans, the noise has always been there (for years!) but has never gone away. 
+
+ Of most concern is ANY noise that suddenly occurs. If your engine has been relatively quiet but is not making a strange noise, it should be investigated without delay.
+
+Normal Engine Noise or Abnormal Engine Noise?
+
+ Chrysler dealers often tell minivan owners that some of these sounds are "normal" and are nothing to be concerned about. Even so, ANY unusual noise coming from the engine compartment should never be ignored. If a Chrysler dealer won't address the problem, take your minivan to an independent repair shop for a second opinion.
+
+ To date, Chrysler has never admitted to having an engine noise problem with their minivans, nor have they published any technical service bulletins on diagnosing or repairing engine noise on these vehicles. It's as if the problem doesn't exist! But according to many Dodge, Plymouth and Chrysler minivan owners who have the 3.3L and 3.8L V6 engines, noise IS a problem.
+
+3.3L & 3.8L V6 Engine Noise Issues
+
+ The 3.3L and 3.8L V6 engines in Dodge, Plymouth and Chrysler minivans are older style pushrod engines (not overhead cam engines as is the case with the 3.0L and 3.5L V6 engines). Both engines have cast iron blocks and aluminum cylinder heads. The 3.3L engine has been in production since 1990, and the 3.8L engine since 1991.
+
+ Over the years, these engines have been revised and improved somewhat with changes to the cylinder heads, valvetrain and cam drive. In 2000, they changed the cylinder heads to incorporate an EGR (Exhaust Gas Recirculation) valve for lower emissions. In 2001, they revised the cylinder heads again, changing the design of the rocker arms and rocker shaft to improve reliability and reduce noise. The earlier style stamped steel rockers were replaced with welded rockers, and the 4-bolt rocker shaft was replaced with a much stronger 7-bolt rocker shaft. The older 4-bolt shaft was less rigid and prone to cracking the shaft support stands in the cylinder head.
+
+ In mid-2002, the former aluminum intake manifold was dropped and replaced with a lighter (cheaper?) plastic intake manifold, and in 2004, the stamped steel valve covers were replaced with plastic covers (to dampen valvetrain noise?). 
+
+ In 2004, the camshaft gear was changed to accommodate and new engine computer and camshaft position sensor. The following year, Chrysler changed the cam drive again to a narrower (quieter?) gear and chain.
+
+ In mid-2007, Chrysler went to slightly smaller (quieter?) roller valve lifters.
+
+Engine Valvetrain Noise
+
+ One of the most common engine noise complaints on the older 3.3L and 3.8L V6 engines is ticking, tapping or clicking noises from the area of the valve covers. This is typically valvetrain noise caused by excessive lash (clearance) between the pushrods, rocker arms and valves.
+
+ Hydraulic valve lifters use oil pressure to take up slack in the valvetrain. When a cold engine is first started, oil pressure fills up the plunger cavities inside the lifters. This pushes the pushrods up tight against the rocker arms to remove any clearance (lash) between the rockers and the tops of the valve stems. This allows the valvetrain to operate quietly with zero lash. It also allows the lifters to compensate for changes in valve lash that occur as a result of valve and cam wear.
+
+ But if oil pressure is slow to reach the lifters, or the little holes that allow oil to enter the lifters are plugged or restricted, the lifters may be slow to pump up or not pump up at all. The leaves too much clearance between the rocker arms and valve stems, resulting in ticking, tapping or clicking noises from inside the valve covers.
+
+ Several underlying conditions can cause this type of noise. One is using the wrong oil filter or a cheap oil filter that does not have the correct anti-drainback valve. The anti-drainback valve inside the oil filter prevents oil from draining out of the oil galleys when the engine is shut off. This allows oil pressure to increase more rapidly the next time the engine is started. If the anti-drainback valve allows the oil to dribble back into the engine, it will take longer for oil pressure to increase the next time the engine is started -- which can result in valvetrain noise until oil pressure builds up.
+
+ Valvetrain noise that continues after the engine has been running more than a minute or so usually means something is wrong. The engine may have a problem with low oil pressure. This could be due to a worn oil pump, or worn main or rod bearings on the crankshaft. It could also be the result of one or more bad lifters (oil holes plugged up or the plunger inside is sticking), excessive wear in the valvetrain (worn cam lobes, lifters, rocker arms or the tips of the valve stems due to high mileage, infrequent oil changes or oil contamination), or possibly a bent pushrod.
+
+ First, check the oil level in the crankcase to see if it is low as this can cause valvetrain noise (usually if the level on the dipstick is more than two quarts low). Do not assume the oil pressure warning light will come on if the oil level is low. It won't! The light only comes on if oil pressure is dangerously low, and by then it may be too late to prevent serious engine damage!
+
+ If the oil level is okay, a low oil level is not the cause. The next check would be to check oil pressure at the oil pressure sending unit with a gauge. If oil pressure is low, the oil pump is probably worn and needs to be replaced. 
+
+Quieting Noisy Valve Lifters
+
+ Lifter noise can sometimes be fixed by adding a bottle of engine flush to the crankcase, or having the oil system professionally flushed at a repair shop. The solvents and detergents in the cleaner will hopefully loosen the varnish and carbon deposits that are causing the lifters to stick or that are blocking the oil fill holes in the lifters. If you are using a crankcase additive, follow the directions on the product. This usually involves driving your vehicle for a period of time (to give the product time to work), then changing the oil and filter.
+
+ If the noise continues after flushing and changing the oil, it probably means you're looking at having one or more bad lifters replaced. This can be done without pulling the engine, but the valve covers and intake manifold do have to come off the engine.
+
+ Before you spend money on repairs, you might try switching to a synthetic 5W-20 motor oil. With many high mileage engines, switching to a heavier viscosity oil (10W-30 or even 20W-50) often helps to reduce engine noise due to normal wear. But on these engines, the problem isn't so much wear as it is getting oil quickly to the lifters and upper valvetrain. Switching to a synthetic 5W-20 oil, which is thinner and flows more easily than 5W-30 or 10W-30 oil, seems to quiet these engines down.
+
+Broken Rocker Shaft Support
+
+ Valvetrain noise on 2000 and older engines can be caused by a cracked or broken rocker shaft support stand on the cylinder head. These were the ones with the weaker 4-bolt rocker shafts and stamped steel rockers.
+
+ Normally, the cylinder head has to be replaced (though some head rebuilder shops can TIG weld the cracked or broken support stand to repair the original head). A less expensive repair option that sometimes works is to drill out the bolt boss in the broken stand, install a Heli-coil insert and use a longer bolt to support the rocker shaft. 
+
+Engine Cam Bearing Failure
+
+ The cam bearings in the 3.3L and 3.8L V6 engines can fail if the engine has a low oil pressure problem or has contaminated (dirty) oil (usually as a result of not changing the oil and filter often enough). When the cam bearings are deprived of normal lubrication, metal can be scraped off the bearings by the camshaft. The metal particles then get into the oil stream and are carried throughout the engine. This can plug up the oil holes in the lifters or cause them to stick, and it can be very damaging to the oil pump (which pulls in unfiltered oil from the crankcase).
+
+ If the cam bearings are worn, the camshaft can deflect and wobble in its bore, increasing valve lash and noise. Typically, you will hear tapping or rattling noises from the middle area of the engine.
+
+ There's no easy fix for this as it requires overhauling the engine (tearing everything apart, removing the old cam bearings, checking the alignment of the cam bores, possibly line boring the cam bores, installing new bearings and putting everything back together.
+
+Engine Connecting Rod Knock
+
+ A deep metallic rapping or knocking noise from the bottom area of the engine is bad news. It means the oil pump is not developing normal pressure due to wear (or an extremely low oil level) and/or one or more connecting rod bearings may be worn or damaged. If a rod bearing is failing, it will only be a matter of time until one of the bearings seizes and/or causes a rod to break. When that happens, it's the end of the road for your engine.
+
+ The fix requires rebuilding or replacing the engine. A rod bearing failure usually damages the crankshaft, so the minimum repair would be to remove the engine, tear it down and have the crankshaft reground, or replace it with a reground crankshaft kit (which includes new undersized rod and main bearings). If a connecting rod broke, it would also have to be replaced along with any other damaged parts. If the engine has a lot of miles on it (over 100,000), chances are it will also need rings, a valve job and a new timing chain and gear set. Worn cylinders would require boring the block and installing new oversized pistons.
+
+ Rebuilding an engine requires a lot of know-how and special tools. It may also require a lot of expensive machine work. You never know what you're going to find when you tear an engine apart, so in most instances it usually makes more sense to replace the engine with a remanufactured engine that comes with a warranty. Installing a used engine may seem to be a less expensive option, but if the used engine came out of a high mileage vehicle, who knows how many miles it will go before it needs major repairs, too? Most salvage yards don't offer much of a guarantee on used engines other than it runs. And if it doesn't run or blows smoke or makes noise, they may give you another engine - but you are out the labor it took to replace the engine (twice!).
+
+Engine Oil Pump Noise
+
+ All oil pumps wear as engine mileage accumulates. The pump pulls in unfiltered oil from the crankcase, so if the oil and filter are not changed often enough, pump wear can be greatly accelerated. When the gears inside the pump become worn, and the clearances between the gears and housing increase, the pump's ability to move oil is reduced. Less volume means less pressure, and a loss of lubrication to the engine's critical components. This can increase engine noise and wear.
+
+ Many experts believe that Chrysler's recommendation to change the oil every 7500 miles on older minivans (6000 miles on newer ones) is overly optimistic. A minivan is a family vehicle that is typically used to make frequent short trips as well as long road trips. For minivans that are driven primarily on the highway, 5000 mile oil changes should be the limit. For the typical suburban or city driven minivan, changing the oil and filter every 3000 miles is highly recommended to maximize the life of your engine.
+
+ If an oil pressure check revels low oil pressure due to a worn oil pump, the pump can be replaced. The pump is located inside the front engine cover, so replacing the pump means replacing the cover. This also requires removing the oil pan from the bottom of the engine. The job can be done without pulling the engine.
+
+ The oil pressure sending unit should also be replaced at the same time to make sure the system is working properly. The electric fuel pump is energized through the oil pressure sending unit when the engine is running. If the contacts inside the sending unit are oxidized or pitted, it may cause a no-start if it fails to energize the pump.
+
+Other Possible Causes of Chrysler Engine Noise
+
+ Other causes of deep engine noise include excessive crankshaft end play due to a worn thrust bearing, or a loose or cracked flywheel.
+
+ A rattling or scraping noise from the front cover area of the engine can be caused by a stretched timing chain and/or worn timing gears. Chrysler says some timing chain noise is "normal." 
+
+ Other possible causes of noise from the front of the engine include the water pump, serpentine belt tensioner or pulleys or shaft bearings on the A/C compressor, alternator or power steering pump.
+
+ One way to figure out where the noise is coming from is to use a mechanic's stethoscope or a long shank screwdriver to listen for noise from the various belt-driven accessories and pulleys. Place the tip of the stethoscope or screwdriver against each accessory while the engine is running. If using a screwdriver, place your ear against the top of the handle and listen for unusually loud buzzing, grinding or scraping noises.
+
+WARNING:
+ Be extremely careful when working around the moving pulleys and belts while the engine is running. Moving parts can catch loose clothing, scarves, long hair, neckties, fingers or tools, causing serious bodily injury!
+
+ If you hear bearing noise from an accessory or pulley, turn the engine off, temporarily remove the serpentine belt and restart the engine to see if the noise is gone. Don't allow the engine to run for more than a minute or two without the belt or it may overheat.
+
+ If you still hear noise with the serpentine belt removed, the noise is probably coming from the timing chain. You can ignore it, or you can choose to fix it. Timing chains seldom break, but a stretched chain will have an adverse effect on valve timing, engine performance and fuel economy. If you choose to replace the timing chain, get a complete timing chain and gear set because the gears will have wear, too. Also make sure you get the correct timing gear and chain set for your engine, as the later model engines are different than the older ones.
+
+If your engine is making a high pitched whistling noise, it likely has a vacuum leak somewhere. Check all of the vacuum hose connections, and the intake manifold gaskets. For more information on how to find a vacuum leak, 
+ Click Here
+.
+
+Serpentine Belt Noise
+
+ Chirping, squealing and groaning noises can be caused by a serpentine belt that is slipping, misaligned, worn, glazed or contaminated with oil or coolant leaking from the engine. Belts tend to get noisy after 50,000 to 70,000 miles, and should be replaced at that time. Be sure to buy a name brand quality belt as some of the cheap import belts can be noisy from the start.
+
+ Chirping and squealing noises from the serpentine belt may also be due to a weak automatic belt tensioner. The spring inside the tension can weaken with age, and corrosion may cause the tensioner to bind or stick. Always check the tensioner when replacing a belt. If you can belt flutter when the engine is idling, the tensioner probably needs to be replaced. 
+
+Click here
+ for more information about serpentine belts, and 
+Click Here
+ for more information about automatic belt tensioners.
+
+ More Engine Diagnosis Articles:
+
+Common Causes of Engine Noise
+
+Tracking Down Causes of Engine Failure
+
+Engine Repair Options
+
+Troubleshooting Low Oil Pressure
+
+Oil Pump Diagnosis
+
+5 Car Noises You Should Not Ignore
+
+Serpentine Belts
+
+Automatic Belt Tensioners
+
+ Click Here to See More Carley Automotive Technical Articles
+
+Be sure to visit our other websites:
+
+OBD2HELP
+
+ScanToolHelp
+
+TROUBLE-CODES

@@ -1,0 +1,1382 @@
+From Wikipedia, the free encyclopedia
+
+Piston engine component which connects the piston to the crankshaft
+
+Typical design of automobile engine connecting rod
+
+Typical aluminium rod (left), oil drip rod (centre), steel rod (right)
+
+A 
+connecting rod
+, also called a '
+con rod'
+,
+[
+1
+]
+[
+2
+]
+[
+3
+]
+ is the part of a 
+piston engine
+ which connects the 
+piston
+ to the 
+crankshaft
+. Together with the 
+crank
+, the connecting rod converts the 
+reciprocating motion
+ of the piston into the rotation of the crankshaft.
+[
+4
+]
+ The connecting rod is required to transmit the compressive and tensile forces from the piston. In its most common form, in an 
+internal combustion engine
+, it allows pivoting on the piston end and rotation on the shaft end.
+
+The predecessor to the connecting rod is a mechanic linkage used by water mills to convert rotating motion of the water wheel into reciprocating motion.
+[
+5
+]
+
+The most common usage of connecting rods is in 
+internal combustion engines
+ or on 
+steam engines
+.
+
+Origins
+[
+edit
+]
+
+Hierapolis sawmill
+ schematic
+
+A connecting rod crank has been found in the Celtic Oppida at 
+Paule
+ in 
+Brittany
+, dated to 69 BC.
+[
+6
+]
+[
+7
+]
+
+The predecessor to the connecting length is the 
+mechanical linkage
+ used by 
+Roman-era watermills
+. An early example of this linkage has been found at the late 3rd century 
+Hierapolis sawmill
+ in Roman Asia (modern Turkey) and the 6th century saw mills at 
+Ephesus
+ in Asia Minor (modern Turkey) and at 
+Gerasa
+ in Roman Syria. The 
+crank
+ and connecting rod mechanism of these machines converted the rotary motion of the waterwheel into the linear movement of the saw blades.
+[
+8
+]
+
+An early documentation of the design occurred sometime between 1174 and 1206 AD in the 
+Artuqid State
+ (modern Turkey), when inventor 
+Al-Jazari
+ described a machine which incorporated the connecting rod with a crankshaft to pump water as part of a water-raising machine,
+[
+9
+]
+[
+10
+]
+ though the device was more complex than typical crank and connecting rod designs.
+[
+11
+]
+:
+ 
+170
+ 
+ There is also documentation of cranks with connecting rods in the sketch books of 
+Taccola
+ from 
+Renaissance Italy
+ and 15th century painter 
+Pisanello
+.
+[
+11
+]
+:
+ 
+113
+
+Steam engines
+[
+edit
+]
+
+Beam engine
+ with twin connecting rods (almost vertical) between the horizontal beam and the flywheel
+Steam locomotive connecting rod (between the piston and the rear wheel; the largest rod visible)
+
+The 1712 
+Newcomen atmospheric engine
+ (the first steam engine) used chain drive instead of a connecting rod, since the piston only produced force in one direction.
+[
+12
+]
+ However, most steam engines after this are 
+double-acting
+, therefore the force is produced in both directions, leading to the use of a connecting rod. The typical arrangement uses a large sliding bearing block called a 
+crosshead
+ with the hinge between the piston and connecting rod placed outside the cylinder, requiring a seal around the 
+piston rod
+.
+[
+13
+]
+
+In a 
+steam locomotive
+, the cranks are usually mounted directly on the 
+driving wheels
+. The connecting rod is used between the crank pin on the wheel and the crosshead (where it connects to the 
+piston rod
+).
+[
+14
+]
+ On smaller steam locomotives, the connecting rods are usually of rectangular cross-section;
+[
+15
+]
+ however, marine-type rods of circular cross-section have occasionally been used.
+
+On 
+paddle steamers
+, the connecting rods are called 'pitmans' (not to be mistaken for 
+pitman arms
+).
+
+Internal combustion engines
+[
+edit
+]
+
+Connecting rod and piston from a car engine
+
+A connecting rod for an internal combustion engine consists of the 'big end', 'rod' and 'small end'. The small end attaches to the 
+gudgeon pin
+ (also called 'piston pin' or 'wrist pin' in the U.S.), which allows for rotation between the connecting rod and the piston. Typically, the big end connects to the 
+crankpin
+ using a 
+plain bearing
+ to reduce friction; however, some smaller engines may instead use a 
+rolling-element bearing
+, in order to avoid the need for a pumped lubrication system. Connecting rods with rolling element bearings are typically a one-piece design where the crankshaft must be pressed together through them, rather than a two-piece design that can be bolted around the journal of a one-piece crankshaft.
+[
+citation needed
+]
+
+Typically there is a pinhole bored through the bearing on the big end of the connecting rod so that lubricating oil squirts out onto the thrust side of the cylinder wall to lubricate the travel of the pistons and 
+piston rings
+.
+
+A connecting rod can rotate at both ends, so that the angle between the connecting rod and the piston can change as the rod moves up and down and rotates around the 
+crankshaft
+.
+
+Materials
+[
+edit
+]
+
+The materials used for connecting rods widely vary, including 
+carbon steel
+, iron base 
+sintered metal
+, 
+alloy steel
+ and spheroidized graphite 
+cast iron
+.
+[
+16
+]
+ In mass-produced automotive engines, the connecting rods are most usually made of steel. Other possible materials include 
+aluminum
+ and 
+titanium
+ alloys. In high performance applications, "billet" connecting rods can be used, which are machined out of a solid 
+billet
+ of metal, rather than being 
+cast
+ or forged.
+
+Failure during operation
+[
+edit
+]
+
+Connecting rod that initially failed through fatigue, then was further damaged from impact with the crankshaft
+
+During each rotation of the crankshaft, a connecting rod is often subject to large and repetitive forces: 
+shear forces
+ due to the angle between the piston and the crankpin, 
+compression forces
+ as the piston moves downwards, and 
+tensile forces
+ as the piston moves upwards.
+[
+17
+]
+ These forces are proportional to the engine speed (RPM) squared.
+
+Failure of a connecting rod, often called "throwing a rod", often forces the broken rod through the side of the crankcase and thereby renders the engine irreparable.
+[
+18
+]
+ Common causes of connecting rod failure are tensile failure from high engine speeds, the impact force when the piston hits a valve (due to a valvetrain problem), rod bearing failure (usually due to a lubrication problem), or incorrect installation of the connecting rod.
+[
+19
+]
+[
+20
+]
+[
+21
+]
+[
+22
+]
+
+Cylinder wear
+[
+edit
+]
+
+The sideways force exerted on the piston through the connecting rod by the 
+crankshaft
+ can cause the 
+cylinders
+ to wear into an oval shape. This significantly reduces engine performance, since the circular 
+piston rings
+ are unable to properly seal against the oval-shaped cylinder walls.
+
+The amount of sideways force is proportional to the angle of the connecting rod, therefore longer connecting rods will reduce the amount of sideways force and engine wear. However, the maximum length of a connecting rod is constrained by the engine block size; the 
+stroke length
+ plus the connecting rod length must not result in the piston travelling past the top of the engine block.
+
+Master-and-slave rods
+[
+edit
+]
+
+Operating principle of a radial engine
+Master–slave rods in the 1916–1918 
+Renault 8G
+ V8 aircraft engine
+
+Radial engines
+ typically use master-and-slave connecting rods, whereby one piston (the uppermost piston in the animation), has a master rod with a direct attachment to the crankshaft. The remaining pistons pin their connecting rods' attachments to rings around the edge of the master rod.
+
+Multi-bank engines with many cylinders, such as 
+V12 engines
+, have little space available for many connecting rod journals on a limited length of crankshaft. The simplest solution, as used in most road car engines, is for each pair of cylinders to share a 
+crank journal
+, but this reduces the size of the rod bearings and means that matching (i.e. opposite) cylinders in the different banks are slightly offset along the crankshaft axis (which creates a 
+rocking couple
+). Another solution is to use master-and-slave connecting rods, where the master rod also includes one or more ring pins which are connected to the big ends of slave rods on other cylinders. A drawback of master–slave rods is that the stroke lengths of all slave pistons not located 180° from the master piston will always be slightly longer than that of the master piston, which increases vibration in V engines.
+
+One of the most complicated examples of master-and-slave connecting rods is the 24-cylinder 
+Junkers Jumo 222
+ experimental airplane engine developed for World War II. This engine consisted of six banks of cylinders, each with four cylinders per bank. Each "layer" of six cylinders used one master connecting rod, with the other five cylinders using slave rods.
+[
+23
+]
+ Approximately 300 test engines were built, but the engine did not reach production.
+
+Fork-and-blade rods
+[
+edit
+]
+
+Fork and blade rods
+
+This section 
+needs 
+more citations
+.
+ Please help 
+improve this section
+ by 
+adding citations to reliable sources
+. Unsourced material may be challenged and 
+removed
+.
+ 
+(
+August 2022
+)
+ (
+Learn how and when to remove this message
+)
+
+Fork-and-blade rods, also known as "split big-end rods", have been used on 
+V-twin
+ motorcycle engines and 
+V12
+ aircraft engines.
+[
+24
+]
+ For each pair of cylinders, a "fork" rod is split in two at the big end and the "blade" rod from the opposing cylinder is thinned to fit into this gap in the fork. This arrangement removes the 
+rocking couple
+ that is caused when cylinder pairs are offset along the crankshaft.
+
+A common arrangement for the big-end bearing is for the fork rod to have a single wide bearing sleeve that spans the whole width of the rod, including the central gap. The blade rod then runs, not directly on the crankpin, but on the outside of this sleeve. This causes the two rods to oscillate back and forth (instead of rotating relative to each other), which reduces the forces on the bearing and the surface speed. However, the bearing movement also becomes reciprocating rather than continuously rotating, which is a more difficult problem for lubrication.
+
+Notable engines to use fork-and-blade rods include the 
+Rolls-Royce Merlin
+ V12 aircraft engine, 
+EMD
+ two-stroke Diesel engines, and various 
+Harley Davidson
+ V-twin motorcycle engines.
+
+See also
+[
+edit
+]
+
+Wikimedia Commons has media related to 
+Connecting rods
+.
+
+Hydrolock
+
+List of auto parts
+
+Steam locomotive components
+
+References
+[
+edit
+]
+
+↑
+ 
+"Connecting Rods and Bearings"
+. 
+Engine Builder Magazine
+. 25 October 2010
+. Retrieved 
+21 August
+ 2022
+.
+
+↑
+ 
+"Con rods link pistons and crankshaft | Perkins"
+. 
+www.perkins.com
+. Retrieved 
+21 August
+ 2022
+.
+
+↑
+ 
+"What is Con Rod?"
+. 
+accurateengg.com
+. 22 November 2019. Archived from 
+the original
+ on 5 February 2023
+. Retrieved 
+21 August
+ 2022
+.
+
+↑
+ 
+Yamagata, H. (2005). 
+The Science and Technology of Materials in Automotive Engines
+. Woodhead Publishing in materials The science and technology of materials in automotive engines. Elsevier Science. p.
+ 
+207. 
+ISBN
+ 
+978-1-84569-085-4
+.
+
+↑
+ 
+Lyon, Robert L. 
+Steam Automobile Vol. 13, No. 3
+. SACA.
+
+↑
+ 
+"Machine hydraulique"
+. 
+Bibracte Museum
+.
+
+↑
+ 
+L’exposition «
+ 
+Les Premières Villes de l’ouest
+ 
+», en quelques mots…
+
+↑
+ 
+Ritti, Tullia; Grewe, Klaus; Kessener, Paul (2007). 
+A Relief of a Water-powered Stone Saw Mill on a Sarcophagus at Hierapolis and its Implication
+. Vol.
+ 
+20. p.
+ 
+161. 
+Because of the findings at Ephesus and Gerasa the invention of the crank and connecting rod system has had to be redated from the 13th to the 6th c; now the Hierapolis relief takes it back another three centuries, which confirms that water-powered stone saw mills were indeed in use when it change the world of engines. 
+Ausonius
+ wrote his Mosella.
+ 
+{{
+cite book
+}}
+: 
+|
+periodical=
+ ignored (
+help
+)
+
+↑
+ 
+Ahmad Y Hassan
+. 
+"The Crank-Connecting Rod System in a Continuously Rotating Machine"
+.
+
+↑
+ 
+Sally Ganchy; Sarah Gancher (2009), 
+Islam and Science, Medicine, and Technology
+, The Rosen Publishing Group, p.
+ 
+41, 
+ISBN
+ 
+978-1-4358-5066-8
+
+1
+ 
+2
+ 
+White, Lynn Jr.
+ (1962). 
+Medieval Technology and Social Change
+. Oxford: At the Clarendon Press. 
+However, that al-Jazari did not entirely grasp the meaning of the crank for joining reciprocating with rotary motion is shown by his extraordinarily complex pump powered through a cog-wheel mounted eccentrically on its axle.
+
+↑
+ 
+"Steam Locomotive Glossary"
+. 
+www.railway-technical.com
+. Archived from 
+the original
+ on 2008-01-28
+. Retrieved 
+2016-02-05
+.
+
+↑
+ 
+Dempsey, G.D.; Clark, D. Kinnear (2015). 
+The Victorian Steam Locomotive: Its Design & Development 1804-1879
+. Barnsley, England: Pen & Sword Transport. pp.
+ 
+27–
+28. 
+ISBN
+ 
+978-1-47382-323-5
+ 
+–
+ via Google Books.
+
+↑
+ 
+Ahrons, E.L. (1921). Neale, R.E. (ed.). 
+Steam Locomotive Construction and Maintenance
+. Pitman's Technical Primer Series. London: The Locomotive Publishing Co. Ltd. pp.
+ 
+74–
+78 
+–
+ via Google Books.
+
+↑
+ 
+White, John H. Jr. (1979). 
+A History of the American Locomotive: Its Development, 1830-1880
+. New York: Dover Publications. p.
+ 
+185. 
+ISBN
+ 
+9780486238180
+ 
+–
+ via Google books.
+
+↑
+ 
+Yamagata 2005
+, p.
+ 
+7
+
+↑
+ 
+"Causes of Failure With a Connecting Rod"
+. 
+www.itstillruns.com
+. Retrieved 
+21 September
+ 2019
+.
+
+↑
+ 
+"What does it mean to "throw a rod"?"
+. 
+Car Talk
+. April 1990
+. Retrieved 
+2016-02-05
+.
+
+↑
+ 
+"Preventing Connecting Rod Failures"
+. 
+www.enginebuildermag.com
+. 15 March 2017
+. Retrieved 
+21 September
+ 2019
+.
+
+↑
+ 
+"How to eliminate connecting rod failures"
+. 
+www.hotrod.com
+. November 2003
+. Retrieved 
+21 September
+ 2019
+.
+
+↑
+ 
+"Probable Cause of Most Rod Failures"
+. 
+www.arcracing.blogspot.com
+. 1 June 1999
+. Retrieved 
+21 September
+ 2019
+.
+
+↑
+ 
+"Emerson Bearing Extreme Applications"
+. 
+www.emersonbearing.com
+. Retrieved 
+2016-02-05
+.
+
+↑
+ 
+"Image"
+. Archived from 
+the original
+ on 2014-04-13
+. Retrieved 
+2014-07-11
+.
+
+↑
+ 
+"Drysdale Godzilla V-Twin"
+. 
+thekneeslider.com
+. Retrieved 
+26 September
+ 2019
+.
+
+v
+t
+e
+Internal combustion engine
+Part of the 
+Automobile
+ series
+Engine block
+ and
+ rotating assembly
+
+Balance shaft
+
+Block heater
+
+Bore
+
+Connecting rod
+
+Crankcase
+
+Crankcase ventilation system (PCV valve)
+
+Crankpin
+
+Crankshaft
+
+Core plug (freeze plug)
+
+Cylinder
+ (
+bank
+, 
+layout
+)
+
+Displacement
+
+Flywheel
+
+Firing order
+
+Stroke
+
+Main bearing
+
+Piston
+
+Piston ring
+
+Starter ring gear
+
+Wrist pin
+
+Valvetrain
+ and
+ 
+Cylinder head
+
+Flathead layout
+
+Overhead camshaft layout
+
+Overhead valve (pushrod) layout
+
+Tappet / lifter
+
+Camshaft
+
+Chest
+
+Combustion chamber
+
+Compression ratio
+
+Head gasket
+
+Rocker arm
+
+Timing belt
+
+Valve
+
+Forced induction
+
+Blowoff valve
+
+Boost controller
+
+Intercooler
+
+Supercharger
+
+Turbocharger
+
+Fuel system
+
+Diesel engine
+
+Petrol engine
+
+Carburetor
+
+Fuel filter
+
+Fuel injection
+
+Fuel pump
+
+Fuel tank
+
+Ignition
+
+Magneto
+
+Compression ignition
+
+Coil-on-plug
+
+Distributor
+
+Glow plug
+
+Ignition coil
+
+Spark plug
+
+Spark plug wires
+
+Capacitor discharge ignition
+
+Engine management
+
+Engine control unit (ECU)
+
+Electrical system
+
+Alternator
+
+Battery
+
+Dynamo
+
+Starter motor
+
+Intake system
+
+Airbox
+
+Air filter
+
+Idle air control actuator
+
+Inlet manifold
+
+MAP sensor
+
+MAF sensor
+
+Throttle
+
+Throttle position sensor
+
+Exhaust system
+
+Catalytic converter
+
+Diesel particulate filter
+
+Gasoline particulate filter
+
+EGT sensor
+
+Exhaust manifold
+
+Muffler
+
+Oxygen sensor
+
+Cooling system
+
+Air cooling
+
+Water cooling
+
+Electric fan
+
+Radiator
+
+Thermostat
+
+Viscous fan (fan clutch)
+
+Lubrication
+
+Oil
+
+Oil filter
+
+Oil pump
+
+Sump (
+wet
+, 
+dry
+)
+
+Other
+
+Knocking / pinging
+
+Power band
+
+Stratified charge
+
+Top dead centre
+
+Portal
+
+Category
+
+v
+t
+e
+Steam engines
+Operating cycle
+
+Atmospheric
+
+Watt
+
+Cornish
+
+Compound
+
+Uniflow
+
+Valves
+Valves
+
+Slide
+
+D slide
+
+Piston
+
+Drop
+
+Corliss
+
+Poppet
+
+Sleeve
+
+Bash
+
+Valve gear
+
+Gab
+
+Stephenson link
+
+Joy
+
+Walschaerts
+
+Allan
+
+Baker
+
+Corliss
+
+Lentz
+
+Caprotti
+
+Gresley conjugated
+
+Southern
+
+Mechanisms
+
+Beam
+
+Cataract
+
+Centrifugal governor
+
+Connecting rod
+
+Crank
+
+Crankshaft
+
+Tusi couple
+ 
+hypocycloidal
+ 
+straight line mechanism
+
+Link chain
+
+Parallel motion
+
+Plate chain
+
+Rotative beam
+
+Sun and planet gear
+
+Watt's linkage
+
+Boilers
+Simple boilers
+
+Haystack
+
+Wagon
+
+Egg-ended
+
+Box
+
+Flued
+
+Cornish
+
+Lancashire
+
+Fire-tube boilers
+
+Locomotive
+
+Scotch
+
+Launch
+
+Water-tube boilers
+
+Babcock & Wilcox
+
+Field-tube
+
+Sentinel
+
+Stirling
+
+Thimble tube
+
+Three-drum
+
+Yarrow
+
+Boiler feed
+
+Feedwater heater
+
+Feedwater pump
+
+Injector
+
+Cylinder
+
+Locomotive
+
+Oscillating
+
+Single- and double-acting
+
+Condenser
+
+Condensing steam locomotive
+
+Jet
+
+Kirchweger
+
+Watt's separate
+
+"Pickle-pot"
+
+Surface
+
+Other
+
+Blowback
+
+Crosshead
+
+Cutoff
+
+Expansion valve
+
+Hydrolock
+
+Piston
+
+Reciprocating engine
+
+Return connecting rod engine
+
+Six-column beam engine
+
+Steeple engine
+
+Safety valve
+
+Steeple compound engine
+
+Stroke
+
+Working fluid
+
+History
+Precursors
+
+Savery Engine
+ (1698)
+
+Newcomen engine
+
+Newcomen Memorial Engine
+ (1725)
+
+Fairbottom Bobs
+ (1760)
+
+Elsecar Engine
+ (1795)
+
+Watt engine
+Beam
+
+Kinneil Engine
+ (1768)
+
+Old Bess
+ (1777)
+
+Chacewater Mine engine
+ (1778)
+
+Smethwick Engine
+ (1779)
+
+Resolution
+ (1781)
+
+Rotative beam
+
+Soho Manufactory engine
+ (1782)
+
+Bradley Works engine
+ (1783)
+
+Whitbread Engine
+ (1785)
+
+National Museum of Scotland engine
+ (1786)
+
+Lap Engine
+ (1788)
+
+High-pressure
+
+Richard Trevithick
+
+Puffing Devil
+ (1801)
+
+London Steam Carriage
+ (1803)
+
+"Coalbrookdale Locomotive"
+ (1803)
+
+"Pen-y-Darren" locomotive
+ (1804)
+
+Compound
+
+Woolf's compound engine
+ (1803)
+
+Murray
+
+Murray's Hypocycloidal Engine
+ (1805)
+
+Salamanca
+ (1812)
+
+High-speed
+
+Porter-Allen
+ (1862)
+
+Ljungström
+ (1908)
+
+See also
+
+Glossary of steam locomotive components
+
+History of steam road vehicles
+
+Cugnot's 
+fardier à vapeur
+ (1769)
+
+Murdoch's model steam carriage
+ (1784)
+
+Lean's Engine Reporter
+
+List of steam technology patents
+
+Modern steam
+
+Stationary steam engine
+
+Timeline of steam power
+
+Water-returning engine
+
+v
+t
+e
+Aircraft
+ 
+piston engine
+ components, systems and terminology
+Piston engines
+Mechanical
+components
+
+Camshaft
+
+Connecting rod
+
+Crankpin
+
+Crankshaft
+
+Cylinder
+
+Cylinder head
+
+Gudgeon pin
+
+Hydraulic tappet
+
+Main bearing
+
+Obturator ring
+
+Oil pump
+
+Piston
+
+Piston ring
+
+Poppet valve
+
+Pushrod
+
+Rocker arm
+
+Sleeve valve
+
+Tappet
+
+Electrical
+components
+
+Alternator
+
+Capacitor discharge ignition
+
+Dual ignition
+
+Electronic fuel injection
+
+Generator
+
+Ignition system
+
+Magneto
+
+Spark plug
+
+Starter
+
+Terminology
+
+Air-cooled
+
+Aircraft engine starting
+
+Bore
+
+Compression ratio
+
+Dead centre
+
+Engine displacement
+
+Four-stroke engine
+
+Horsepower
+
+Ignition timing
+
+Manifold pressure
+
+Mean effective pressure
+
+Naturally aspirated
+
+Monosoupape
+
+Overhead camshaft
+
+Overhead valve engine
+
+Rotary engine
+
+Shock cooling
+
+Stroke
+
+Time between overhauls
+
+Two-stroke engine
+
+Valve timing
+
+Volumetric efficiency
+
+Propellers
+Components
+
+Propeller governor
+
+Propeller speed reduction unit
+
+Spinner
+
+Terminology
+
+Autofeather
+
+Blade pitch
+
+Constant-speed
+
+Contra-rotating
+
+Counter-rotating
+
+Scimitar
+
+Single-blade
+
+Variable-pitch
+
+Engine instruments
+
+Annunciator panel
+
+EFIS
+
+EICAS
+
+Flight data recorder
+
+Glass cockpit
+
+Hobbs meter
+
+Tachometer
+
+Engine controls
+
+Carburetor heat
+
+Throttle
+
+Fuel
+ and induction
+system
+
+Avgas
+
+Carburetor
+
+Fuel injection
+
+Gascolator
+
+Inlet manifold
+
+Intercooler
+
+Pressure carburetor
+
+Supercharger
+
+Turbocharger
+
+Updraft carburetor
+
+Other systems
+
+Auxiliary power unit
+
+Coffman starter
+
+Hydraulic system
+
+Ice protection system
+
+Recoil start
+
+Authority control databases
+ 
+GND
+
+Retrieved from "
+https://en.wikipedia.org/w/index.php?title=Connecting_rod&oldid=1385154929
+"
+
+Categories
+: 
+Engine technology
+Locomotive parts
+Linkages (mechanical)
+Hidden categories: 
+Articles with short description
+Short description is different from Wikidata
+CS1 errors: periodical ignored
+All articles with unsourced statements
+Articles with unsourced statements from August 2022
+Articles needing additional references from August 2022
+All articles needing additional references
+Commons category link is on Wikidata

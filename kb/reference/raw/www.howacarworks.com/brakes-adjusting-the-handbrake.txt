@@ -1,0 +1,268 @@
+Close
+
+Basics
+
+Bodywork
+
+Brakes
+
+Electrical systems
+
+Cooling systems
+
+Accessories
+
+Engine
+
+Fuel systems
+
+Ignition System
+
+Steering
+
+Suspension
+
+Transmission
+
+Wheels and Tyres
+
+Technology
+
+Modifications
+
+Advanced Driving
+
+Enjoy a richer experience on our 
+free app!
+
+iOS
+
+Android
+
+Adjusting the handbrake
+
+in 
+Brakes
+
+If you have tightened the 
+
+brake shoes
+
+ so that there is no excess travel before they come on, yet the handbrake 
+
+lever
+
+ still pulls up a long way, the cable has probably stretched and must be adjusted.
+
+The handbrake
+
+ The handbrake provides some braking effect if the hydraulic system fails, but it is primarily a parking brake. It acts on the same brake drums or discs as the hydraulic system, but separately, and it must be adjusted separately. Some systems have a primary and a secondary cable. On this one the secondary cable operates the brakes through a yoke attached by a clevis pin to the primary cable. 
+
+There are many types of adjuster, but they all have the same effect that of shortening or lengthening the cable.
+
+Disc brakes
+
+ The handbrake pads on some disc brakes are separate from the pads operated by the hydraulic system. A single adjustment compensates for wear on separate pads and for cable stretch. 
+
+Some are inside the car, at the base of the handbrake lever. Most, however, are underneath the car - and are probably dirty and rusty.
+
+Whenever you work under the car, always put it on firm supports such as 
+
+axle
+
+ stands. Chock the wheels remaining on the 
+
+ground
+
+.
+
+About two hours before you plan to do the job, squirt 
+
+penetrating oil
+
+ on to all the nuts and screw threads you will unscrew. This gives the oil time to free any seized parts.
+
+Bowden cable
+
+ The adjustment for the enclosed Bowden cable is located on a bracket. 
+
+Also lubricate with 
+
+engine
+
+ oil all the pivots and 
+linkages
+ that are operated when the handbrake is applied - they tend to 
+
+seize
+
+ due to road dirt, grit and corrosion. Make sure that the cable or rods move freely in their covering 
+sleeves
+ or gaiters.
+
+How other systems work
+
+ On some handbrake systems, a primary cable runs through a pulley on the rear axle to a relax lever, which operates the brakes through a secondary cable. It adjusts at the lever.
+
+Another type of handbrake has a single enclosed cable, called a Bowden cable, which runs directly to one brake drum and operates the other by means of a transverse rod.
+
+ Adjusting twin cables
+
+ Remove the rubber cover on the handbrake to reach the adjusters.
+
+Raise the rear wheels clear of the ground and support them on axle stands. Chock the front wheels and fully release the handbrake.
+
+The adjusters are inside the car, at the lower end of the handbrake lever. Pull away the covering or carpeting.
+
+ Hold the adjuster nut with a spanner and slacken off the locknut a few turns.
+
+The threaded end of each cable has one or two nuts. If there are two, grip each with a spanner and screw them apart, freeing the locknut.
+
+Hold the lower end of one rod with a pair of pliers to stop it turning, or 
+
+fit
+
+ a screwdriver into the front end of the rod if that is slotted.
+
+Turn the lower nut 
+
+clockwise
+
+ down the thread, drawing the rod forward. Stop turning when the handbrake lever can be pulled up only three to five 'clicks'. Adjust the other rod by the same amount.
+
+ Grip the hexagon on the cable with pliers and adjust the adjuster nut, and tighten the locknut.
+
+Pull the handbrake lever 'on' until slight 
+
+resistance
+
+ is felt at the lever; then try turning each rear wheel. Each should turn with equal resistance.
+
+If they do not, tighten the cable on the slacker side until both feel equal. Tighten the locknuts.
+
+Check that, with the handbrake released, both wheels turn freely. If not, ease back the adjustment and recheck.
+
+ Screwed sleeve adjuster
+
+ Slacken the locknut and tighten the nut on the sleeve adjuster.
+
+Raise the rear wheels clear of the ground, and support them on axle stands. Chock the front wheels.
+
+The adjuster is underneath the car, in the centre and just in front of the rear wheels.
+
+Put the handbrake lever to 'off'. Without pressing the release button, pull it on three clicks.
+
+Exact details of the adjuster vary considerably from car to car, but there is probably a pair of nuts on the adjuster rod - one an adjuster nut on a screwed sleeve, the other a locknut to hold it firmly. Loosen the locknut and screw it back three or four threads.
+
+Turn the adjuster nut clockwise until the raised wheel can be turned only with firm hand 
+
+force
+
+.
+
+Apply the handbrake and check that the wheels do not bind when it is released. If they do, readjust. Tighten the locknut.
+
+ Bowden cable adjustment
+
+ Screw the adjuster nut along the cable casing until there is resistance.
+
+Raise the wheels on which the handbrake operates clear of the ground, and support that end of the car on axle stands. Chock the other wheels. Pull the handbrake lever on three clicks.
+
+Loosen the locknut and screw it back along the threaded part of the outer casing a few turns. Screw the adjuster nut in the same direction until some resistance is felt on the cable.
+
+Turn a wheel - it should turn only with firm hand force. Move the adjuster again if necessary, until it does.
+
+When the wheel movement is correct, hold the adjuster nut with one spanner and tighten the locknut on to it with another.
+
+ Adjusting primary and secondary cables
+
+ Some systems have three cables, one from the handbrake and two going to the wheels, which are connected to an equaliser. All three can be adjusted.
+
+Some cars have a pair of handbrake cables separated by a 
+
+relay
+
+ lever located under the car.
+
+A primary cable runs from the handbrake lever to the relay lever; a 
+
+secondary
+
+ cable goes from the relay lever to the brakes.
+
+Set the handbrake lever one or two clicks 'on'. Jack up the car and support it securely on axle stands. Chock the unbraked wheels.
+
+Free any locknuts, then tighten the cable that has the most slack until it is taut. Repeat the procedure with the second cable, then tighten the locknuts.
+
+ Equalising cable
+
+ Pull out the split pin and remove the clevis pin to release the fork.
+
+Sometimes the adjustment is on an equalising unit mounted on the rear axle, or on a fork at the end of a rod or cable just before it reaches the brake backplate.
+
+A clevis pin holds the fork to a lever on the backplate. Take out the split pin which holds the clevis pin: remove the clevis pin.
+
+ Screw back the adjuster nut behind the clevis-pin fork.
+
+Pull the handbrake lever until it engages on the second notch.
+
+Loosen the locknut and screw back the adjuster nut until the clevis-pin holes in the fork are just in line with the hole in the lever on the backplate.
+
+Tighten the locknut and refit the clevis pin with a new split pin.
+
+ Disc-pad handbrake
+
+ After adjusting, hold the adjuster nut steady while tightening the locknut. 
+
+On most cars with all-round 
+
+disc brakes
+
+, the handbrake operates on the rear discs, but on a few cars it operates on the front discs. A single adjustment takes up stretch on the handbrake operating cable, and compensates for wear on the 
+pads
+ (if the pads are separate from those operated by the 
+
+hydraulic system
+
+).
+
+Raise the wheels clear of the ground, and support the vehicle on axle stands. Chock the other wheels. Set the handbrake to off.
+
+With a large, open-ended spanner, loosen and unscrew a few turns the large, thin locknut on the back of the brake 
+
+caliper
+
+.
+
+With a smaller open-ended spanner, turn the adjustment nut clockwise until it becomes stiff.
+
+The 
+
+heel
+
+ of the cast-metal lever arm should press against the back of one pad, and the wheel should be hard to turn by hand.
+
+Read more
+
+Replacing a handbrake cable
+
+The handbrake on most cars is a mechanical 
+linkage
+ of rods and cables, operated by a 
+lever
+ on...
+
+Adjusting a disc handbrake
+
+Most cars are still fitted with drums on the back wheels with the handbrake
+operating directly on...
+
+Checking and renewing brake cables
+
+Handbrake cable layouts vary from car to car, but have only a limited range of types of component.
+
+We're making the ultimate video course.
+
+Start watching →
+
+You can preview the video course here

@@ -1,0 +1,211 @@
+Close
+
+Basics
+
+Bodywork
+
+Brakes
+
+Electrical systems
+
+Cooling systems
+
+Accessories
+
+Engine
+
+Fuel systems
+
+Ignition System
+
+Steering
+
+Suspension
+
+Transmission
+
+Wheels and Tyres
+
+Technology
+
+Modifications
+
+Advanced Driving
+
+Enjoy a richer experience on our 
+free app!
+
+iOS
+
+Android
+
+How a car clutch works
+
+in 
+Basics
+
+The first stage in the 
+
+transmission
+
+ of a car with a manual gearbox is the 
+
+clutch
+
+.
+
+How the clutch works
+
+It transmits 
+
+engine
+
+ power to the 
+
+gear
+
+box, and allows transmission to be interrupted while a gear is selected to move off from a stationary position, or when gears are changed while the car is moving.
+
+Hydraulic clutch system
+
+Most cars use a 
+
+friction
+
+ clutch operated either by fluid (
+hydraulic
+) or, more commonly, by a cable.
+
+When a car is moving under power, the clutch is engaged. A 
+
+pressure plate
+
+ bolted to the 
+
+flywheel
+
+ exerts constant 
+
+force
+
+, by means of a 
+
+diaphragm
+
+ spring, on the driven 
+plate
+.
+
+Earlier cars have a series of 
+coil springs
+ at the back of the 
+
+pressure
+
+ plate, instead of a diaphragm spring.
+
+The driven (or friction) plate runs on a splined 
+
+input shaft
+
+, through which the power is transmitted to the gearbox. The plate has friction linings, similar to 
+
+brake
+
+ linings, on both its faces. This allows the drive to be taken up smoothly when the clutch is engaged.
+
+When the clutch is disengaged (pedal depressed), an arm pushes a release 
+
+bearing
+
+ against the centre of the diaphragm spring which releases the clamping pressure.
+
+The outer part of the pressure plate, which has a large friction surface, then no longer clamps the driven plate to the flywheel, so the transmission of power is interrupted and gears can be changed.
+
+Clutch engaged
+
+ The diaphragm spring is holding the driven plate.
+
+Clutch disengaged
+
+ The release bearing has depressed the diaphragm spring.
+
+When the clutch pedal is released, the 
+
+thrust bearing
+
+ is withdrawn and the diaphragm-spring load once again clamps the driven plate to the flywheel to resume the transmission of power.
+
+Some cars have a hydraulically operated clutch. Pressure on the clutch pedal inside the car activates a 
+
+piston
+
+ in a 
+
+master cylinder
+
+, which transmits the pressure through a fluid-filled pipe to a 
+
+slave cylinder
+
+ mounted on the 
+
+clutch housing
+
+.
+
+The slave-cylinder piston is connected to the clutch release arm.
+
+ Parts of the clutch
+
+The modern clutch has four main components: the cover plate (which incorporates a diaphragm spring), the pressure plate, the driven plate, and the release bearing.
+
+The cover plate is bolted to the flywheel, and the pressure plate exerts pressure on the driven plate through the diaphragm spring or through 
+
+coil
+
+ springs on earlier cars.
+
+The driven plate runs on a splined shaft between the pressure plate and flywheel.
+
+It is faced on each side with a friction material which grips the pressure plate and flywheel when fully engaged, and can slip by a controlled amount when the clutch pedal is partially depressed, allowing the drive to be taken up smoothly.
+
+Read more
+
+Replacing and renewing clutch cables
+
+If your car has a cable-operated 
+clutch
+ and you find that the 
+gears
+ are
+difficult to engage, ...
+
+Checking and removing a clutch master cylinder
+
+If a 
+clutch
+ fails to disengage fully when the pedal is pressed, the problem may be the 
+clutch
+...
+
+Adjusting the clutch
+
+To work efficiently, 
+the clutch
+ needs the right amount of play in the 
+linkage
+ between the foo...
+
+Driven wheel hubs
+
+The 
+hubs
+ of the driven wheels often look similar to those of undriven ones,
+but there are some ...
+
+We're making the ultimate video course.
+
+Start watching →
+
+You can preview the video course here

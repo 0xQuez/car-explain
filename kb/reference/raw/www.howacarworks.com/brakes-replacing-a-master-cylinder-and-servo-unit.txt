@@ -1,0 +1,304 @@
+Close
+
+Basics
+
+Bodywork
+
+Brakes
+
+Electrical systems
+
+Cooling systems
+
+Accessories
+
+Engine
+
+Fuel systems
+
+Ignition System
+
+Steering
+
+Suspension
+
+Transmission
+
+Wheels and Tyres
+
+Technology
+
+Modifications
+
+Advanced Driving
+
+Enjoy a richer experience on our 
+free app!
+
+iOS
+
+Android
+
+Replacing a master cylinder and servo unit
+
+in 
+Brakes
+
+Dual-circuit cylinder and servo
+
+ A tandem master cylinder serving a dual-circuit braking system and fitted to a vacuum servo unit.
+
+If a 
+
+master cylinder
+
+ is leaking replace it. The 
+
+cylinder
+
+ is usually mounted on the bulkhead separating the 
+
+engine
+
+ and car interior. It may be fitted with a 
+
+vacuum
+
+servo
+
+ unit.
+
+The master cylinder is normally connected to the 
+
+brake
+
+ pedal by a pushrod. On some cars, particularly those originally designed for left-hand drive, it may be positioned on the nearside of the engine compartment and linked to the pedal by a cross rod.
+
+A leaking or faulty servo unit should also be replaced. It may be faulty if the brake pedal is hard to push down, and all other brake faults have been eliminated (See 
+
+Bleeding the brakes
+
+).
+
+One-circuit cylinder
+
+ A master cylinder serving a single circuit braking system, and with no servo unit.
+
+Before replacing it, check the condition of the 
+
+air filter
+
+, which may be causing sluggish operation. It should be changed every three years, 36,000 miles or 60,000 km.
+
+Before you disconnect 
+
+brake lines
+
+ or electrical leads, such as those to the stop-lamp 
+
+switch
+
+ or fluid-level warning light, make a sketch of where each 
+fits
+. If the car has twin brake lines, this is vital. Tag them, and mark the cylinder body accordingly.
+
+Be careful to note the positions of washers, bushes and pedal 
+return springs
+. Check how the pushrod is fitted to the brake pedal - there may be more than one hole in the pedal arm.
+
+If you empty the 
+
+brake fluid
+
+ from the master cylinder, do not use the fluid again.
+
+ Preparing to remove the master cylinder
+
+ If the reservoir can be unplugged, remove it from the master cylinder. If it has not been emptied seal the bottom outlets with your fingers to catch any drips.
+
+The brake fluid can either be drained from the 
+
+reservoir
+
+ or left in and sealed. Generally it is better to drain the complete system.
+
+To drain the cylinder, open the offside front-wheel 
+
+bleed
+
+ nipple. If the car has a split system, open the offside rear-wheel nipple as well. If in doubt, open each bleed nipple in tum, front first then rear.
+
+Put a jar under each nipple and 
+
+pump
+
+ the brake pedal until the cylinder is empty. Avoid spilling brake fluid on the car paintwork, for it is corrosive. If some is accidentally spilled, wipe it off at once.
+
+If you leave the master cylinder full, 
+
+seal
+
+ the breather hole in the breather cap with adhesive tape. Or screw the cap down over a thin sheet of plastic.
+
+A small amount of fluid will still escape, so put plenty of rags under the cylinder and the brake lines.
+
+On some cars the reservoir is a separate unit that can be unplugged from the cylinder and refitted to the replacement.
+
+If it is full, seal the breather hole, and as you remove the reservoir quickly seal off the bottom outlets with your fingers, to catch drips.
+
+ Disconnecting a pushrod
+
+ To disconnect the pushrod, straighten the split pin and pull it out with pliers. Push the clevis pin out sideways.
+
+On most cars, the pushrod is linked to the brake-pedal arm by a clevis pin that is held in place by a split pin or clip.
+
+The 
+
+linkage
+
+ may be so high up the pedal arm that you have to remove a parcel shelf or trim panel to reach it.
+
+Straighten the split pin and pull it out with pliers. Push the clevis pin out sideways.
+
+When reassembling, use a new split pin, and be sure to link the rod to the correct hole.
+
+If the linkage is hard to reach, try pushing the pin through a strip of adhesive tape, then wrap the tape round your finger to hold it while you locate the hole.
+
+ Disconnecting a VW pushrod
+
+ On some old VW cars, the pushrod can be pulled straight out of the master cylinder. On reassembly, its length may need adjusting by means of the locknut.
+
+On some VW cars, the pushrod can be pulled straight out of the master cylinder; it does not have to be detached from the brake pedal. Check the type in the workshop manual.
+
+When reassembling, you may have to adjust the length of the pushrod. Slacken the locknut and turn the rod so that there is about 1/25 in. (1 mm) of free play between the ball end of the rod and its seating in the cylinder 
+
+piston
+
+.
+
+On cars with a tandem master cylinder, make sure the pedal-stop adjustment allows the pedal full movement, so if one system fails it can operate on the other.
+
+ Removing the master cylinder
+
+ Mark the brake pipes to the master cylinder with tags to aid refitting, then uncouple them.
+
+Uncouple the brake pipes to the master cylinder; seal the pipes to prevent spillage, or allow the fluid to drain into a jar.
+
+Disconnect any electrical leads, such as those to the fluid-level warning light or stop-lamp switch.
+
+You may also have to disconnect any other parts that are in the way, such as the choke or throttle cables.
+
+ Undo the bolts that hold the master cylinder to the servo unit or the bulkhead.
+
+Generally, the master cylinder is secured by two nuts and 
+studs
+, or nuts and bolts. Sometimes there is also a bracket holding it to the inside of the wing.
+
+On VW Beetles, the master cylinder is inside the front luggage compartment and is unbolted from inside the front wheel arch. Remove the wheel to get at the nuts.
+
+Remove the bolts holding the cylinder and lift it off, taking care not to drop any washers.
+
+ Often the cylinder can be removed with the pipes still in place - as shown - if they are long enough to let you move it to one side. Take care not to drop washers. Check any seal between it and the servo unit.
+
+After fitting the new master cylinder, screw up pipe unions by hand at first, then tighten them with a spanner they are easily cross-threaded.
+
+When reassembly is completed, refill an empty reservoir with brake fluid. Whether or not the reservoir has been emptied, bleed the brakes. Top up the reservoir.
+
+ Replacing a servo unit
+
+ Disconnect the servo unit from the master cylinder. Check the condition of any seal between the servo and cylinder, and fit a new seal if necessary.
+
+When renewing the servo unit alone, it may be possible to dismount the master cylinder without disconnecting the brake pipes - they may be long enough to allow it to be moved to one side.
+
+If so, there is no need to drain the master cylinder. If not, disconnect the 
+
+push rod
+
+ and remove the master cylinder as described.
+
+If there is a seal between the servo and the master cylinder, check its condition and renew if necessary.
+
+ Not how the vacuum hose is connected to the servo, and then disconnect it by slackening the hose clip.
+
+Make a sketch of the way the servo pushrod is connected to the brake pedal, and how the vacuum 
+
+hose
+
+ is connected to the servo. Disconnect them both.
+
+Unbolt the servo unit from its bracket on the bulkhead and withdraw it. If there is a 
+
+gasket
+
+ between the servo and the bulkhead, check whether it is worn; renew if necessary.
+
+When refitting a new unit, inspect the condition of the vacuum hose and renew if necessary. Make sure the clips are tight.
+
+If the master cylinder has been disconnected, bleed the system after reassembly is completed.
+
+Disconnect the servo unit from the master cylinder. Check the condition of any seal between the servo and cylinder, and fit a new seal if necessary.
+
+ Note how the servo unit is linked to the brake pedal, and then disconnect it. Unbolt the servo unit from its mounting bracket. Withdraw the servo unit. If there is a gasket between the servo and its mounting, check its condition and renew if worn.
+
+Note how the vacuum hose is connected to the servo, and then disconnect it by slackening the hose clip.
+
+Note how the servo unit is linked to the brake pedal, and then disconnect it. Unbolt the servo unit from its mounting braket. Withdraw the servo unit. If there is a gasket between the servo and its mounting, check condition and renew if worn.
+
+ Renewing a servo air filter
+
+ You do not usually have to remove a servo unit to get at the air filter. Reach it from inside the car or between the rear of the unit and the bulkhead.
+
+On most later cars, there is a felt air 
+
+filter
+
+ fitted on the rear of the servo unit, encircling the pushrod.
+
+It is not usually necessary to take off the servo in order to renew the filter. You should be able to reach it either between the rear of the unit and the bulkhead, or from inside the car.
+
+ Use a sharp knife to cut a new felt filter across its radius, making a sloping cut at an angle of about 45 degrees, in order to fit it to the pushrod.
+
+The filter is covered by a rubber gaiter. Slide the gaiter along the pushrod to expose the filter, and prise the filter off.
+
+Use a sharp knife to slit the new filter across its 
+
+radius
+
+, making the cut at an angle of approximately 45 degrees.
+
+Slip the filter over the pushrod, position it in its housing, and press the two ends of the filter together. Replace the rubber gaiter over the filter.
+
+Read more
+
+Looking for leaks in the brake system
+
+A spongy feel or increased pedal travel as you apply the footbrake could indicate a leak or air b...
+
+Adjusting the brakes
+
+A typical 
+braking system
+ uses 
+disc brakes
+ at the front of the car and 
+drum brakes
+ at the rear.
+
+How ABS works
+
+One of the most unnerving things that can happen in motoring is that you
+brake and one or more of...
+
+Bleeding the brakes
+
+Most car manufacturers recommend renewing the 
+hydraulic
+ 
+brake fluid
+ every 18 to 24 months.
+
+We're making the ultimate video course.
+
+Start watching →
+
+You can preview the video course here

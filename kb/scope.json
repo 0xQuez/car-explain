@@ -1,0 +1,28 @@
+{
+  "_note": "The lake keeps every fetched document. This file decides which documents are IN SCOPE for the v1 vehicle (front-engine, front-drive, petrol sedan). Excluded documents stay on disk and in the manifest, and can be re-included by deleting a row here. Chunk stage skips them.",
+  "vehicle": "2020 Toyota Corolla class: 1.8-2.0 L petrol, CVT, front-wheel drive",
+  "wrong_subject": [
+    {"title": "Injector", "why": "Steam/water ejector pump. Its own hatnote redirects fuel readers to 'Fuel injection'. Not a fuel injector."},
+    {"title": "Electro-galvanic oxygen sensor", "why": "Dissolved-oxygen probe for water and rebreathers, not an exhaust lambda sensor."},
+    {"title": "Air conditioning", "why": "Building HVAC. One hundred chunks, almost none about a car."}
+  ],
+  "out_of_scope_powertrain": [
+    "Diesel engine",
+    "Diesel exhaust",
+    "Diesel particulate filter",
+    "Hybrid vehicle drivetrain",
+    "Hydrogen internal combustion engine vehicle",
+    "Four-wheel drive",
+    "Quattro (four-wheel-drive system)",
+    "All-wheel drive vehicle",
+    "Front-engine, four-wheel-drive layout",
+    "Two-stroke engine",
+    "Two- and four-stroke engines",
+    "Six-stroke engine",
+    "Sleeve valve",
+    "Desmodromic valve"
+  ],
+  "keep_but_flag": [
+    {"title": "TM 9-8000 Principles of Automotive Vehicles (U.S. Army, 1985)", "why": "Correct but 1985-era and military. Kept for part-level mechanism, flagged so the agent can prefer newer sources."}
+  ]
+}

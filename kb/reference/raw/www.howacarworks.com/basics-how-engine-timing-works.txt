@@ -1,0 +1,269 @@
+Close
+
+Basics
+
+Bodywork
+
+Brakes
+
+Electrical systems
+
+Cooling systems
+
+Accessories
+
+Engine
+
+Fuel systems
+
+Ignition System
+
+Steering
+
+Suspension
+
+Transmission
+
+Wheels and Tyres
+
+Technology
+
+Modifications
+
+Advanced Driving
+
+Enjoy a richer experience on our 
+free app!
+
+iOS
+
+Android
+
+How engine timing works
+
+in 
+Basics
+
+Distributor
+
+ The distributor both sends the HT current to the correct sparkplug and ensures that it arrives at the best time for maximum efficiency.
+
+For an 
+
+engine
+
+ to work at its best, the 
+
+fuel
+
+/air mixture in each 
+
+cylinder
+
+ must fire just as the 
+
+piston
+
+ reaches top dead centre (
+
+TDC
+
+).
+
+It takes a certain time for the 
+spark-plug
+ to ignite the mixture and for the 
+
+combustion
+
+ to build up. This time stays roughly the same no 
+
+matter
+
+ how fast the 
+
+engine
+
+ is running.
+
+The timing mechanism is set to fire the plug a short time before the TDC. But because the mechanism is worked by the motion of the engine, this time would normally decrease as the engine ran faster, and the plug would fire too late.
+
+So a mechanical device is fitted to 
+
+advance
+
+ firing - make it happen earlier - with increasing engine speed.
+
+The load on an engine - whether it is pulling hard or cruising - also affects the timing.
+
+A lightly loaded engine works best if the 
+
+ignition
+
+ is advanced an extra amount. A second vacuum-operated device controls this independently of the first.
+
+ Centrifugal advance mechanism
+
+How the centrifugal weights work
+
+The 
+
+centrifugal advance mechanism
+
+ responds to engine speed. It is usually in the bottom of the 
+
+distributor
+
+ body under the contact-breaker baseplate.
+
+Two steel weights are attached to a revolving 
+plate
+ on the distributor shaft by pivots, and held in the closed position by strong springs.
+
+As the engine speeds up, 
+
+centrifugal force
+
+ throws the weights outwards.
+
+They turn on their pivots, twisting the contact-breaker cam forwards so that the points open earlier, and the sparkplug fires earlier as the speed increases.
+
+ Vacuum advance mechanism
+
+Two types of triggering mechanism
+
+The 
+
+vacuum advance
+
+ mechanism responds to the 
+
+vacuum
+
+ in the engine inlet 
+
+manifold
+
+, which is caused by the suction of the moving pistons. When the engine is lightly loaded the vacuum increases.
+
+A narrow pipe runs from the manifold to a vacuum chamber on the distributor, inside which there is a flexible 
+
+diaphragm
+
+.
+
+As the vacuum increases, the diaphragm bends, moving a rod connected to its centre which causes the contact-breaker baseplate to swivel slightly. This moves the contact-breaker 
+
+heel
+
+ relative to the distributor cam and advances the ignition.
+
+When the engine is under load, vacuum decreases, the diaphragm springs back and the ignition is retarded to suit the changed conditions.
+
+ Adjusting the timing
+
+The usual way of adjusting the timing is to slacken the clamping bolt of the distributor and turn the whole unit slightly.
+
+The amount by which the two advance mechanisms change the timing is not adjustable.
+
+Some earlier distributors have a knurled nut on the vacuum advance mechanism, by which you can alter the timing as a whole (not just the action of the mechanism).
+
+ How electronic ignition works
+
+Many newer cars have an electronic 
+
+ignition system
+
+ which times the 
+
+spark
+
+ more precisely than a mechanical system.
+
+It also wears less, so that it is always at peak efficiency, and it overcomes one problem of a mechanical system: at high engine speeds a mechanical system does not work at peak efficiency.
+
+Electronic systems may be of the inductive 
+
+discharge
+
+ or capacitive discharge type.
+
+An inductive discharge system is the type usually fitted as original equipment on cars with electronic ignition. It produces high-tension (HT) 
+
+current
+
+ in the normal way: by switching low-tension (LT) current off and on in a 
+
+coil
+
+.
+
+In the simplest inductive discharge system, the transistor-assisted contacts (TAC) type, there is also a normal contact breaker.
+
+It carries only a very small current, which is fed to a power 
+
+transistor
+
+ which 
+switches
+ on and off the heavier LT current to the coil.
+
+The contact-breaker points are not eroded by the small current, so they stay clean for longer, and the gap seldom needs resetting.
+
+More advanced, fully electronic systems may not have points. Instead, the distributor contains another form of triggering device for the power transistor which relies on electrical pulses instead of a mechanical make-and-break method.
+
+In one type there is an electromagnetic coil and a revolving spiked rotor with one steel spike for each cylinder.
+
+Every time a spike moves past the coil it creates a small voltage which triggers the transistor.
+
+Some other types may have optical or magnetic triggers - they all perform the same function.
+
+A capacitive discharge (CD) system - used in some do-it-yourself kits produces HT current in the coil by sending a large pulse from a capacitor through the 
+
+primary winding
+
+.
+
+The capacitor is an electrical storage device which can be charged and discharged very rapidly.
+
+The 
+secondary windings
+ of the coil produce HT current both at the moment when the LT current in the primary windings is switched on, and at the moment it is switched off.
+
+Because a capacitor can give a very large pulse very fast, there is always a strong spark, irrespective of the speed of the engine.
+
+Read more
+
+Checking the high-tension circuit
+
+The high-tension (HT) or 
+secondary circuit
+ carries high-voltage electricity. It runs from the 
+...
+
+Checking for oil leaks
+
+If an 
+engine
+ needs topping up with fresh oil more than usual, or if you see a pool of oil under...
+
+Overhauling a Bosch distributor
+
+Bosch 
+distributors
+ are found on many different cars and are generally very
+reliable. But after ...
+
+Stroboscopic timing
+
+A 
+static timing check
+ with the 
+engine
+ stationary is never fully accurate. It does not allow f...
+
+We're making the ultimate video course.
+
+Start watching →
+
+You can preview the video course here

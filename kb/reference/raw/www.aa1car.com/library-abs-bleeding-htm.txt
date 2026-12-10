@@ -1,0 +1,195 @@
+Home
+,
+
+ Automotive Repair Library
+, 
+ Auto Parts
+, 
+Accessories
+, 
+ Tools & Equipment
+, 
+Manuals & Books
+, 
+Car BLOG
+, 
+Links
+, 
+Index
+
+Bleeding ABS Brake Systems
+
+Copyright AA1Car.com
+
+Anytime a brake system is opened to replace components such as calipers, wheel cylinders, the master cylinder, or brake lines or hoses, air gets inside. The air has to be removed by 
+bleeding the brakes
+ if you want a firm brake pedal. Air trapped in the lines, calipers or wheel cylinders will make the pedal feel soft and spongy. Air is compressible, so when the brakes are applied any air bubbles in the system must first be compressed before the hydraulic fluid will transmit pressure to apply the brakes.
+
+As a rule, the brake circuits on most vehicles with anti-lock brakes can be bled in the usual manner, provided no air has gotten into the ABS modulator assembly. If the only components you replaced were downstream of the modulator (calipers, wheel cylinders, brake hoses or lines), chances are normal bleeding procedures will clear the lines of any unwanted air.
+
+Brakes can be bled manually, with a power bleeder, injector tool or vacuum bleeder. It does not make any difference which method you use as long as all the lines and components are flushed with enough fluid to remove any trapped air bubbles or air pockets.
+
+The most common bleeding procedure is to bleed the brake furthest from the master cylinder first, then bleed the other brake that shares the same hydraulic circuit (which may be the other rear brake on a rear-wheel drive car or truck, or the opposite front brake on a front-wheel drive car or minivan). After these have been bled, you then bleed the other brake circuit starting with the furthest brake from the master cylinder.
+
+Always refer to the vehicle manufacturer's recommended bleeding sequence as this may vary from one application to another depending on how the system is configured. A good source for this information is AllDataDIY or Mitchell 1 DIY, or the 
+OEM Service Information Websites
+. 
+
+Air can become trapped inside the ABS unit if the master cylinder has
+run low on fluid,
+ or the brake lines on either side of the ABS unit have been disconnected or replaced.
+
+But what if you replaced the master cylinder, a brake line or valve ahead of the ABS modulator? Or, what if you had to replace the modulator or high pressure accumulator? Now you have a more difficult job ahead of you.
+
+Air can be very difficult to remove from an ABS modulator assembly because of all the nooks and crannies inside the unit. The modulator may have eight to 10, or more, ABS/traction control solenoid valves, plus various check valves and dead-end ports. Some ABS modulators have special bleed screws to help you vent the trapped air when bleeding the system. Others do not and require the use of a scan tool to cycle the ABS solenoids while you bleed the system.
+
+To better understand what may be required, let's look at some bleeding procedures for some common General Motors ABS systems.
+
+DELCO ABS-VI BLEEDING PROCEDURE
+
+Introduced in 1991 as an option on Saturn, Buick Skylark, Oldsmobile Cutlass Calais and Pontiac Grand Am models, the Delco ABS-VI anti-lock brake system has been used on a wide range of General Motors front-wheel-drive vehicles, including Chevrolet Lumina and APV, Chevrolet Beretta, Corsica and Cavalier, Pontiac Grand Prix, Sunbird, Oldsmobile Cutlass Supreme and Buick Regal. 
+
+The Delco VI system is a nonintegral ABS system with a conventional master brake cylinder and power booster. It has four wheel-speed sensors, but is a three-channel system. The front brakes are controlled separately, but the rear brakes share a common ABS circuit. 
+Attached to the master cylinder is the hydraulic modulator and motor pack assembly. The modulator is held by two banjo bolts at the master cylinder upper outlet ports, and two transfer tubes at the two lower outlet ports. An important service point to note here is that the two lower transfer tubes and O-rings must be replaced if the master cylinder and modulator are disconnected from one another. This is necessary to prevent leaks that could cause the brakes to fail.
+
+The modulator assembly has fluid chambers for all four brakes, two isolation solenoid valves, four check balls, a motor pack containing three bidirectional direct current motors with electromagnetic brakes (EMBs) and/or expansion spring brakes (ESBs), three ball screw assemblies, four pistons, a gear drive set and gear cover. The modulator motor pack, isolation solenoid valves, gear cover and individual gears are all serviceable parts and can be replaced separately.
+
+The brakes on GM cars equipped with Delco ABS-VI may be bled using manual, vacuum or pressure bleeding. The usual bleeding sequence is right rear, left rear, right front, left front.
+
+Before you begin, however, you must make sure the rear pistons in the Delco ABS-VI modulator are in the home position so the check balls are unseated. If this is not done, you won't be able to bleed the rear brake lines. There are two ways that this can be accomplished:
+With the Tech 1 or similar scan tool, select the F4 ABS Test mode, then select the F0 manual control option. You can now command the rear motor to drive the pistons to the home position.
+
+Without a scan tool, open the front bleeder screw at the modulator. There are two, so be sure you open the front one. Then bleed the modulator. Close the screw, then bleed both front brakes starting with the right one first. After checking for a firm pedal, drive the vehicle above three miles per hour. The controller will automatically reset the system by commanding the rear motor to run to the home position. Once this has occurred, you can stop the vehicle and bleed the rear brakes.
+
+DELPHI DBC-7 ABS
+
+Introduced on 1999 Buick Regal and Century, and Chevrolet Tracker, the 
+
+Delphi DBC-7 ABS Antilock Brake System
+ is the successor to the earlier Delco ABS-VI system. It replaced ABS-VI in 2000 on Chevrolet Impala, Monte Carlo, Malibu, Cavalier and Venture, Pontiac Sunfire and Montana, and Oldsmobile Cutlass and Silhouette.
+
+Unlike the earlier ABS-VI system, DBC-7 does not use motor driven plungers to cycle pressure in the brake lines. It uses solenoids like most other ABS systems. The Brake Pressure Modulator Valve has one inlet (apply) valve and one outlet (release) valve for each brake channel, plus two accumulators (one for each brake circuit). So the BPMV contains a total of six ABS valves for three channel system applications, eight ABS valves for four channel systems, or 10 ABS valves if the vehicle has TCS traction control. The inlet valves are normally open, and the outlet valves are normally closed. The solenoid for each valve is energized when the EBCM provides a ground to complete the circuit.
+
+The GM passenger car applications are all four-channel ABS systems, so each of the four BPMV outlets is connected to the brake line for a separate wheel. The lines are color coded for identification: 
+
+Left rear is purple;
+
+Right rear is yellow;
+
+Left front is red; and
+
+Right front is green.
+
+DBC-7 BLEEDING PROCEDURES
+
+Normal bleeding procedures can be used to bleed the individual brake lines provided no air has entered the ABS modulator. But if air has entered the modulator, the system will have to be bled using a pressure bleeder and scan tool:
+
+ Connect the pressure bleeder to the master cylinder reservoir.
+
+ Turn the ignition on.
+
+ With bleeder screws closed, pressurize the system to 35 psi.
+
+ Select the Automatic Bleed Procedure on the scan tool. The scan tool will then energize and cycle the ABS solenoids in the BPMV for one minute.
+
+After this, the scan tool will instruct you to bleed each wheel. During this step, the pump runs and the respective release valve cycles for one minute. This is repeated for each wheel. Finally, the scan tool performs a final 20 second cycling of the ABS solenoids to purge any remaining air.
+
+ Relieve pressure at the bleed tool and remove it from the master cylinder. Then check pedal height and feel to make sure all the air has been removed and the pedal is firm.
+
+BOSCH 5 ABS
+
+In 1995, Corvettes were equipped with a Bosch 5 ABS system, which replaced the previous Bosch ABS/ASR system. The Bosch 5 system was also used on 1996 to 1999 Chevy Caprice and Impala, Buick, Estate Wagon and Roadmaster, and Cadillac Deville, Eldorado, Fleetwood and Seville. The modulator assembly uses solenoids for each brake circuit, but there are no special bleeder valves or special scan tool bleed procedure. So the brakes can be bled conventionally. The sequence if right rear, left rear, right front and left front.
+
+BLEEDING OLDER INTEGRAL ABS SYSTEMS
+
+Integral ABS systems were discontinued long ago, but you may still encounter this type of ABS system on some older vehicles. The GM applications include the Delco III Powermaster system on 1989-91 Buick Regal, Oldsmobile Cutlass and Pontiac Grand Prix and GTU models. It is functionally similar to the Teves Mark 2, Bosch III and 
+Bendix 9
+ and 
+Bendix 10
+ integral ABS systems used on older GM, Ford and Chrysler vehicles.
+
+Integral ABS systems use a high pressure pump and accumulator for power assisted braking as well as anti-lock braking. As a rule, the accumulator must be depressurized before doing any type of brake repair work. Some of these systems can produce pressures of up to 2,700 psi, so never open a brake line or attempt to replace any of the ABS hydraulic components until the accumulator has been fully depressurized. This is done by pumping the brake pedal firmly 40 times with the ignition off.
+
+After repairs have been made, the lines can be bled manually, with a conventional power bleeder, injector tool or vacuum bleeder. With all of these methods, leave the key off so the ABS pump does not pressurize the accumulator. Each of the brakes can then be bled in the usual manner following the sequence recommended by the vehicle manufacturer. On the GM cars, the usual sequence is right rear, left rear, right front and left front. 
+
+If the master cylinder or ABS modulator has been replaced, or there is air in either unit, the ABS modulator will have to be bled using a specific procedure. On the older GM applications with the Powermaster III ABS system, here is the recommended procedure:
+
+ To bleed the isolation valves in the modulator, there are two bleeder screws. Start with the one toward the engine. Turn the ignition on and apply light pressure on the brake pedal. Open the bleeder screw and allow the fluid to flow until clear. Close the screw and do the same at the second bleeder screw. 
+
+ Depressurize the accumulator by pumping the pedal 40 times with the key off. Wait about two minutes for the brake fluid to de-aerate, then refill the fluid reservoir with DOT 3 brake fluid.
+
+ Now you can bleed the boost section. This is done by applying moderate pressure on the brake pedal and turning the ignition on for three seconds, then off. Repeat this a total of 10 times. Make sure the pedal feels firm when you have finished, and give the car a road test to make sure the brakes are working properly.
+
+Note: There is also a solenoid bleed test option you can use if you have a Tech 2 scan tool. This will cycle the hold and release solenoids to purge air from the booster.
+
+DODGE TRUCK WITH KELSEY-HAYES 4WAL ABS BLEEDING PROCEDURE
+
+The following is for a 
+Kelsey-Hayes 4WAL
+ ABS system from a Dodge Technical Service Bulletin 05-03-94. 
+
+If the front ABS valve has not been replaced, the brakes can be bled manually with vacuum equipment or a pressure bleeder in the following sequence: master cylinder, rear anti-lock valve, combination valve, front anti-lock valve, left rear wheel, right rear wheel, right front wheel, and finally the left front wheel. Bleed only one valve or wheel brake unit at a time. 
+
+If the master cylinder is being replaced, bench bleed the master cylinder before installing it.
+
+If the front ABS valve is being replaced, a special procedure is required:
+
+ Loosen bleed plug on new front valve about 1/4 to one full turn. Plug must be open to fully bleed upper and lower sections of front anti-lock valve.
+
+ Remove cap from bleed valve stem.
+
+ Install special Valve Depressor Tool 6670 on bleed valve stem. Slide notched side of tool onto boss that surrounds bleed valve stem. Stem must be held inward (in open position) to fully bleed upper section of new valve assembly.
+
+ Tighten thumbscrew on bleed tool 6670 just enough to push valve stem inward about 0.51-0.76 mm (0.020-0030 in.).
+
+ Apply brake pedal. Pedal will fall off significantly when bleed plug is properly open and bleed valve stem is correctly unseated (pressed inward) by tool.
+
+ Stroke brake pedal rapidly 5 to 10 times. This action will fill upper and lower sections of valve rapidly.
+
+ Bleed new valve assembly at each brake line fitting one at a time. Remember to close valve bleed plug before each brake pedal stroke. Continue bleeding until fluid flowing from fittings is clear and free of bubbles.
+
+ remove depressor tool from valve stem and install cap on stem. Then tighten bleed plug to 7-9 Nm 60-84 in.-lbs) torque.
+
+Note: If the original front ABS valve assembly is still in place, bleed plug and bleed valve do not have to be open during bleeding operations. Just bleed the valve assembly at each brake line fitting one at a time.
+
+A final note: Always check the factory service literature for any special procedures or tools that may be required when working on ABS brakes. 
+
+ More Brake Articles:
+
+Brake Fluid: A Hot Topic
+
+Bleeding Brakes
+
+Fixes For Common Brake Problems
+
+Antilock Brakes (ABS)
+
+ABS System Application Chart (by vehicle year, make & model)
+
+New ABS Diagnostic Testers
+
+Pulling ABS Diagnostic Codes
+
+Honda Antilock Brakes
+
+Chrysler Dodge Plymouth Minivan Bendix 10 Antilock Brakes
+
+GM Delphi DBC-7 ABS Antilock Brakes
+
+Jeep Bendix 9 Antilock Brakes
+
+Kelsey-Hayes RWAL Rear Wheel Antilock Brakes
+
+Kelsey-Hayes 4WAL Antilock Brakes
+
+Teves Mark 20 Antilock Brakes
+
+ Click Here to See More Carley Automotive Technical Articles
+
+Be sure to visit our other websites:
+
+OBD2HELP
+
+ScanToolHelp
+
+TROUBLE-CODES

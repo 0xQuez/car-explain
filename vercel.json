@@ -1,0 +1,8 @@
+{
+  "installCommand": "cd app && npm install --no-audit --no-fund",
+  "buildCommand": "cd app && npm run build",
+  "outputDirectory": "app/dist",
+  "functions": {
+    "api/ask.js": { "maxDuration": 30 }
+  }
+}

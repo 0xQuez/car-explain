@@ -1,0 +1,356 @@
+[
+ {
+  "component": "brake-booster",
+  "action": "corrected",
+  "old": "The pedal alone cannot produce enough force to stop a car quickly, so most cars use a brake booster [1].",
+  "new": "The pedal alone requires excessive force to stop a car quickly, so most cars use a brake booster."
+ },
+ {
+  "component": "brake-booster",
+  "action": "corrected",
+  "old": "The pedal alone requires excessive force to stop a car quickly, so most cars use a brake booster.",
+  "new": "The pedal alone requires excessive force to stop a car quickly, so most cars use a brake booster."
+ },
+ {
+  "component": "brake-pad",
+  "action": "corrected",
+  "old": "Its job is to press against the brake disc or drum to create friction.",
+  "new": "Brake pads press against the brake disc; brake shoes press against the drum."
+ },
+ {
+  "component": "connecting-rod",
+  "action": "corrected",
+  "old": "It converts the piston's reciprocating motion into crankshaft rotation [2].",
+  "new": "The connecting rod connects the piston to the crankshaft and transmits force; the crankshaft converts reciprocating piston motion into rotation."
+ },
+ {
+  "component": "connecting-rod",
+  "action": "corrected",
+  "old": "The connecting rod connects the piston to the crankshaft and transmits force; the crankshaft converts reciprocating piston motion into rotation.",
+  "new": "It transmits the piston's reciprocating motion to the crankshaft, which converts it into rotation."
+ },
+ {
+  "component": "crankshaft",
+  "action": "corrected",
+  "old": "The crankshaft also coordinates the firing order of the cylinders.",
+  "new": "The camshaft and ignition/injection timing coordinate the firing order; the crankshaft converts reciprocating piston motion into rotation."
+ },
+ {
+  "component": "cylinder-head",
+  "action": "corrected",
+  "old": "Its job is to control intake and exhaust gas flow through the valves.",
+  "new": "The valves, actuated by the valvetrain, control intake and exhaust gas flow; the cylinder head houses the valves and ports."
+ },
+ {
+  "component": "ecu",
+  "action": "corrected",
+  "old": "The check engine light typically illuminates when the ECU fails.",
+  "new": "The check engine light is typically turned on by the ECU when it detects an engine or emissions fault, not when the ECU itself fails."
+ },
+ {
+  "component": "fuse-box",
+  "action": "corrected",
+  "old": "A fuse can fail by blowing from a short circuit or overload, by a loose connection causing intermittent contact, or by being replaced with the wrong rating [1][2][5].",
+  "new": "A fuse can fail by blowing from a short circuit or overload. A loose fuse-holder connection can cause intermittent contact or overheating, and fitting a fuse with the wrong rating can leave the circuit unprotected or cause nuisance blowing."
+ },
+ {
+  "component": "lsd",
+  "action": "corrected",
+  "old": "Traction is reduced because torque is not transferred to the wheel with grip.",
+  "new": "In an open or failed limited-slip differential, traction can be reduced because torque is not transferred to the wheel with grip."
+ },
+ {
+  "component": "master-cylinder",
+  "action": "corrected",
+  "old": "When you push the pedal, the piston moves and displaces brake fluid from the reservoir into the brake lines, which applies the brakes.",
+  "new": "A piston pressurizes brake fluid in the master cylinder and forces it into the brake lines."
+ },
+ {
+  "component": "muffler",
+  "action": "corrected",
+  "old": "It also routes exhaust gases away from the vehicle, toward the rear and out the tailpipe [4].",
+  "new": "The exhaust system/tailpipe routes exhaust gases away from the vehicle; the muffler reduces exhaust noise."
+ },
+ {
+  "component": "oil-filter",
+  "action": "corrected",
+  "old": "External leakage or bypass can cause oil pressure loss and severe engine damage [3].",
+  "new": "External leakage can cause oil pressure loss and severe engine damage, but a filter bypass valve opens to maintain oil flow when the filter is clogged."
+ },
+ {
+  "component": "turbo",
+  "action": "corrected",
+  "old": "A broken compressor or turbine wheel can send debris into the engine and cause major damage.",
+  "new": "Debris from a broken compressor wheel can damage the engine; debris from a broken turbine wheel can damage the exhaust system."
+ },
+ {
+  "component": "crankshaft",
+  "action": "added",
+  "old": "",
+  "new": "The crankshaft converts reciprocating piston motion into rotation, while the camshaft and ignition/injection timing coordinate the firing order. Heavy knocking, vibration, and low oil pressure are common signs of an impending crankshaft failure."
+ },
+ {
+  "component": "camshaft",
+  "action": "added",
+  "old": "",
+  "new": "A failed camshaft cannot open its valves at the correct time; affected cylinders lose compression and the engine misfires or stalls."
+ },
+ {
+  "component": "valves",
+  "action": "added",
+  "old": "",
+  "new": "The repair usually involves replacing the damaged valves and the belt or chain, and if it is ignored, the engine can be destroyed."
+ },
+ {
+  "component": "flywheel",
+  "action": "added",
+  "old": "",
+  "new": "The flywheel provides a friction surface for the clutch."
+ },
+ {
+  "component": "engine-mount",
+  "action": "added",
+  "old": "",
+  "new": "When an engine mount splits, the engine moves further than it should. An engine is heavy and it twists, and every time you press the accelerator the engine tries to rotate in the opposite direction to its spinning parts."
+ },
+ {
+  "component": "fuel-pump",
+  "action": "added",
+  "old": "",
+  "new": "The fuel pump moves fuel from the tank to the engine under pressure; electric fuel pumps are driven by an electric motor, while mechanical pumps are driven by the engine camshaft. A pressure regulator controls fuel delivery pressure and returns excess fuel to the tank."
+ },
+ {
+  "component": "maf-sensor",
+  "action": "added",
+  "old": "",
+  "new": "For the mass airflow sensor, the ECU substitutes a default or calculated airflow value from throttle position and engine speed. Symptoms include rough idle, hesitation, poor acceleration, and incorrect fuel mixture."
+ },
+ {
+  "component": "turbo",
+  "action": "added",
+  "old": "",
+  "new": "The turbine and compressor are connected by a common shaft. A failed turbocharger causes a loss of boost pressure and reduced engine power, and oil can leak into the intake or exhaust when the turbo seals fail. Debris from a broken compressor wheel can damage the engine, while debris from a broken turbine wheel can damage the exhaust system."
+ },
+ {
+  "component": "ignition-coil",
+  "action": "added",
+  "old": "",
+  "new": "Unburned fuel can overheat and damage the catalytic converter."
+ },
+ {
+  "component": "distributor",
+  "action": "added",
+  "old": "",
+  "new": "The distributor\u2019s centrifugal and vacuum advance mechanisms adjust spark timing for engine speed and load, and a failed distributor stops delivering spark to the spark plugs at the correct time. Symptoms include misfiring, rough running, stalling, and a no-start condition. Because the distributor is mechanically driven by the camshaft or oil pump shaft, its failure can affect those components."
+ },
+ {
+  "component": "ecu",
+  "action": "added",
+  "old": "",
+  "new": "The ECU adjusts engine operation to meet emissions and performance targets. A failed ECU commonly causes a no-start or stall condition, and the check engine light is typically turned on by the ECU when it detects an engine or emissions fault, not when the ECU itself fails. Diagnosis involves scanning fault codes and checking ECU power, ground, and communication circuits."
+ },
+ {
+  "component": "radiator",
+  "action": "added",
+  "old": "",
+  "new": "The radiator helps keep the engine at its correct operating temperature."
+ },
+ {
+  "component": "water-pump",
+  "action": "added",
+  "old": "",
+  "new": "Coolant enters at the centre of a spinning impeller and is thrown outward, so the water pump pushes a steady flow rather than building high pressure. It is usually driven by the same belt that turns the alternator."
+ },
+ {
+  "component": "oil-filter",
+  "action": "added",
+  "old": "",
+  "new": "The oil filter has a bypass valve that opens when the filter is clogged or the oil is too thick to maintain oil flow."
+ },
+ {
+  "component": "exhaust-manifold",
+  "action": "added",
+  "old": "",
+  "new": "The exhaust manifold has one runner per cylinder and bolts to the cylinder head, where it must seal against exhaust leaks. It must withstand high exhaust temperatures."
+ },
+ {
+  "component": "catalytic-converter",
+  "action": "added",
+  "old": "",
+  "new": "A catalytic converter oxidizes carbon monoxide and hydrocarbons into carbon dioxide and water. It reduces nitrogen oxides into nitrogen and oxygen."
+ },
+ {
+  "component": "muffler",
+  "action": "added",
+  "old": "",
+  "new": "A blocked or restricted muffler can reduce engine power and raise backpressure."
+ },
+ {
+  "component": "o2-sensor",
+  "action": "added",
+  "old": "",
+  "new": "For the oxygen sensor, fuel control reverts to open-loop operation using default values."
+ },
+ {
+  "component": "egr",
+  "action": "added",
+  "old": "",
+  "new": "In exhaust gas recirculation, lower combustion temperature reduces NOx formation."
+ },
+ {
+  "component": "clutch",
+  "action": "added",
+  "old": "",
+  "new": "The clutch allows the engine to run while the vehicle is stationary."
+ },
+ {
+  "component": "torque-converter",
+  "action": "added",
+  "old": "",
+  "new": "The stator redirects fluid to multiply torque at low speed and freewheels at coupling speed. A lock-up clutch mechanically connects the impeller and turbine to reduce slip."
+ },
+ {
+  "component": "gearbox",
+  "action": "added",
+  "old": "",
+  "new": "The gearbox provides neutral and reverse gears."
+ },
+ {
+  "component": "differential",
+  "action": "added",
+  "old": "",
+  "new": "Differential failure often produces whining, clunking, or grinding noises that vary with vehicle speed. A severe differential failure can lock the axle or break components, leaving the vehicle unable to move."
+ },
+ {
+  "component": "driveshaft",
+  "action": "added",
+  "old": "",
+  "new": "The driveshaft allows for changes in angle and length as the suspension moves, and it rotates at high speed and must be balanced to avoid vibration. A failed driveshaft no longer transmits torque, so the vehicle loses drive to the wheels and may coast or stall when it fails under load. A broken shaft or joint can swing and damage the floorpan, exhaust, or brake lines."
+ },
+ {
+  "component": "cv-joint",
+  "action": "added",
+  "old": "",
+  "new": "In the Rzeppa design, balls run in grooves in both the inner and outer races. The cage holds the balls in the plane bisecting the angle between the two shafts."
+ },
+ {
+  "component": "half-shaft",
+  "action": "added",
+  "old": "",
+  "new": "A split boot lets dirt reach the joint, and the joint fails soon after, usually clicking on turns."
+ },
+ {
+  "component": "lsd",
+  "action": "added",
+  "old": "",
+  "new": "A failed limited-slip differential usually acts like an open differential, and in either an open or failed limited-slip differential, traction can be reduced because torque is not transferred to the wheel with grip. Symptoms can include clunking or whining noises from the differential."
+ },
+ {
+  "component": "spring",
+  "action": "added",
+  "old": "",
+  "new": "For a coil spring, the spring rate depends on the wire diameter, the coil diameter, and the number of active coils."
+ },
+ {
+  "component": "control-arm",
+  "action": "added",
+  "old": "",
+  "new": "The control arm pivots on bushings at the frame side and a ball joint at the knuckle. The vehicle can become unstable or undriveable and should not be driven."
+ },
+ {
+  "component": "anti-roll-bar",
+  "action": "added",
+  "old": "",
+  "new": "The anti-roll bar couples the two wheels, so a one-wheel bump affects the opposite wheel. A broken anti-roll bar eliminates the torsional connection between the two sides of the axle, reducing roll stiffness at that axle and increasing body roll. This shifts the car\u2019s cornering balance, typically increasing understeer or oversteer depending on the axle affected."
+ },
+ {
+  "component": "steering-rack",
+  "action": "added",
+  "old": "",
+  "new": "A vehicle with a failed steering rack should be towed, not driven."
+ },
+ {
+  "component": "steering-column",
+  "action": "added",
+  "old": "",
+  "new": "The steering column includes a collapsible energy-absorbing section for crash safety, and collapsible or energy-absorbing sections reduce driver injury in a crash."
+ },
+ {
+  "component": "brake-disc",
+  "action": "added",
+  "old": "",
+  "new": "A failed brake disc can crack, warp, or fracture, reducing braking force at that wheel. Disc failure can also cause vibration, pulling, or loss of directional control."
+ },
+ {
+  "component": "brake-pad",
+  "action": "added",
+  "old": "",
+  "new": "Brake pads press against the brake disc, whereas brake shoes press against the drum. Brake pads wear over time and must be replaced when the friction material is worn."
+ },
+ {
+  "component": "brake-booster",
+  "action": "added",
+  "old": "",
+  "new": "Because the pedal alone requires excessive force to stop a car quickly, most cars use a brake booster."
+ },
+ {
+  "component": "battery",
+  "action": "added",
+  "old": "",
+  "new": "The 12 V battery stabilizes voltage for the vehicle's electrical system. A failed 12 V battery cannot deliver enough current to crank the engine and may not hold charge, causing no-start conditions after the vehicle sits. When battery voltage is insufficient, electrical accessories and electronics can malfunction."
+ },
+ {
+  "component": "starter",
+  "action": "added",
+  "old": "",
+  "new": "The small gear drives a much larger toothed ring, so the motor turns fast while the engine turns slowly with far more force. Only then does the motor spin."
+ },
+ {
+  "component": "can-bus",
+  "action": "added",
+  "old": "",
+  "new": "The controller area network (CAN bus) replaces the huge amount of copper that would be needed to wire dozens of computers in a modern car to every other computer with two wires. Each message carries an identifier that says what it is about, not who sent it, and every computer decides for itself whether to listen. Diagnosis starts with the wiring, and repair usually means finding and fixing the bad connection or damaged wire."
+ },
+ {
+  "component": "fuse-box",
+  "action": "added",
+  "old": "",
+  "new": "In a fuse box, replacing a blown fuse with a larger one removes the protection and may damage the wiring instead."
+ },
+ {
+  "component": "unibody",
+  "action": "added",
+  "old": "",
+  "new": "In a unibody structure, a driver would notice poor alignment, uneven tire wear, or a car that does not track straight."
+ },
+ {
+  "component": "crumple-zone",
+  "action": "added",
+  "old": "",
+  "new": "The passenger compartment is designed as a rigid safety cell that resists deformation."
+ },
+ {
+  "component": "seatbelt",
+  "action": "added",
+  "old": "",
+  "new": "A seat belt spreads crash forces over the pelvis and chest."
+ },
+ {
+  "component": "hvac",
+  "action": "added",
+  "old": "",
+  "new": "The heater and the air conditioner are two separate systems that share one box under the dashboard."
+ },
+ {
+  "component": "tire",
+  "action": "added",
+  "old": "",
+  "new": "The tire carries vehicle load through pressurized air inside the carcass, and it cushions road irregularities and absorbs shocks. Tread rubber generates grip through adhesion and hysteresis friction."
+ },
+ {
+  "component": "wheel-rim",
+  "action": "added",
+  "old": "",
+  "new": "The wheel rim is the metal hoop that the tyre sits on, forming the outer circular edge of the wheel, with the inside edge of the tyre mounting on it. It fails when a very wide tyre on a narrow rim overstresses the rim and damages the tyre sidewalls, or when a very narrow tyre on a wide rim gives a hard ride and can blow off at high pressure. A driver would notice a hard ride, damaged sidewalls, or a tyre that loses pressure or comes off the wheel."
+ }
+]

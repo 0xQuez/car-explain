@@ -1,0 +1,17 @@
+import { chromium } from 'playwright-core'
+const b = await chromium.launch({ channel: 'chrome', args: ['--enable-unsafe-swiftshader'] })
+const p = await b.newPage({ viewport: { width: 1440, height: 900 } })
+const errs = []
+p.on('pageerror', e => errs.push(e.message))
+await p.goto('http://localhost:5173/', { waitUntil: 'networkidle', timeout: 60000 })
+await p.waitForTimeout(6000)
+await p.screenshot({ path: '/tmp/a.png' })
+const chip = p.locator('.chip', { hasText: 'Engine' }).first()
+await chip.click({ force: true }); await p.waitForTimeout(1800)
+await p.screenshot({ path: '/tmp/b.png' })
+console.log('panel open:', await p.locator('.panel[data-open="true"]').count())
+console.log('panel heading:', await p.locator('.panel h2').innerText())
+console.log('panel body chars:', (await p.locator('.panel .body').innerText()).length)
+console.log('sources:', await p.locator('.panel .sources a').count(), 'parts:', await p.locator('.parts button').count())
+console.log('errors:', errs.join(' | ') || 'none')
+await b.close()

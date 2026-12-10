@@ -1,0 +1,206 @@
+Home
+,
+
+ Auto Repair Library
+, 
+ Auto Parts
+, 
+Accessories
+, 
+ Tools
+, 
+Manuals & Books
+, 
+Car BLOG
+, 
+Links
+, 
+Index
+
+High Output Alternator
+
+by 
+Larry Carley
+ copyright AA1Car.com
+
+A high output alternator is a perfect upgrade for many late model vehicles. It takes a lot of amps to power the lights, electric defrosters, wipers, power windows, power seats, power liftgates, the ignition system, fuel injectors, fuel pump, cooling fan, A/C compressor, heater fan, heated seats, audio system and navigation system. A stock alternators can generate only so many amps, and output depends on engine speed. Replacing the stock alternator with a high output alternator can provide the extra amps that many vehicles need, especially those with aftermarket high output radios and other electronics.
+
+At idle, when the alternator is turning slowly, output is reduced and may 
+ not be able to keep up with the demands on the charging system. Consequently, 
+ the battery has to make up the difference. The reserve capacity of the battery is like a bank account. It stores amps so that the electrical system can withdraw amps when electrical loads exceed the charging system output. 
+ Cranking the engine pulls amps out of the battery. So do high electrical loads when the engine is idling. The amps are put back into the battery when the vehicle is driven and the charging system is able to generate more amps than what are needed to keep things running.
+
+Trouble is, the vehicle may not be driven long enough to make up the 
+ difference. Short trips of 15 minutes or less - especially in stop-and-go 
+ traffic - may not be enough to keep the battery fully charged. This may cause 
+ hard starting or a no-start condition if the battery does not have enough power to crank the engine - especially during cold weather. Chronic undercharging can also shorten battery life by allowing the battery plates to become sulfated. And low voltage can play havoc with onboard electronics, and the fuel injection and ignition systems.
+
+In addition, high loads on the charging system are hard on the alternator and may cause premature alternator failure. Alternators run hot, and the 
+ higher the amp load on the charging system, the higher the internal operating temperature of the alternator. Stock alternators should be capable of handling 
+ normal amperage loads under normal operating conditions. But vehicles that spend a lot of time idling, or are driven for only short distances or mostly 
+ at night may tax the alternator to its design limit. And when other aftermarket accessories are installed on a vehicle, such as a killer sound 
+ system or auxiliary lighting, it may create a higher load than the stock alternator can handle.
+
+HIGH OUTPUT ALTERNATOR FOR EXTREME AUDIO
+
+Teenagers and twenty-somethings love loud music. The louder the beat, the better. They wanna feel the music. Megawatt amplifiers 
+ and a trunk full of subwoofers can crank out more decibels than a 747 jumbo jet during take-off. "Boom cars" may annoy some people, but to those who drive 
+ these rolling sound platforms, amps are like horsepower. They cannot get enough. In fact, there now are groups all across the country who are into 
+ decibel (dBA) drag racing and spending thousands of dollars on high-output sound systems and charging system upgrades to power the audio equipment.
+
+The basic objective of a dBA drag racing event is to see who can make the most noise. Sound levels are measured with an SPL meter placed inside the 
+ vehicle. The SPL meter microphone converts sound waves into a voltage signal that is processed and displayed as a decibel reading. The sound levels that 
+ are being recorded at many of these events are often in excess of 130 dBA, with some going almost as high as 170 dBA!
+
+At this point, you might be thinking, "Wow, that could probably damage your hearing," and you would be right. Noise levels above 115 dBA for any period of time can cause permanent hearing damage. Prolonged exposure to noise levels above 90 dBA (which is the OSHA limit for an 8-hour work shift for shop 
+ employees) can even cause hearing loss. So, the justice here is that many of these people who annoy others with their loud boom boom music will probably go deaf as a result of their audio overindulgence.
+
+As audio output goes up, so does the energy required to produce the sound waves. It takes about 16 amps of electrical power for every 100 watts of audio output. If a vehicle is equipped with a 100-watt amplifier, the stock alternator can therefore easily handle the 16 amps needed to power the sound 
+ system. But if it has a 500-watt system, it will pull more than fives times as much juice from the charging system (80 amps) when the driver cranks up the 
+ volume. At that level, the load may exceed the amp rating of the stock alternator. If the vehicle has a 1,000-watt system, the charging system will 
+ have to produce 160 amps to keep the decibels pumping - which is way more than any stock alternator can produce.
+
+It takes power to make power, and for every 25 amps that an alternator produces, it saps about one horsepower from the engine to drive it. A stock 
+ 100-amp alternator running at maximum output will need about four horsepower from the engine. If the vehicle is equipped with two or even three high-output 200-amp alternators, the charging system may need 18 to 24 horsepower at peak output.
+
+Another rule of thumb is that alternator output should equal about 25 percent of total battery capacity. A dBA racer with a 400 
+ amp-hour battery pack would need at least a 100-amp alternator to keep his batteries charged. For continuous charging, the alternator output should be 
+ 150 percent of maximum load.
+
+HIGH OUTPUT ALTERNATOR APPLICATIONS
+
+Decibel drag racing is obviously an extreme example of the demands that can be placed on a charging system. The charging needs of 
+ the average motorist is far less than those for extreme audio events, but they may exceed the output of their stock alternators.
+
+There are a growing number of everyday applications that can benefit from upgrading to a high output alternator. One such application would be trucks and SUVs that are used for off-roading and are equipped with mega candlepower off-road lighting. Another would be vehicles equipped with snow plows. The current 
+ drawn by the auxiliary lights may be more than the stock alternator can safely handle. For these kinds of applications, replacing the stock alternator with a high-output alternator may keep the lights burning brightly and prevent premature alternator failures.
+
+Another application for a high output alternator would be an emergency vehicle, such as a police car. Vehicles that are equipped with emergency lighting and communications equipment can place a high load on the charging system at idle when the special equipment is being used. Under these conditions, the stock alternator may not hold up very well. Alternators in many police vehicles last only about a year. Upgrading to a high output alternator can help the alternator last longer while providing the extra amps that may be needed when electrical loads are high.
+
+PREVENTING ALTERNATOR FAILURES
+
+When your alternator fails, what do you do? Replace it with a new or remanufactured unit? Hopefully, you install an alternator that has the same or higher amp rating as the original. Higher is often better, especially when a vehicle has a high-wattage audio system, auxiliary lighting or other amp-hungry accessories. If it seems likely that high amp loads on the charging system caused the original alternator to fail, you should install a high output replacement alternator. A 
+ high output alternator will cost more, but it should save you money in the long run by extending alternator and battery life.
+
+High output alternators are available from a number of suppliers. Some are brand new units, while others are remanufactured units that have been rewound 
+ to produce more amps. High-output alternators are typically rated at 140 to 225 amps. The better units can produce 70 to 100 amps at idle, which is double the output of most stock alternators.
+
+Higher outputs are achieved by rewinding the stators and rotors, tightening up clearances and using an undersize pulley to spin the alternator faster. 
+ This really helps at idle, and boosts the charging output throughout the rpm range. Most have heavy-duty diodes that can handle more current and heat, and 
+ better bearings to improve durability. Some also have special heat-resistant ceramic coatings and insulation on critical parts. Chrome-plated, anodized and brightly painted housings are also available for those who want to dress-up their engine compartment.
+
+Some of these units are direct bolt-on replacements for the OEM alternator. Others require some modifications to install (changing or relocating brackets 
+ and splicing wires). In either case, the wiring harness that handles the alternators output must be beefed up with heavier-gauge wiring. Use 2GA 
+ wiring for 120- to 140-amp alternators, and 1/0GA wiring for 140- to 225-amp alternators. Some suppliers of high output alternators provide an upgraded 
+ wiring harness with their alternator, and will NOT honor any warranty claims unless the wiring harness is also installed with the high output alternator.
+
+CHARGING SYSTEM DIAGNOSIS
+
+Most charging systems that are working properly should produce a charging voltage of around 14 volts at idle 
+ with the lights and accessories off. Always refer to the vehicle manufacturer specifications. Many Asian vehicles, for example, have higher 
+ charging voltages closer to 15 volts.
+
+When the engine is first started, the charging voltage should rise quickly to about two volts above base battery voltage, then taper off, leveling out at the specified voltage.
+
+The exact charging voltage will vary according to the battery state of charge, the load on the electrical system and temperature. The lower 
+ the temperature the higher the charging voltage, and the higher the temperature the lower the charging voltage.
+
+Charging output can also be checked with an adjustable carbon pile voltmeter and ammeter. The carbon pile is attached to the battery and 
+ adjusted to obtain maximum output while the engine is running at 2,000 rpm. 
+
+Charging amperage is another number that can reveal the condition of the alternator. With the engine idling and no load on the charging system (lights 
+ and all accessories off, and battery fully charged), the amperage output should be relatively low (typically less than 10 amps). With the headlights 
+ and heater blower fan on and the engine running at 2,000 rpm, the output should jump to a higher reading, typically 25 to 30 amps or more. 
+
+Warning: Never disconnect a battery cable while the engine is running to "test" the alternator. Doing so can cause high voltage spikes that can damage 
+ the alternator as well as other electronics.
+
+Another way to check alternator output is with an oscilloscope. Observing the "ripple voltage" pattern will tell you at a glance whether or not all the 
+ alternator windings are functioning. A "good" pattern should look like the top of a picket fence. If any of the humps are missing, it means one or more of 
+ the windings is grounded or open, or there is a bad diode. Most battery/charging system testers also have a test function that can detect bad 
+ diodes.
+
+One way to check the integrity of the alternator and diodes on certain alternators, for example, is to check the voltage readings at the D+ (blue 
+ wire) terminal and B+ terminal. The voltage reading should be the same at both terminals. A difference of more than one volt would indicate faulty diodes and the need to replace the alternator.
+
+One alternator manufacturer does not recommend full fielding as a procedure for testing alternator output because full fielding may damage onboard electronics.
+
+THE NEED FOR EXTREME SOUND ! ! ! ! ! ! !
+
+Racing is not just about 
+ speed anymore. People across the country are spending thousands of dollars 
+ on high-output sound systems and charging system upgrades, all in an 
+ attempt to win in decibel (dBA) drag racing competitions.
+
+For extreme audio enthusiasts, 500 watts is too wimpy to even consider. 
+ Some of the most competitive vehicles are loaded with racks of amplifiers 
+ that pump out tens of thousands of watts because that is what it takes to 
+ win a dBA drag racing event. For this level of output, additional 
+ batteries and high-discharge capacitors are needed to supply up to 30 
+ seconds of peak supplemental power. Marine batteries are usually preferred 
+ because they can handle deep discharge cycles and have high amp-hour 
+ ratings (85 to 105 is typical). A rule of thumb for dBA racers is one 
+ extra battery for every 500 watts of audio output.
+
+Rules for dBA drag racing vary depending on the class of vehicle. For 
+ "Street" vehicles, the limit is one alternator (any output). For "Super 
+ Street," it is two alternators, and for the "Extreme" class any number of 
+ alternators can be used.
+
+ For more details on this sport, visit the "dBA 
+ Drag Racing" website at 
+www.termpro.com.
+
+HIGH OUTPUT ALTERNATOR REPLACEMENT TIPS
+
+Replacement alternators should always have the same or higher amp rating as the original. Vehicles with higher than normal electrical 
+ loads should be upgraded to a high-output alternator.
+
+The battery should always be tested and fully recharged before a new alternator is installed.
+
+Both battery cables should always be disconnected before removing and installing the alternator.
+
+You may have to upgrade the alternator wiring to handle higher amp loads with a high output alternator. Increasing the gauge size of the wiring will allow it to safely handle more amps. Undersized wiring for a high output alternator may run hot and restrict amp flow. Also, make sure the charging circuit fuse has adequate amp capacity to handle a higher output alternator. See 
+Electrical Amp Loads 
+ and 
+Troubleshooting Electrical Problems
+ for details.
+
+Inspect and clean battery posts and cables. Replace cables if terminals are loose, worn or badly corroded.
+
+The drive belt should be inspected and replaced if cracked, worn, glazed or contaminated with grease or oil. If a high-output alternator 
+ has an undersize pulley, it may be necessary to replace the stock belt with a shorter belt if there is not enough adjustment.
+
+V-belts should be adjusted to the proper tension with a belt gauge.
+
+Check the engine grounds for missing, loose or broken connections.
+
+ Related Articles:
+
+How To Replace an Alternator
+
+Electrical Amp Loads 
+
+Troubleshooting Electrical Problems
+
+Diagnosing A Battery That Runs Down
+
+Battery Testing
+
+Starting & Charging System Troubleshooting
+
+Charging System Checks (alternator testing)
+
+Starting & Charging System Service
+
+What You Should Know About Rebuilt Alternators, Starters & Other Parts
+
+ Click Here to See More Carley Automotive Technical Articles
+
+ Be sure to visit our other websites: 
+
+OBD2HELP
+
+ScanToolHelp
+
+TROUBLE-CODES

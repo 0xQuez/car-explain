@@ -1,0 +1,154 @@
+{
+  "generated_for": "Generic front-engine, front-wheel-drive internal-combustion sedan (2020 Toyota Corolla class)",
+  "totals": {
+    "documents": 247,
+    "articles": 219,
+    "diagrams": 28,
+    "words": 760240,
+    "chunks": 3610,
+    "avg_chunk_chars": 1101,
+    "duplicate_chunks": 2
+  },
+  "licenses": {
+    "cc-by-sa": 215,
+    "public-domain": 4
+  },
+  "publishers": {
+    "Wikimedia Foundation": 215,
+    "U.S. Department of Energy": 3,
+    "U.S. Department of the Army": 1
+  },
+  "single_source_dependency": 0.98,
+  "integrity_violations": [],
+  "warnings": [
+    {
+      "kind": "thin_source",
+      "doc_id": "wiki-386775",
+      "wordcount": 469
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "wiki-3002380",
+      "wordcount": 470
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "wiki-12480236",
+      "wordcount": 375
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "wiki-3923516",
+      "wordcount": 411
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "wiki-362222",
+      "wordcount": 474
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "wiki-2528024",
+      "wordcount": 478
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "wiki-18467593",
+      "wordcount": 419
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "wiki-710773",
+      "wordcount": 449
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "wiki-23091839",
+      "wordcount": 361
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "wiki-11851776",
+      "wordcount": 490
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "wiki-2793268",
+      "wordcount": 439
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "wiki-18435336",
+      "wordcount": 341
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "wiki-81786019",
+      "wordcount": 482
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "wiki-3145000",
+      "wordcount": 396
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "wiki-12960401",
+      "wordcount": 460
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "wiki-13836950",
+      "wordcount": 298
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "wiki-8655614",
+      "wordcount": 485
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "wiki-17178621",
+      "wordcount": 375
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "gov-fueleconomy-diesel",
+      "wordcount": 227
+    },
+    {
+      "kind": "thin_source",
+      "doc_id": "gov-fueleconomy-hybrid",
+      "wordcount": 207
+    }
+  ],
+  "global_coverage_score": 73.3,
+  "global_coverage_grade": "B",
+  "global_corroboration_score": 39.3,
+  "global_corroboration_grade": "D",
+  "global_grade": "D"
+}
+
+D coverage=B 74.9 corrob=D 36.2  Engine                         docs=40 chunks=883 expl=7/9 imgs=3 thin=valves
+
+D coverage=B 66.8 corrob=D 36.7  Fuel and Air Delivery          docs=29 chunks=373 expl=7/8 imgs=0 thin=injectors
+
+D coverage=A 80.0 corrob=D 20.0  Ignition                       docs=15 chunks=122 expl=4/4 imgs=5 thin=
+
+D coverage=B 71.3 corrob=D 37.8  Cooling and Lubrication        docs=18 chunks=207 expl=4/5 imgs=1 thin=water-pump
+
+C coverage=A 81.1 corrob=C 55.9  Exhaust and Emissions          docs=17 chunks=114 expl=5/5 imgs=2 thin=
+
+C coverage=B 75.9 corrob=C 55.9  Transmission and Clutch        docs=17 chunks=443 expl=4/5 imgs=5 thin=gearbox
+
+D coverage=B 73.0 corrob=D 37.5  Drivetrain and Axles           docs=20 chunks=123 expl=3/4 imgs=2 thin=half-shaft
+
+D coverage=A 81.8 corrob=D 36.8  Suspension and Steering        docs=28 chunks=334 expl=6/6 imgs=2 thin=
+
+D coverage=B 75.8 corrob=D 38.3  Brakes                         docs=15 chunks=214 expl=4/5 imgs=2 thin=brake-booster
+
+C coverage=C 62.6 corrob=C 58.3  Electrical System              docs=12 chunks=226 expl=2/5 imgs=2 thin=can-bus,fuse-box,starter
+
+D coverage=B 66.9 corrob=D 37.6  Body, Structure and Safety     docs=19 chunks=345 expl=3/5 imgs=2 thin=hvac,unibody
+
+D coverage=B 69.9 corrob=D 20.0  Wheels and Tires               docs=18 chunks=226 expl=2/3 imgs=2 thin=wheel-rim

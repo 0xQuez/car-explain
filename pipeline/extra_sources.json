@@ -1,0 +1,360 @@
+{
+  "_note": "Proposed by the research agent (deleg_c7902463), 2026-11-19. Every row is re-fetched and licence-classified by 02b_ingest_extra.py before it can enter the lake. TM 9-8000 was re-pointed from the archive.org item page to its OCR text layer so the ingester receives the manual, not the catalogue record.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Wax_thermostatic_element",
+      "title": "Wax thermostatic element",
+      "publisher": "Wikimedia Foundation",
+      "license": "cc-by-sa",
+      "license_evidence": "Article footer: Creative Commons Attribution-ShareAlike 4.0 International License",
+      "type": "article",
+      "systems": [
+        "cooling"
+      ],
+      "components": [
+        "thermostat"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Connecting_rod",
+      "title": "Connecting rod",
+      "publisher": "Wikimedia Foundation",
+      "license": "cc-by-sa",
+      "license_evidence": "Article footer: CC BY-SA 4.0",
+      "type": "article",
+      "systems": [
+        "engine"
+      ],
+      "components": [
+        "connecting-rod",
+        "piston",
+        "crankshaft"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mass_flow_sensor",
+      "title": "Mass flow sensor",
+      "publisher": "Wikimedia Foundation",
+      "license": "cc-by-sa",
+      "license_evidence": "Article footer: CC BY-SA 4.0",
+      "type": "article",
+      "systems": [
+        "fuel-system"
+      ],
+      "components": [
+        "maf-sensor"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Fuse_(automotive)",
+      "title": "Fuse (automotive)",
+      "publisher": "Wikimedia Foundation",
+      "license": "cc-by-sa",
+      "license_evidence": "Article footer: CC BY-SA 4.0",
+      "type": "article",
+      "systems": [
+        "electrical"
+      ],
+      "components": [
+        "fuse-box"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Tappet",
+      "title": "Tappet",
+      "publisher": "Wikimedia Foundation",
+      "license": "cc-by-sa",
+      "license_evidence": "Article footer: CC BY-SA 4.0",
+      "type": "article",
+      "systems": [
+        "engine"
+      ],
+      "components": [
+        "valves"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Rocker_arm",
+      "title": "Rocker arm",
+      "publisher": "Wikimedia Foundation",
+      "license": "cc-by-sa",
+      "license_evidence": "Article footer: CC BY-SA 4.0",
+      "type": "article",
+      "systems": [
+        "engine"
+      ],
+      "components": [
+        "valves"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Monocoque",
+      "title": "Monocoque",
+      "publisher": "Wikimedia Foundation",
+      "license": "cc-by-sa",
+      "license_evidence": "Article footer: CC BY-SA 4.0",
+      "type": "article",
+      "systems": [
+        "body-safety"
+      ],
+      "components": [
+        "unibody"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Crashworthiness",
+      "title": "Crashworthiness",
+      "publisher": "Wikimedia Foundation",
+      "license": "cc-by-sa",
+      "license_evidence": "Article footer: CC BY-SA 4.0",
+      "type": "article",
+      "systems": [
+        "body-safety"
+      ],
+      "components": [
+        "crumple-zone",
+        "seatbelt"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Injector",
+      "title": "Injector",
+      "publisher": "Wikimedia Foundation",
+      "license": "cc-by-sa",
+      "license_evidence": "Article footer: CC BY-SA 4.0",
+      "type": "article",
+      "systems": [
+        "fuel-system"
+      ],
+      "components": [
+        "injectors"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Air_conditioning",
+      "title": "Air conditioning",
+      "publisher": "Wikimedia Foundation",
+      "license": "cc-by-sa",
+      "license_evidence": "Article footer: CC BY-SA 4.0",
+      "type": "article",
+      "systems": [
+        "body-safety"
+      ],
+      "components": [
+        "hvac"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Heater_core",
+      "title": "Heater core",
+      "publisher": "Wikimedia Foundation",
+      "license": "cc-by-sa",
+      "license_evidence": "Article footer: CC BY-SA 4.0",
+      "type": "article",
+      "systems": [
+        "body-safety",
+        "cooling"
+      ],
+      "components": [
+        "hvac"
+      ]
+    },
+    {
+      "url": "https://archive.org/download/tm-9-8000-principles-of-automotive-vehicles-1985/TM9-8000_Principles_of_automotive_vehicles_1985_djvu.txt",
+      "title": "TM 9-8000 Principles of Automotive Vehicles (U.S. Army, 1985)",
+      "publisher": "U.S. Department of the Army",
+      "license": "public-domain",
+      "license_evidence": "U.S. Army technical manual, work of the U.S. federal government; 17 U.S.C. 105. Archive.org item carries no rights restriction. Note: OCR text layer, noisy.",
+      "type": "textbook",
+      "systems": [
+        "engine",
+        "fuel-system",
+        "cooling",
+        "exhaust",
+        "transmission",
+        "drivetrain",
+        "suspension",
+        "brakes",
+        "electrical",
+        "body-safety"
+      ],
+      "components": []
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Uk%C5%82ad_ch%C5%82odzenia_silnika_spalinowego.svg",
+      "title": "Engine cooling system layout (Polish labels)",
+      "publisher": "Wikimedia Commons",
+      "license": "cc-by-sa",
+      "license_evidence": "File page licence box: CC-BY-SA-3.0",
+      "type": "diagram",
+      "systems": [
+        "cooling"
+      ],
+      "components": [
+        "radiator",
+        "thermostat",
+        "water-pump"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Suspension_System_(PSF).png",
+      "title": "Labelled automobile suspension system",
+      "publisher": "Wikimedia Commons",
+      "license": "public-domain",
+      "license_evidence": "File page: Public domain (Pearson Scott Foresman release)",
+      "type": "diagram",
+      "systems": [
+        "suspension"
+      ],
+      "components": [
+        "control-arm",
+        "spring",
+        "damper"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Automotive_suspension_comparison.svg",
+      "title": "Automotive suspension types comparison",
+      "publisher": "Wikimedia Commons",
+      "license": "public-domain",
+      "license_evidence": "File page: Public domain",
+      "type": "diagram",
+      "systems": [
+        "suspension"
+      ],
+      "components": [
+        "damper",
+        "control-arm"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:First_Generation_Honda_Ridgeline_closed-box_four-bone_unibody_frame.png",
+      "title": "Unibody frame structure drawing",
+      "publisher": "Wikimedia Commons",
+      "license": "public-domain",
+      "license_evidence": "File page: Public domain, author release (User:McChizzle)",
+      "type": "diagram",
+      "systems": [
+        "body-safety"
+      ],
+      "components": [
+        "unibody"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Constant_velocity_joint_Animation.gif",
+      "title": "Constant-velocity joint animation",
+      "publisher": "Wikimedia Commons",
+      "license": "cc-by-sa",
+      "license_evidence": "File page: CC-BY-SA-4.0",
+      "type": "diagram",
+      "systems": [
+        "drivetrain"
+      ],
+      "components": [
+        "cv-joint"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Tripod_half_axle.png",
+      "title": "Tripod (half-axle) CV joint cutaway",
+      "publisher": "Wikimedia Commons",
+      "license": "cc-by-sa",
+      "license_evidence": "File page: CC-BY-SA-4.0",
+      "type": "diagram",
+      "systems": [
+        "drivetrain"
+      ],
+      "components": [
+        "half-shaft",
+        "cv-joint"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Automotive_Fuse_Box_-_Volvo_XC90_Car_(52953529388).jpg",
+      "title": "Automotive fuse box",
+      "publisher": "Wikimedia Commons",
+      "license": "cc-by",
+      "license_evidence": "File page: CC-BY-2.0 (Flickr source)",
+      "type": "diagram",
+      "systems": [
+        "electrical"
+      ],
+      "components": [
+        "fuse-box"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Servofreno_seccionado.jpg",
+      "title": "Cutaway of a vacuum brake booster",
+      "publisher": "Wikimedia Commons",
+      "license": "cc0",
+      "license_evidence": "File page: CC0 Public Domain Dedication",
+      "type": "diagram",
+      "systems": [
+        "brakes"
+      ],
+      "components": [
+        "brake-booster",
+        "master-cylinder"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Starter_motor_diagram.png",
+      "title": "Starter motor diagram",
+      "publisher": "Wikimedia Commons",
+      "license": "public-domain",
+      "license_evidence": "File page: Public domain",
+      "type": "diagram",
+      "systems": [
+        "electrical"
+      ],
+      "components": [
+        "starter"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Catalyst_Structure.svg",
+      "title": "Catalytic converter structure",
+      "publisher": "Wikimedia Commons",
+      "license": "cc-by-sa",
+      "license_evidence": "File page: CC-BY-SA-4.0",
+      "type": "diagram",
+      "systems": [
+        "exhaust"
+      ],
+      "components": [
+        "catalytic-converter"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Auspuff-Infografik.jpg",
+      "title": "Exhaust system layout infographic (German labels)",
+      "publisher": "Wikimedia Commons",
+      "license": "cc-by-sa",
+      "license_evidence": "File page: CC-BY-SA-3.0-DE",
+      "type": "diagram",
+      "systems": [
+        "exhaust"
+      ],
+      "components": [
+        "exhaust-manifold",
+        "muffler"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Climatizacao-automotiva-air-conditioning-es.png",
+      "title": "Car air-conditioning system diagram (Spanish labels)",
+      "publisher": "Wikimedia Commons",
+      "license": "cc-by",
+      "license_evidence": "File page: CC-BY-4.0",
+      "type": "diagram",
+      "systems": [
+        "body-safety"
+      ],
+      "components": [
+        "hvac"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+Close
+
+Basics
+
+Bodywork
+
+Brakes
+
+Electrical systems
+
+Cooling systems
+
+Accessories
+
+Engine
+
+Fuel systems
+
+Ignition System
+
+Steering
+
+Suspension
+
+Transmission
+
+Wheels and Tyres
+
+Technology
+
+Modifications
+
+Advanced Driving
+
+Enjoy a richer experience on our 
+free app!
+
+iOS
+
+Android
+
+How an engine cooling system works
+
+in 
+Basics
+
+A 
+
+car engine
+
+ produces a lot of heat when it is running, and must be cooled continuously to avoid 
+
+engine
+
+ damage.
+
+Generally this is done by circulating 
+
+coolant
+
+liquid
+
+ usually water mixed with an 
+
+antifreeze
+
+ solution through special cooling passages. Some engines are cooled by air flowing over finned 
+
+cylinder
+
+ casings.
+
+How the coolant circulates
+
+ A typical water-cooling system with an engine-driven fan: note the bypass hose taking off hot coolant for the heater. The pressure cap on the expansion tank has a spring-loaded valve which opens above a certain pressure.
+
+ A water-cooled cooling system
+
+A water-cooled 
+
+engine block
+
+ and 
+
+cylinder head
+
+ have interconnected coolant channels running through them. At the top of the cylinder head all the channels converge to a single outlet.
+
+A 
+
+pump
+
+, driven by a pulley and belt from the 
+
+crankshaft
+
+, drives hot coolant out of the engine to the 
+
+radiator
+
+, which is a form of 
+
+heat exchanger
+
+.
+
+Unwanted heat is passed from the radiator into the air stream, and the cooled liquid then returns to an inlet at the bottom of the block and flows back into the channels again.
+
+Usually the pump sends coolant up through the engine and down through the radiator, taking advantage of the fact that hot water expands, becomes lighter and rises above cool water when heated. Its natural tendency is to flow upwards, and the pump assists circulation.
+
+The radiator is linked to the engine by rubber 
+hoses
+, and has a top and bottom tank connected by a core a bank of many fine tubes.
+
+The tubes pass through holes in a stack of thin sheet-metal fins, so that the core has a very large surface area and can lose heat rapidly to the cooler air passing through it.
+
+On older cars the tubes run vertically, but modern, low-fronted cars have crossflow radiators with tubes that run from side to side.
+
+In an engine at its ordinary working temperature, the coolant is only just below normal boiling point.
+
+The risk of boiling is avoided by increasing the 
+
+pressure
+
+ in the system, which raises the boiling point.
+
+The extra pressure is limited by the radiator cap, which has a pressure 
+
+valve
+
+ in it. Excessive pressure opens the valve, and coolant flows out through an overflow pipe.
+
+In a 
+
+cooling system
+
+ of this type there is a continual slight loss of coolant if the engine runs very hot. The system needs topping up from time to time.
+
+Later cars have a sealed system in which any overflow goes into an 
+
+expansion tank
+
+, from which it is sucked back into the engine when the remaining liquid cools.
+
+ How the fan helps
+
+The radiator needs a constant flow of air through its core to cool it adequately. When the car is moving, this happens anyway; but when it is stationary a 
+
+fan
+
+ is used to help the airflow.
+
+The fan may be driven by the engine, but unless the engine is working hard, it is not always needed while the car is moving, so the 
+
+energy
+
+ used in driving it wastes 
+
+fuel
+
+.
+
+To overcome this, some cars have a 
+
+viscous coupling
+
+ a fluid 
+
+clutch
+
+ worked by a temperature sensitive valve that uncouples the fan until the coolant temperature reaches a set point.
+
+Other cars have an electric fan, also switched on and off by a temperature 
+
+sensor
+
+.
+
+To let the engine warm up quickly, the radiator is closed off by a 
+
+thermostat
+
+, usually sited above the pump. The thermostat has a valve worked by a chamber filled with wax.
+
+When the engine warms up, the wax melts, expands and pushes the valve open, allowing coolant to flow through the radiator.
+
+When the engine stops and cools, the valve closes again.
+
+Water expands when it freezes, and if the water in an engine freezes it can burst the block or radiator. So antifreeze usually 
+
+ethylene glycol
+
+ is added to the water to lower its 
+
+freezing point
+
+ to a safe level.
+
+Antifreeze should not be drained each summer; it can normally be left in for two or three years.
+
+ Air-cooled engine cooling systems
+
+In an 
+
+air-cooled
+
+ engine, the block and cylinder head are made with deep fins on the outside.
+
+ Fins on an air-cooled cylinder are wider at the top, where most heat is generated.
+
+ Horizontal air-cooled engines have cooling ducts to the fins.
+
+ Horizontal air-cooled engines have cooling ducts to the fins.
+
+ Air-cooling through fins
+
+ Fins on an air-cooled cylinder are wider at the top, where most heat is generated.
+
+ Horizontal air-cooled engines have cooling ducts to the fins.
+
+ Fins on an air-cooled cylinder are wider at the top, where most heat is generated.
+
+Water-valve heating system
+
+ In a heater worked by a water valve, all the air goes through the matrix. The matrix temperature is controlled by regulating the amount of hot water going through it.
+
+Frequently a duct runs all around the fins, and an engine-driven fan blows air through the duct to take heat away from the fins.
+
+A temperature-sensitive valve controls the amount of air being pushed around by the fan, and keeps the temperature constant even on cold days.
+
+ Cooling the oil
+
+Read more
+
+How car heating and ventilation systems work
+
+Modern cars are designed to have a constant through-flow of fresh air that keeps the interior atm...
+
+The engine
+
+The 
+engine
+ is the heart of your car. It is a complex machine built to convert heat from burning...
+
+The engine - how power is created
+
+The conversion of 
+fuel
+ 
+energy
+ into power in an 
+engine
+ starts when petrol is mixed with air ...
+
+The engine - how the valves open and close
+
+The 
+valve
+ which allows mixture into the 
+cylinder
+ is the inlet valve; the one through which th...
+
+We're making the ultimate video course.
+
+Start watching →
+
+You can preview the video course here

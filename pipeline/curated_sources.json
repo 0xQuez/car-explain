@@ -1,0 +1,13 @@
+{
+  "_note": "Non-Wikipedia sources with an explicit open licence. US federal works are public domain (17 U.S.C. 105). Each entry must name the licence basis, because the pipeline refuses anything it cannot classify.",
+  "sources": [
+    {"id": "fueleconomy-tech", "system": "engine", "url": "https://www.fueleconomy.gov/feg/tech.shtml", "title": "Fuel Economy: How Vehicles Are Tested (technology pages)", "license": "public-domain", "license_basis": "US DOE / EPA federal government work", "publisher": "U.S. Department of Energy", "type": "reference"},
+    {"id": "fueleconomy-atv", "system": "transmission", "url": "https://www.fueleconomy.gov/feg/atv.shtml", "title": "Automatic Transmissions and Fuel Economy", "license": "public-domain", "license_basis": "US DOE federal government work", "publisher": "U.S. Department of Energy", "type": "reference"},
+    {"id": "fueleconomy-diesel", "system": "exhaust", "url": "https://www.fueleconomy.gov/feg/di_diesels.shtml", "title": "Diesel Vehicles and Emissions", "license": "public-domain", "license_basis": "US DOE federal government work", "publisher": "U.S. Department of Energy", "type": "reference"},
+    {"id": "fueleconomy-hybrid", "system": "electrical", "url": "https://www.fueleconomy.gov/feg/hybridtech.shtml", "title": "Hybrid and Electric Vehicle Technology", "license": "public-domain", "license_basis": "US DOE federal government work", "publisher": "U.S. Department of Energy", "type": "reference"},
+    {"id": "nhtsa-tires", "system": "wheels-tires", "url": "https://www.nhtsa.gov/equipment/tires", "title": "NHTSA Tire Safety and Ratings", "license": "public-domain", "license_basis": "US DOT federal government work", "publisher": "NHTSA", "type": "reference"},
+    {"id": "nhtsa-airbags", "system": "body-safety", "url": "https://www.nhtsa.gov/equipment/air-bags", "title": "NHTSA Air Bag Safety", "license": "public-domain", "license_basis": "US DOT federal government work", "publisher": "NHTSA", "type": "reference"},
+    {"id": "nhtsa-esc", "system": "brakes", "url": "https://www.nhtsa.gov/equipment/electronic-stability-control", "title": "NHTSA Electronic Stability Control", "license": "public-domain", "license_basis": "US DOT federal government work", "publisher": "NHTSA", "type": "reference"},
+    {"id": "energy-vehicle-tech", "system": "fuel-system", "url": "https://www.energy.gov/eere/vehicles/articles/fotw-1234", "title": "U.S. DOE Vehicle Technologies Office fact sheets", "license": "public-domain", "license_basis": "US DOE federal government work", "publisher": "U.S. Department of Energy", "type": "reference"}
+  ]
+}

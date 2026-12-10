@@ -1,0 +1,233 @@
+Close
+
+Basics
+
+Bodywork
+
+Brakes
+
+Electrical systems
+
+Cooling systems
+
+Accessories
+
+Engine
+
+Fuel systems
+
+Ignition System
+
+Steering
+
+Suspension
+
+Transmission
+
+Wheels and Tyres
+
+Technology
+
+Modifications
+
+Advanced Driving
+
+Enjoy a richer experience on our 
+free app!
+
+iOS
+
+Android
+
+How car springs and dampers work
+
+in 
+Basics
+
+The 
+
+suspension system
+
+ affects both the driver's control of the car and the comfort of the occupants. The springs allow the wheels to move up to absorb bumps in the road and reduce jolting, while the 
+dampers
+ prevent bouncing up and down. Various mechanical links keep the wheels in line.
+
+ Types of spring
+
+Leaf spring
+
+ A leaf spring is fixed to the axle by U-bolts that clamp the centre of the stack of steel strips. As the spring deflects , its leaves flatten, make greater contact with one another and stiffen the spring. As the leave flattens, it lengthens so one end has a pivoted shackle. 
+
+Most cars have steel springs, and the oldest type is the 
+
+leaf spring
+
+. The topmost and longest strip, the master leaf, is curled at each end into an eye by which it is connected to the 
+
+frame
+
+. The leaves below are progressively shorter and less curved.
+
+Leaf springs in action
+
+As the spring deflects, it flattens, causing the second leaf to touch the master leaf, then the third to touch the second. The spring thus becomes progressively stiffer. Such a spring gives a smoother ride than a stiff, plain single leaf could.
+
+In some cars the multi-leaf spring has been replaced by a special single leaf that is tapered in section and has progressive stiffness as it is deflected.
+
+Coil spring
+
+ A coil spring is made of resilient steel rod. It extends as the wheel moves down and compresses as the wheel moves up, so the car body remains reasonably level. 
+
+A 
+
+coil spring
+
+ is simply a spiral of resilient steel rod. It is stretched or compressed by the vertical movement of the wheels.
+
+The 
+
+torsion bar
+
+ is a length of 
+
+spring steel
+
+ with splined or square ends. One splined end is fixed to a 
+
+lever
+
+ arm that forms part of the suspension. The bar rotates as the lever arm moves up and down.
+
+Torsion bar
+
+ A torsion bar is of spring steel with one end rigidly fixed to the frame. The bar twists as the other end rotates with movements of the suspension lower arm.
+
+The other splined end is fixed to the frame. The 
+
+splines
+
+ stop the bar turning in its fixings. Instead, the bar has to twist as the suspension deflects.
+
+In all forms of steel spring, the 
+forces
+ set up by road shocks are stored by the spring deflection rather than passed on to the passengers. The forces are then released gradually to restore the car to a level ride.
+
+Rubber springs can perform the same function, but they do not store as much 
+
+energy
+
+ and are therefore used on light vehicles only.
+
+A form of 
+hydraulic
+ suspension can be combined with rubber springs to refine the system. Up-and-down movement of the wheel 
+pumps
+ fluid from one chamber to another through a damper 
+
+valve
+
+. Each chamber has a flexible 
+
+diaphragm
+
+ with compressed 
+
+gas
+
+ on the other side of it.
+
+The gas is compressed further as fluid comes into the chamber through the valve. In effect the gas is acting as a pneumatic spring.
+
+There is usually a link tube through which some of the fluid pumped out of a front-wheel chamber travels to the rear wheel on the same side to equalise the suspension.
+
+Citroen hydraulic suspension can be pumped up and down to raise or lower the car to a desired height.
+
+ Dampers
+
+ Some dampers have an extra chamber containing gas, to slow the piston movement even more. 
+
+ A telescopic damper shortens when the wheels is forced up by a bump. As the piston moves, oil passes through it and slows its return movement. 
+
+ A telescopic damper unit is incorporated in the tubular telescoping strut of the MacPherson suspension system. 
+
+Springs deflect as the car goes over a bump, then bounce back. The car would continue to bounce up and down if the energy stored in the springs were not dissipated in some way.
+
+Dampers - commonly called 
+shock absorbers
+ - perform this function. A damper has a 
+
+piston
+
+ which moves inside a sealed, oil-filled 
+
+cylinder
+
+ with the up-and-down movement of the wheel.
+
+There are narrow control passages and one-way valves in the piston, which allow oil to flow through it from one chamber to another - but only very slowly.
+
+This action slows down the 
+spring oscillations
+ and returns the car to a level ride.
+
+There are three types of damper. Telescopic dampers look like telescopes and shorten in the same way. One end is bolted to the 
+
+axle
+
+, the other to the body.
+
+Strut
+
+ inserts are similar, but are designed to 
+
+fit
+
+ inside a MacPherson strut (See 
+
+Renewing MacPherson-strut inserts
+
+).
+
+Lever-arm dampers resemble hydraulic door closers. The damper, which contains one or two pistons, is fixed to the car body or frame, and a pivoted lever extends from it to the axle.
+
+Some cars have dampers that contain both oil and gas. These act more efficiently than oil-filled dampers.
+
+ Hydraulic suspension
+
+Hydraulic suspension
+
+Read more
+
+Renewing MacPherson-strut inserts
+
+When the 
+damper
+ inside a MacPherson 
+strut
+ wears out, you can buy a replacement cartridge whic...
+
+Checking damper units
+
+Almost all modern cars have 
+hydraulic
+ telescopic 
+dampers
+ in their 
+suspension systems
+.
+
+How car suspension works
+
+There are various ways of attaching the wheels of the car so that they can move up and down on th...
+
+How to replace dampers
+
+Modern telescopic 
+dampers
+ cannot be overhauled at home. The only servicing possible is to repla...
+
+We're making the ultimate video course.
+
+Start watching →
+
+You can preview the video course here

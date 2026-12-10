@@ -1,0 +1,13 @@
+app/node_modules
+app/dist
+app/models-unused
+kb
+e60
+reports
+eval
+pipeline
+server
+data
+*.mjs
+*.log
+.DS_Store

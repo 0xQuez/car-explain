@@ -1,0 +1,113 @@
+Home
+,
+
+ Auto Repair Library
+, 
+ Auto Parts
+, 
+
+Accessories
+, 
+ Tools
+, 
+
+Manuals & Books
+, 
+Car BLOG
+, 
+
+Links
+, 
+Index
+
+Basics of Distributor Ignition Systems
+
+by 
+Larry Carley
+ copyright AA1Car.com
+
+The distributor is the heart of the ignition system on older engines with this type of ignition. Its three basic functions are to trigger the firing of the ignition coil, to control timing advance, and to route or distribute the coil's high voltage output to the individual spark plugs.
+
+On older applications with breaker points, the contact points switch the ignition coil's primary voltage on and off. The points are mounted on a movable plate in the distributor housing. Cam lobes on the distributor shaft rotate against a plastic block on the points to open and close the points. On electronic ignition systems that have a distributor, the distributor contains a magnetic pickup or Hall effect switch instead of points to generate a signal for the ignition module (which switches the coil on and off). On many applications, the ignition module itself is also located inside the distributor (GM HEI) or mounted on the distributor housing (Ford TFI).
+
+Distributors are history these days since most were phased out during the 1980s and replaced with electronic distributorless ignition systems. But if you have a classic muscle car, vintage car or an antique with a distributor ignition, your only upgrade option in most cases is to replace a mechanical points distributor with an aftermarket electronic distributor, or a newer electric OEM distributor if you can find one that will fit your engine.
+
+DISTRIBUTOR WEAR
+
+Wear in the distributor drive gear can introduce play that can retard timing, while worn distributor shaft bushings (often the result of infrequent oil changes and varnish buildup on the shaft) can result in erratic timing. Both conditions can affect engine performance, fuel economy and emissions. If the distributor is worn, replacement is the only repair option.
+
+SPARK ADVANCE
+
+With respect to timing, the distributor on older applications has both a centrifugal advance mechanism and vacuum advance diaphragm. Flyweights and springs in the centrifugal advance mechanism add timing advance as engine speed increases. Bushing wear, rust, or weak or broken springs may cause the centrifugal advance mechanism to overadvance or retard timing. Lubricating the mechanism with high temperature dielectric grease and/or replacing weak or broken springs may solve a sticking problem, but worn bushings call for distributor replacement.
+
+The vacuum advance diaphragm rotates the breaker plate to advance timing when intake vacuum is high to improve fuel economy, and retards timing when the engine is under heavy load to prevent detonation (spark knock). If the diaphragm can't hold vacuum, the diaphragm must be replaced (if available separately).
+
+DISTRIBUTOR ROTOR & CAP
+
+The distributor rotor directs the ignition coil's high voltage output to the various spark plug terminals in the distributor cap. The condition of the cap and rotor are very important, as is the "air gap" or distance between the tip of the rotor and cap terminals. If the cap or rotor are cracked, worn, eroded or have carbon tracks, either or both should be replaced.
+
+Sometimes a distributor will "eat" caps. Often this is due to excessive end play in the distributor shaft. Too much end play allows the rotor to push up against the cap and wear down the center button. The rotor may even contact the terminals and damage or break the cap. Shimming the distributor shaft may reduce the end play, but replacement may also be necessary.
+
+HOW TO REPLACE A DISTRIBUTOR
+
+If your engine needs a new distributor, buying a used or remanufactured unit may cost you less than buying a new aftermarket performance distributor.
+
+A used distributor from a low mileage vehicle in a salvage yard might be okay, but it might not. At the very least, you should also replace the old cap, rotor, points and condenser with brand new parts. 
+
+ Watch out for used distributors at swap meets because they may have been modified for a performance engine and will have the wrong spark advance curves for a stock engine.
+
+One very important point to note when installing GM HEI and Ford TFI ignition module in or on a distributor is to apply a coating of dielectric grease to the underside of the module. Grease is needed to conduct heat away from the module. Forget the grease and the module will likely fail within a few thousand miles.
+
+ The index position of the distributor is very important because it must be aligned correctly with the camshaft for proper ignition timing. Before you remove the old distributor, rotate the engine until the #1 piston is at top dead center (use the timing marks on the crankshaft pulley). Remove the cap and see if the rotor is lined up with the cap terminal for the #1 piston. If it is not, rotate the crankshaft 180 degrees so it is lined up with the #1 spark plug terminal. Then remove the distributor hold down nut and clamp, note where the vacuum advance is pointing, then pull the distributor out of the engine.
+
+ When you install the new distributor, line up the vacuum advance in the same direction as the old distributor was pointing, rotate the shaft so the rotor will be pointing approximately in the same location as the #1 spark plug terminal, then slide the distributor into the engine. The angle of the drive gears will cause the rotor to rotate slightly and the distributor slides all the way into the engine. Replace the distributor hold down clamp and nut, but do not tighten.
+
+Start the engine and use a timing light to adjust the timing to specifications (typically 6 to 10 degrees of advance with the vacuum advance hose disconnected and plugged at 550 to 650 rpm idle speed). Refer to the emissions decal under the hood, a service manual or online service information for the timing specifications and procedure for your engine, because they do vary quite a bit. If the engine has computer controlled spark timing, no adjustment is possible. Just lock down the distributor.
+
+https://
+
+ More Ignition Articles:
+
+Chevy Firing Orders
+
+Chrysler Firing Orders
+
+Ford Firing Orders
+
+Spark Plugs: All The Details You Need To Know 
+
+Don't Neglect the Spark Plugs
+
+Why Spark Plugs Still Need To Be Replaced
+
+Spark Plug Wires
+
+Analyzing Ignition Misfires
+
+Spark Plugs & Ignition Performance
+
+Distributorless Ignition Systems
+
+Coil-Over-Plug Ignition Systems
+
+Multi-Coil Ignition Systems
+
+Ignition Coil Diagnosis & Testing
+
+Diagnosing An Engine that Won't Crank or Start
+
+Troubleshooting Intermittent Engine Problems
+
+Spark Knock (Detonation)
+
+ Click Here to See More Carley Automotive Technical Articles
+
+https://
+
+Be sure to visit our other websites:
+
+OBD2HELP
+
+ScanToolHelp
+
+TROUBLE-CODES

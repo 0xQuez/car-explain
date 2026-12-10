@@ -1,0 +1,1173 @@
+From Wikipedia, the free encyclopedia
+
+Type of pump using high pressure fluid to entrain a lower pressure fluid
+
+For the system that adds fuel to an internal combustion engine, see 
+fuel injection
+. For other uses, see 
+Injector (disambiguation)
+.
+
+Injector typically used in steam locomotives
+
+A- Steam from boiler, B- Needle valve, C- Needle valve handle, D- Steam and water combine, E- Water feed, F- Combining cone, G- Delivery nozzle and cone, H- delivery chamber and pipe, K- Check valve, L- Overflow
+
+An 
+injector
+ is a system of ducting and nozzles used to direct the flow of a high-pressure fluid in such a way that a lower pressure fluid is 
+entrained
+ in the jet and carried through a duct to a region of higher pressure. It is a fluid-dynamic pump with no moving parts except a valve to control inlet flow.
+
+Depending on the application, an injector can also take the form of an 
+eductor-jet pump
+, a 
+water eductor
+ or an 
+aspirator
+. An 
+ejector
+ operates on similar principles to create a vacuum feed connection for braking systems etc.
+
+The motive fluid may be a liquid, steam or any other gas. The entrained suction fluid may be a gas, a liquid, a slurry, or a dust-laden gas stream.
+[
+1
+]
+[
+2
+]
+[
+3
+]
+
+Steam injector
+[
+edit
+]
+
+The steam injector is a common device used for delivering water to steam boilers, especially in steam locomotives. It is a typical application of the injector principle used to deliver cold 
+water
+ to a boiler against its own pressure, using its own live or exhaust steam, replacing any mechanical 
+pump
+. When first developed, its operation was intriguing because it seemed paradoxical, almost like 
+perpetual motion
+, but it was later explained using 
+thermodynamics
+.
+[
+4
+]
+ Other types of injector may use other pressurised motive fluids such as air.
+
+History
+[
+edit
+]
+
+Giffard
+[
+edit
+]
+
+The injector was invented by 
+Henri Giffard
+ in early 1850s and patented in France in 1858, for use on 
+steam locomotives
+.
+[
+5
+]
+:
+ 
+1
+ 
+ It was patented in the 
+United Kingdom
+ by 
+Sharp, Stewart and Company
+ of 
+Glasgow
+.
+
+After some initial scepticism resulting from the unfamiliar and superficially paradoxical mode of operation,
+[
+5
+]
+:
+ 
+5
+ 
+ the injector became widely adopted for steam locomotives as an alternative to mechanical pumps.
+[
+5
+]
+:
+ 
+5,7
+
+Kneass
+[
+edit
+]
+
+Strickland Landis Kneass
+ was a 
+civil engineer
+, experimenter, and author, with many accomplishments involving railroading.
+[
+6
+]
+ Kneass began publishing a mathematical model of the physics of the injector, which he had verified by experimenting with steam. A steam injector has three primary sections:
+[
+5
+]
+
+Steam nozzle, a diverging duct, which converts high pressure steam to low pressure, high velocity wet steam
+
+Combining tube, a converging duct, which mixes high velocity steam and cold water
+
+Delivery tube, a diverging duct, where a high velocity stream of steam and cold water become a slow high pressure stream of water
+
+Nozzle
+[
+edit
+]
+
+Kneass's illustrations of differently shaped steam nozzles
+
+Figure 15 shows four sketches Kneass drew of steam passing through a nozzle. In general, 
+compressible flows
+ through a diverging duct increase velocity as a gas expands. The two sketches at the bottom of figure 15 are both diverging, but the bottom one is slightly curved, and produces the highest velocity flow parallel to the axis. The area of a duct is proportional to the square of the diameter, and the curvature allows the steam to expand more linearly as it passes through the duct.
+
+An 
+ideal gas
+ cools during 
+adiabatic
+ expansion (without adding heat), releasing less energy than the same gas would during 
+isothermal
+ expansion (constant temperature). Expansion of steam follows an intermediate 
+thermodynamic process
+ called the 
+Rankine cycle
+. Steam does more 
+work
+ than an ideal gas, because steam remains hot during expansion.
+
+The extra heat comes from 
+enthalpy of vaporization
+, as some of the steam condenses back into droplets of water intermixed with steam.
+[
+5
+]
+
+Combining tube
+[
+edit
+]
+
+At the end of the nozzle, the steam has very high velocity, but at less than atmospheric pressure, drawing in cold water which becomes 
+entrained
+ in the stream, where the steam condenses into droplets of water in a converging duct.
+
+Delivery tube
+[
+edit
+]
+
+The delivery tube is a diverging duct where the force of deceleration increases pressure, allowing the stream of water to enter the boiler.
+
+Operation
+[
+edit
+]
+
+The injector consists of a body filled with a secondary fluid, into which a motive fluid is injected. The motive fluid induces the secondary fluid to move. Injectors exist in many variations, and can have several stages, each repeating the same basic operating principle, to increase their overall effect.
+
+It uses the 
+Venturi effect
+ of a 
+converging-diverging nozzle
+ on a steam jet to convert the 
+pressure
+ energy of the steam to 
+velocity
+ energy, reducing its pressure to below that of the atmosphere, which enables it to entrain a fluid (e.g., water). After passing through the convergent "combining cone", the mixed fluid is fully condensed. The condensate mixture then enters a divergent "delivery cone" which slows the jet, converting kinetic energy back into static pressure energy above the pressure of the boiler enabling its feed through a non-return valve.
+[
+7
+]
+[
+8
+]
+
+Most of the heat energy in the condensed steam is returned to the boiler, increasing the 
+thermal efficiency
+ of the process. Injectors are therefore typically over 98% energy-efficient overall 
+[
+citation needed
+]
+; they are also simple compared to the many moving parts in a feed pump.
+
+Steam injector of a locomotive boiler
+
+Key design parameters
+[
+edit
+]
+
+Fluid feed rate and operating pressure range are the key parameters of an injector, and vacuum pressure and evacuation rate are the key parameters for an ejector.
+
+Compression ratio and the entrainment ratio may also be defined:
+
+The compression ratio of the injector, 
+P
+2
+/
+P
+1
+, is defined as ratio of the injector's outlet pressure 
+P
+2
+ to the inlet pressure of the suction fluid 
+P
+1
+.
+
+The entrainment ratio of the injector, 
+W
+s
+/
+W
+m
+, is defined as the amount 
+W
+s
+ (in kg/h) of suction fluid that can be entrained and compressed by a given amount 
+W
+m
+ (in kg/h) of motive fluid.
+
+Lifting properties
+[
+edit
+]
+
+Other key properties of an injector include the fluid inlet pressure requirements i.e. whether it is lifting or non-lifting.
+
+In a non-lifting injector, positive inlet fluid pressure is needed e.g. the cold water input is fed by gravity.
+
+The steam-cone minimal orifice diameter is kept larger than the combining cone minimal diameter.
+[
+9
+]
+ The non-lifting Nathan 4000 injector used on the 
+Southern Pacific 4294
+ could push 12,000 US gallons (45,000
+ 
+L) per hour at 250 psi (17
+ 
+bar).
+[
+10
+]
+
+The lifting injector can operate with negative inlet fluid pressure i.e. fluid lying below the level of the injector. It differs from the non-lifting type mainly in the relative dimensions of the nozzles.
+[
+11
+]
+
+Overflow
+[
+edit
+]
+
+An overflow is required for excess steam or water to discharge, especially during starting. If the injector cannot initially overcome boiler pressure, the overflow allows the injector to continue to draw water and steam.
+
+Check valve
+[
+edit
+]
+
+There is at least one 
+check valve
+ (called a "clack valve" in locomotives because of the distinctive noise it makes
+[
+8
+]
+) between the exit of the injector and the boiler to prevent back flow, and usually a valve to prevent air being sucked in at the overflow.
+
+Exhaust steam injector
+[
+edit
+]
+
+Efficiency was further improved by the development of a multi-stage injector which is powered not by live steam from the boiler but by exhaust steam from the cylinders, thereby making use of the residual energy in the exhaust steam which would otherwise go to waste. However, an exhaust injector also cannot work when the locomotive is stationary; later exhaust injectors could use a supply of live steam if no exhaust steam was available.
+
+Problems
+[
+edit
+]
+
+Injectors can be troublesome under certain running conditions, such as when vibration causes the combined steam and water jet to "knock off". Originally the injector had to be restarted by careful manipulation of the steam and water controls, and the distraction caused by a malfunctioning injector was largely responsible for the 
+1913 Ais Gill rail accident
+. Later injectors were designed to automatically restart on sensing the collapse in vacuum from the steam jet, for example with a spring-loaded delivery cone.
+
+Another common problem occurs when the incoming water is too warm and is less effective at condensing the steam in the combining cone. That can also occur if the metal body of the injector is too hot, e.g. from prolonged use.
+
+The internal parts of an injector are subject to erosive wear, particularly damage at the throat of the delivery cone which may be due to 
+cavitation
+.
+[
+12
+]
+
+Vacuum ejectors
+[
+edit
+]
+
+Main article: 
+Vacuum ejector
+
+Diagram of a typical modern ejector
+
+An additional use for the injector technology is in vacuum ejectors in 
+continuous train braking systems
+, which were made compulsory in the UK by the 
+Regulation of Railways Act 1889
+. A vacuum ejector uses steam pressure to draw air out of the vacuum pipe and reservoirs of continuous train brake. Steam locomotives, with a ready source of steam, found ejector technology ideal with its rugged simplicity and lack of moving parts. A steam locomotive usually has two ejectors: a large ejector for releasing the brakes when stationary and a small ejector for maintaining the vacuum against leaks. The exhaust from the ejectors is invariably directed to the smokebox, by which means it assists the blower in draughting the fire. The small ejector is sometimes replaced by a reciprocating pump driven from the 
+crosshead
+ because this is more economical of steam and is only required to operate when the train is moving.
+
+Vacuum brakes have been superseded by air brakes in modern trains, which allow the use of smaller brake cylinders and/or higher braking force due to the greater difference from atmospheric pressure.
+
+Earlier application of the principle
+[
+edit
+]
+
+Sketch of the smokebox of a steam locomotive, rotated 90 degrees. The similarity to the generic injector diagram at the top of this article is apparent.
+
+An empirical application of the principle was in widespread use on steam locomotives before its formal development as the injector, in the form of the arrangement of the 
+blastpipe
+ and chimney in the locomotive smokebox. The sketch on the right shows a cross section through a smokebox, rotated 90 degrees; it can be seen that the same components are present, albeit differently named, as in the generic diagram of an injector at the top of the article. Exhaust steam from the cylinders is directed through a nozzle on the end of the blastpipe, to reduce pressure inside the smokebox by entraining the flue gases from the boiler which are then ejected via the chimney. The effect is to increase the draught on the fire to a degree proportional to the rate of steam consumption, so that as more steam is used, more heat is generated from the fire and steam production is also increased. The effect was first noted by 
+Richard Trevithick
+ and subsequently developed empirically by the early locomotive engineers; 
+Stephenson's Rocket
+ made use of it, and this constitutes much of the reason for its notably improved performance in comparison with contemporary machines.
+
+Modern uses
+[
+edit
+]
+
+The use of injectors (or ejectors) in various industrial applications has become quite common due to their relative simplicity and adaptability. For example:
+
+To inject 
+chemicals
+ into the boiler drums of small, stationary, low pressure boilers. In large, high-pressure modern boilers, usage of injectors for chemical dosing is not possible due to their limited outlet pressures.
+
+In 
+thermal power stations
+, they are used for the removal of the boiler 
+bottom ash
+, the removal of 
+fly ash
+ from the hoppers of the 
+electrostatic precipitators
+ used to remove that ash from the boiler 
+flue gas
+, and for drawing a vacuum pressure in 
+steam turbine
+ exhaust 
+condensers
+.
+
+Jet pumps have been used in 
+boiling water nuclear reactors
+ to circulate the coolant fluid.
+[
+13
+]
+
+For use in producing a vacuum pressure in 
+steam jet cooling
+ systems.
+
+For expansion work recovery in air conditioning and refrigeration systems.
+
+For 
+enhanced oil recovery
+ processes in the oil & gas Industry.
+
+For the bulk handling of 
+grains
+ or other granular or powdered materials.
+
+The construction industry uses them for pumping 
+turbid
+ water and 
+slurries
+.
+
+Eductors are used in ships to pump residual 
+ballast
+ water, or cargo oil which cannot be removed using centrifugal pumps due to loss of suction head and may damage the centrifugal pump if run dry, which may be caused due to 
+trim
+ or 
+list
+ of the ship.
+
+Eductors are used on-board ships to pump out bilges, since using centrifugal pump would not be feasible as the suction head may be lost frequently.
+
+Some aircraft (mostly earlier designs) use an ejector attached to the fuselage to provide vacuum for gyroscopic instruments such as an 
+attitude indicator
+ (artificial horizon).
+
+Eductors are used in aircraft fuel systems as transfer pumps; fluid flow from an engine-mounted mechanical pump can be delivered to a fuel tank-mounted eductor to transfer fuel from that tank.
+
+Aspirators
+ are vacuum pumps based on the same operating principle and are used in 
+laboratories
+ to create a partial vacuum and for medical use in 
+suction
+ of mucus or bodily fluids.
+
+Water eductors
+ are water pumps used for dredging silt and panning for gold, where they can withstand the highly abrasive mixtures.
+
+To create vacuum system in vacuum distillation unit (oil refinery).
+
+Vacuum autoclaves use an ejector to pull a vacuum, generally powered by the cold water supply to the machine.
+
+Low-weight jet pumps can be made out of 
+papier maché
+.
+
+Well pumps
+[
+edit
+]
+
+Main article: 
+Water well pump
+
+Jet pumps are commonly used to extract water from 
+water wells
+. The main pump, often a 
+centrifugal pump
+, is powered and installed at ground level. Its discharge is split, with the greater part of the flow leaving the system, while a portion of the flow is returned to the jet pump installed below ground in the well. This recirculated part of the pumped fluid is used to power the jet. At the jet pump, the high-energy, low-mass returned flow drives more fluid from the well, becoming a low-energy, high-mass flow which is then piped to the inlet of the main pump.
+
+The S type pump is useful for removing water from a well or container.
+
+Shallow well pumps
+ are those in which the jet assembly is attached directly to the main pump and are limited to a depth of approximately 5-8m to prevent 
+cavitation
+.
+
+Deep well pumps
+ are those in which the jet is located at the bottom of the well. The maximum depth for deep well pumps is determined by the inside diameter of and the velocity through the jet. The major advantage of jet pumps for deep well installations is the ability to situate all mechanical parts (e.g., electric/petrol motor, rotating impellers) at the ground surface for easy maintenance. The advent of the electrical 
+submersible pump
+ has partly replaced the need for jet type well pumps, except for 
+driven point wells
+ or surface water intakes.
+
+Multi-stage steam vacuum ejectors
+[
+edit
+]
+
+In practice, for suction pressure below 100 
+mbar
+ absolute, more than one ejector is used, usually with condensers between the ejector stages. Condensing of motive steam greatly improves ejector set efficiency; both 
+barometric
+ and shell-and-tube 
+surface condensers
+ are used.
+
+In operation a two-stage system consists of a primary high-vacuum (HV) ejector and a secondary low-vacuum (LV) ejector. Initially the LV ejector is operated to pull vacuum down from the starting pressure to an intermediate pressure. Once this pressure is reached, the HV ejector is then operated in conjunction with the LV ejector to finally pull vacuum to the required pressure.
+
+In operation a three-stage system consists of a primary booster, a secondary high-vacuum (HV) ejector, and a tertiary low-vacuum (LV) ejector. As per the two-stage system, initially the LV ejector is operated to pull vacuum down from the starting pressure to an intermediate pressure. Once this pressure is reached, the HV ejector is then operated in conjunction with the LV ejector to pull vacuum to the lower intermediate pressure. Finally the booster is operated (in conjunction with the HV & LV ejectors) to pull vacuum to the required pressure.
+
+Construction materials
+[
+edit
+]
+
+Injectors or ejectors are made of 
+carbon steel
+, 
+stainless steel
+, 
+brass
+, 
+titanium
+, 
+PTFE
+, 
+carbon
+, and other materials.
+
+See also
+[
+edit
+]
+
+Aspirator (pump)
+
+De Laval nozzle
+
+Diffusion pump
+
+Giovanni Battista Venturi
+
+Gustaf de Laval
+
+Nozzle
+
+Surface condenser
+
+Venturi effect
+
+References
+[
+edit
+]
+
+↑
+ 
+Perry, R. H.; Green, D. W., eds. (2007). 
+Perry's Chemical Engineers' Handbook
+ (8th
+ 
+ed.). McGraw Hill. 
+ISBN
+ 
+978-0-07-142294-9
+.
+
+↑
+ 
+Power, Robert B. (1993). 
+Steam Jet Ejectors For The Process Industries
+ (First
+ 
+ed.). McGraw-Hill. 
+ISBN
+ 
+978-0-07-050618-3
+.
+
+↑
+ 
+Yarong, Wang; Peirong, Wang (2021). 
+"Analysis of the adiabatic process by using the thermodynamic property diagram of water vapor"
+. 
+E3S Web of Conferences
+. 
+252
+: 03055. 
+Bibcode
+:
+2021E3SWC.25203055Y
+. 
+doi
+:
+10.1051/e3sconf/202125203055
+. 
+S2CID
+ 
+238022926
+.
+
+↑
+ 
+Goldfinch & Semmens (2000). 
+How Steam Locomotives Really Work
+. Oxford University Press. pp.
+ 
+94–
+98. 
+ISBN
+ 
+978-0-19-860782-3
+.
+
+1
+ 
+2
+ 
+3
+ 
+4
+ 
+5
+ 
+Kneass, Strickland Landis
+ (1910). 
+Practice and Theory of the Injector
+ (3rd
+ 
+ed.). John Wiley & Sons. 
+OCLC
+ 
+3935860
+.
+
+↑
+ 
+Graff, Frederic (April 1884). 
+"Obituary Notice of Strickland Kneass"
+. 
+Proceedings of the American Philosophical Society
+. 
+21
+ (115): 
+451–
+455. 
+JSTOR
+ 
+982738
+. Retrieved 
+September 22,
+ 2023
+.
+
+↑
+ 
+“THE STEAM INJECTOR.” BY MR.F.T.BARWELL, G.W.R. MECHANICS’ INSTITUTE. SWINDON ENGINEERING SOCIETY. TRANSACTIONS, 1929-30. ORDINARY MEETING. — JANUARY 21ST, 1930
+
+1
+ 
+2
+ 
+Goldfinch & Semmens (2000). 
+How Steam Locomotives Really Work
+. Oxford University Press. pp.
+ 
+92–
+97. 
+ISBN
+ 
+978-0-19-860782-3
+.
+
+↑
+ 
+Pullen, William Wade Fitzherbert (1900). 
+Injectors: their Theory, Construction and Working
+ (2nd
+ 
+ed.). Manchester: The Technical Publishing Company Limited. p.
+ 
+51. 
+OCLC
+ 
+499739171
+.
+
+↑
+ 
+Anderson, David N.; O'Day, Russell M. H. (17 July 2013). 
+Cab-Forward Notes Southern Pacific Railroad's Signature Locomotive
+ (Revision 1
+ 
+ed.). Sacramento, California: Gerald Rood. p.
+ 
+66.
+
+↑
+ 
+The Model Injector, Ted Crawford, Tee Publishing
+
+↑
+ 
+"Clan Line
+ 
+: Injectors"
+.
+
+↑
+ 
+"Steam-assisted jet pump"
+. General Electric
+. Retrieved 
+17 March
+ 2011
+. 
+United States Patent 4847043 ... recirculation of a coolant in a nuclear reactor
+
+Further reading
+[
+edit
+]
+
+J.B. Snell (1973). 
+Mechanical Engineering: Railways
+. Arrow Books. 
+ISBN
+ 
+978-0-09-908170-8
+.
+
+J.T. Hodgson; C.S. Lake (1954). 
+Locomotive Management
+ (Tenth
+ 
+ed.). Tothill Press.
+
+External links
+[
+edit
+]
+
+Wikimedia Commons has media related to 
+Injector pumps
+.
+
+Use of Eductor for Lifting Water
+
+v
+t
+e
+Boilers
+Simple boilers
+
+Box
+
+Cornish
+
+Egg-ended
+
+Flued
+
+Haystack
+
+Lancashire
+
+Wagon
+
+Fire-tube boilers
+
+Cochran
+
+Franco-Crosti
+
+Haycock
+
+Launch
+
+Locomotive
+
+Pistol
+
+Scotch
+
+Transverse
+
+Vertical
+
+Water-tube boilers
+
+Babcock & Wilcox
+
+Corner tube
+
+Field-tube
+
+Flash
+
+LaMont
+
+Monotube
+
+Sentinel
+
+Spiral
+
+Stirling
+
+Thimble tube
+
+Three-drum
+
+Vertical
+
+Yarrow
+
+Reboiler
+
+Electric boilers
+
+Electric steam boiler
+
+Electric water boiler
+
+Electrode boiler
+
+Boiler components
+
+Firebox
+
+Fusible plug
+
+Internally rifled boiler tubes
+
+Safety valve
+
+Smokebox
+
+Stay
+
+Steam dome
+
+Steam drum
+
+Thermic siphon
+
+Water gauge
+
+Boiler peripherals
+
+Air preheater
+
+Boiler water
+
+Feedwater heater
+
+Feedwater pump
+
+Injector
+
+Snifting valve
+
+Superheater
+
+Category
+
+v
+t
+e
+Steam engines
+Operating cycle
+
+Atmospheric
+
+Watt
+
+Cornish
+
+Compound
+
+Uniflow
+
+Valves
+Valves
+
+Slide
+
+D slide
+
+Piston
+
+Drop
+
+Corliss
+
+Poppet
+
+Sleeve
+
+Bash
+
+Valve gear
+
+Gab
+
+Stephenson link
+
+Joy
+
+Walschaerts
+
+Allan
+
+Baker
+
+Corliss
+
+Lentz
+
+Caprotti
+
+Gresley conjugated
+
+Southern
+
+Mechanisms
+
+Beam
+
+Cataract
+
+Centrifugal governor
+
+Connecting rod
+
+Crank
+
+Crankshaft
+
+Tusi couple
+ 
+hypocycloidal
+ 
+straight line mechanism
+
+Link chain
+
+Parallel motion
+
+Plate chain
+
+Rotative beam
+
+Sun and planet gear
+
+Watt's linkage
+
+Boilers
+Simple boilers
+
+Haystack
+
+Wagon
+
+Egg-ended
+
+Box
+
+Flued
+
+Cornish
+
+Lancashire
+
+Fire-tube boilers
+
+Locomotive
+
+Scotch
+
+Launch
+
+Water-tube boilers
+
+Babcock & Wilcox
+
+Field-tube
+
+Sentinel
+
+Stirling
+
+Thimble tube
+
+Three-drum
+
+Yarrow
+
+Boiler feed
+
+Feedwater heater
+
+Feedwater pump
+
+Injector
+
+Cylinder
+
+Locomotive
+
+Oscillating
+
+Single- and double-acting
+
+Condenser
+
+Condensing steam locomotive
+
+Jet
+
+Kirchweger
+
+Watt's separate
+
+"Pickle-pot"
+
+Surface
+
+Other
+
+Blowback
+
+Crosshead
+
+Cutoff
+
+Expansion valve
+
+Hydrolock
+
+Piston
+
+Reciprocating engine
+
+Return connecting rod engine
+
+Six-column beam engine
+
+Steeple engine
+
+Safety valve
+
+Steeple compound engine
+
+Stroke
+
+Working fluid
+
+History
+Precursors
+
+Savery Engine
+ (1698)
+
+Newcomen engine
+
+Newcomen Memorial Engine
+ (1725)
+
+Fairbottom Bobs
+ (1760)
+
+Elsecar Engine
+ (1795)
+
+Watt engine
+Beam
+
+Kinneil Engine
+ (1768)
+
+Old Bess
+ (1777)
+
+Chacewater Mine engine
+ (1778)
+
+Smethwick Engine
+ (1779)
+
+Resolution
+ (1781)
+
+Rotative beam
+
+Soho Manufactory engine
+ (1782)
+
+Bradley Works engine
+ (1783)
+
+Whitbread Engine
+ (1785)
+
+National Museum of Scotland engine
+ (1786)
+
+Lap Engine
+ (1788)
+
+High-pressure
+
+Richard Trevithick
+
+Puffing Devil
+ (1801)
+
+London Steam Carriage
+ (1803)
+
+"Coalbrookdale Locomotive"
+ (1803)
+
+"Pen-y-Darren" locomotive
+ (1804)
+
+Compound
+
+Woolf's compound engine
+ (1803)
+
+Murray
+
+Murray's Hypocycloidal Engine
+ (1805)
+
+Salamanca
+ (1812)
+
+High-speed
+
+Porter-Allen
+ (1862)
+
+Ljungström
+ (1908)
+
+See also
+
+Glossary of steam locomotive components
+
+History of steam road vehicles
+
+Cugnot's 
+fardier à vapeur
+ (1769)
+
+Murdoch's model steam carriage
+ (1784)
+
+Lean's Engine Reporter
+
+List of steam technology patents
+
+Modern steam
+
+Stationary steam engine
+
+Timeline of steam power
+
+Water-returning engine
+
+Authority control databases
+: National 
+Czech Republic
+
+Retrieved from "
+https://en.wikipedia.org/w/index.php?title=Injector&oldid=1369554251
+"
+
+Categories
+: 
+Chemical equipment
+Fluid dynamics
+Pumps
+Locomotive parts
+Steam locomotive technologies
+French inventions
+Hidden categories: 
+Articles with short description
+Short description is different from Wikidata
+All articles with unsourced statements
+Articles with unsourced statements from January 2026
+Commons category link is locally defined

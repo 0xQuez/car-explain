@@ -1,0 +1,1064 @@
+From Wikipedia, the free encyclopedia
+
+Structural design that supports loads through an object's external skin
+
+Deperdussin Monocoque
+, with wooden shell construction
+
+Monocoque
+ (
+/
+ˈ
+m
+ɒ
+n
+ə
+k
+ɒ
+k
+,
+ 
+-
+k
+oʊ
+k
+/
+ 
+MON
+-ə-ko(h)k
+), also called 
+structural skin
+, is a structural system in which loads are supported by an object's external skin, in a manner similar to an egg shell. The word 
+monocoque
+ is a 
+French
+ term for "single shell".
+[
+1
+]
+
+First used for boats,
+[
+2
+]
+ a true monocoque carries both tensile and compressive forces within the skin and can be recognised by the absence of a load-carrying internal frame. Few metal aircraft other than those with milled skins can strictly be regarded as pure monocoques, as they use a metal shell or sheeting reinforced with frames riveted to the skin, but most wooden aircraft are described as monocoques, even though they also incorporate frames.
+
+By contrast, a 
+semi-monocoque
+ is a hybrid combining a tensile 
+stressed skin
+ and a compressive structure made up of 
+longerons and ribs or frames
+.
+[
+3
+]
+ Other semi-monocoques, not to be confused with true monocoques, include vehicle 
+unibodies
+, and 
+inflatable shells
+ or 
+balloon tanks
+, both of which are pressure stabilised.
+
+Aircraft
+[
+edit
+]
+
+LFG Roland C.II with wooden 
+Wickelrumpf
+ monocoque fuselage
+
+Zeppelin D.I, the first production all-metal monocoque aircraft
+
+Early aircraft were constructed using frames, typically of 
+wood
+ or 
+steel
+ tubing, which could then be covered (or 
+skinned
+) with fabric
+[
+4
+]
+ such as 
+Irish linen
+ or 
+cotton
+.
+[
+5
+]
+ The fabric made a minor structural contribution in tension but none in compression and was there for aerodynamic reasons only. By considering the structure as a whole and not just the sum of its parts, monocoque construction integrated the skin and frame into a single load-bearing shell with significant improvements to strength and weight.
+
+To make the shell, thin strips of wood were laminated into a three dimensional shape; a technique adopted from boat hull construction. One of the earliest examples was the 
+Deperdussin Monocoque
+ racer in 1912, which used a laminated fuselage made up of three layers of glued poplar veneer, which provided both the external skin and the main load-bearing structure.
+[
+6
+]
+ This also produced a smoother surface and reduced drag so effectively that it was able to win most of the races it was entered into.
+[
+6
+]
+
+This style of construction was further developed in Germany by 
+LFG Roland
+ using the patented 
+Wickelrumpf
+ (wrapped hull) form later licensed by them to 
+Pfalz Flugzeugwerke
+ who used it on several fighter aircraft. Each half of the fuselage shell was formed over a male mold using two layers of plywood strips with fabric wrapping between them. The early plywood used was prone to damage from moisture and delamination.
+[
+7
+]
+
+While all-metal aircraft such as the 
+Junkers J 1
+ had appeared as early as 1915, these were not monocoques but added a metal skin to an underlying framework.
+
+The first metal monocoques were built by 
+Claudius Dornier
+, while working for Zeppelin-Lindau.
+[
+8
+]
+ He had to overcome a number of problems, not least was the quality of aluminium alloys strong enough to use as structural materials, which frequently formed layers instead of presenting a uniform material.
+[
+8
+]
+ After failed attempts with several large flying boats in which a few components were monocoques, he built the 
+Zeppelin-Lindau V1
+ to test out a monocoque fuselage. Although it crashed, he learned a lot from its construction. The 
+Dornier-Zeppelin D.I
+ was built in 1918 and although too late for operational service during the war was the first all metal monocoque aircraft to enter production.
+[
+8
+]
+[
+9
+]
+
+In parallel to Dornier, Zeppelin also employed 
+Adolf Rohrbach
+, who built the 
+Zeppelin-Staaken E-4/20
+, which when it flew in 1920
+[
+10
+]
+ became the first multi-engined monocoque airliner, before being destroyed under orders of the Inter-Allied Commission. At the end of WWI, the Inter-Allied Technical Commission published details of the last 
+Zeppelin-Lindau flying boat
+ showing its monocoque construction. In the UK, 
+Oswald Short
+ built a number of experimental aircraft with metal monocoque fuselages starting with the 1920 
+Short Silver Streak
+ in an attempt to convince the air ministry of its superiority over wood. Despite advantages, aluminium alloy monocoques would not become common until the mid 1930s as a result of a number of factors, including design conservatism and production setup costs. Short would eventually prove the merits of the construction method with a series of flying boats, whose metal hulls didn't absorb water as the wooden hulls did, greatly improving performance. In the United States, Northrop was a major pioneer, introducing techniques used by his own company and Douglas with the 
+Northrop Alpha
+.
+
+Land vehicles
+[
+edit
+]
+
+Race cars
+[
+edit
+]
+
+1981 McLaren MP4/1, with a 
+carbon fiber composite
+ monocoque
+
+In motor racing, the safety of the driver depends on the car body, which must meet stringent regulations, and only a few cars have been built with monocoque structures, despite their benefit of lower weight.
+[
+11
+]
+[
+12
+]
+ 
+Lotus
+ introduced the design in 
+Formula racing
+, where it is now the standard,
+[
+13
+]
+ on its 1962 
+Lotus 25
+ Formula One race car, which had an 
+aluminum alloy
+ monocoque 
+body
+-
+chassis
+, and 
+McLaren
+ was the first to use carbon-fiber-reinforced polymers to construct the monocoque of the 1981 
+McLaren MP4/1
+. 
+
+Road cars
+[
+edit
+]
+
+The 
+GAZ M-72
+ was the world's first series-produced monocoque four-wheel drive (1955).
+[
+citation needed
+]
+
+The term 
+monocoque
+ is frequently misapplied to 
+unibody
+ cars. Commercial car bodies are almost never true monocoques but instead use the unibody system (also referred to as unitary construction, unitary body–chassis or body–frame integral construction),
+[
+14
+]
+ in which the body of the vehicle, its floor pan, and chassis form a single structure, while the skin adds relatively little strength or stiffness.
+[
+15
+]
+
+In 1990 the 
+Jaguar XJR-15
+ became the first production car with a carbon-fiber monocoque.
+[
+16
+]
+
+Armoured vehicles
+[
+edit
+]
+
+Some 
+armoured fighting vehicles
+ use a monocoque structure with a body shell built up from 
+armour
+ plates, rather than attaching them to a frame. This reduces weight for a given amount of armour. Examples include the German 
+TPz Fuchs
+ and 
+RG-33
+.
+
+Two-wheeled vehicles
+[
+edit
+]
+
+French industrialist and engineer Georges Roy attempted in the 1920s to improve on the bicycle-inspired 
+motorcycle
+ frames of the day, which lacked rigidity. This limited their handling and therefore performance. He applied for a patent in 1926, and at the 1929 
+Paris Automotive Show
+ unveiled his new motorcycle, the Art-Deco styled 1930 Majestic. Its new type of monocoque body solved the problems he had addressed, and along with better rigidity it did double-duty, as frame and bodywork provided some protection from the elements. Strictly considered, it was more of a semi-monocoque, as it used a box-section, pressed-steel frame with twin side rails riveted together via crossmembers, along with floor pans and rear and front bulkheads.
+[
+2
+]
+
+A 
+Piatti
+ light 
+scooter
+ was produced in the 1950s using a monocoque hollow shell of sheet-steel pressings welded together, into which the engine and transmission were installed from underneath.
+Yamaha MF-1
+ The machine could be tipped onto its side, resting on the bolt-on footboards for mechanical access.
+[
+17
+]
+
+1968 Ossa 250
+ 
+cc Grand Prix racer
+
+A monocoque framed 
+scooter
+ was produced by 
+Yamaha
+ from 1960–1962. Model MF-1 was powered by a 50
+ 
+cc engine with a three-speed transmission and a fuel tank incorporated into the frame.
+[
+18
+]
+
+A monocoque-framed motorcycle was developed by Spanish manufacturer 
+Ossa
+ for the 
+1967 Grand Prix motorcycle racing season
+.
+[
+19
+]
+ Although the single-cylinder Ossa had 
+20 horsepower (15
+ 
+kW)
+ less than its rivals, it was 
+45 pounds (20
+ 
+kg)
+ lighter and its monocoque frame was much stiffer than conventional 
+motorcycle frames
+, giving it superior agility on the racetrack.
+[
+19
+]
+ Ossa won four Grands Prix races with the monocoque bike before their rider died after a crash during the 250
+ 
+cc event at the 
+1970 Isle of Man TT
+, causing the Ossa factory to withdraw from 
+Grand Prix
+ competition.
+[
+19
+]
+
+Notable designers such as Eric Offenstadt and Dan Hanebrink created unique monocoque designs for racing in the early 1970s.
+[
+20
+]
+ The 
+F750
+ event at the 
+1973 Isle of Man TT
+ races was won by 
+Peter Williams
+ on the monocoque-framed John Player Special that he helped to design based on 
+Norton Commando
+.
+[
+21
+]
+[
+22
+]
+ 
+Honda
+ also experimented with the 
+NR500
+, a monocoque Grand Prix racing motorcycle in 
+1979
+.
+[
+23
+]
+ The bike had other innovative features, including an engine with oval shaped cylinders, and eventually succumbed to the problems associated with attempting to develop too many new technologies at once. In 1987 
+John Britten
+ developed the Aero-D One, featuring a composite monocoque chassis that weighed only 
+12
+ 
+kg (26
+ 
+lb)
+.
+[
+24
+]
+
+An aluminium monocoque frame was used for the first time on a mass-produced motorcycle from 2000 on Kawasaki's 
+ZX-12R
+,
+[
+25
+]
+ their flagship production sportbike aimed at being the 
+fastest production motorcycle
+. It was described by 
+Cycle World
+ in 2000 as a "monocoque backbone ... a single large diameter beam" and "Fabricated from a combination of castings and sheet-metal stampings".
+[
+26
+]
+
+Single-piece 
+carbon fiber
+ 
+bicycle frames
+ are sometimes described as monocoques; however as most use components to form a frame structure (even if molded in a single piece),
+[
+27
+]
+ these are frames not monocoques, and the pedal-cycle industry continues to refer to them as framesets.
+
+Bike
+[
+edit
+]
+
+The 
+Lotus Type 108
+, a monocoque carbon-fiber super
+bike
+, gained fame when 
+Chris Boardman
+ won the 
+individual pursuit
+ gold medal at the 
+1992 Barcelona Olympics
+. Its design was so innovative that it was subsequently restricted by new regulations.
+[
+28
+]
+
+Locomotives
+[
+edit
+]
+
+The 
+GE P40DC, P42DC and P32ACDM
+ all utilize a monocoque shell.
+
+Water vessels
+[
+edit
+]
+
+Most 
+glassfibre
+ 
+boats
+ are of monocoque construction. They may have strengthening bulkheads, but their construction is based on load-bearing shell. Glassfibre composite is extremely suitable for monocoque construction, since it is easy to form, easy to manufacture in molds, and relatively easy to repair if damaged.
+
+Grumman
+ began manufacturing aluminium canoes after the 
+WW2
+ on monocoque construction. Their construction method was similar as that of the aeroplane drop tanks.
+
+Rockets
+[
+edit
+]
+
+Falcon 1 rocket first-stage
+
+Various 
+rockets
+ have used pressure-stabilized monocoque designs, such as 
+Atlas
+[
+29
+]
+ and 
+Falcon 1
+.
+[
+30
+]
+ The Atlas was very light since a major portion of its structural support was provided by its single-wall steel 
+balloon fuel tanks
+, which hold their shape while under acceleration by internal pressure. Balloon tanks are not true monocoques but act in the same way as 
+inflatable shells
+. A balloon tank skin only handles 
+tensile forces
+ while 
+compression
+ is resisted by internal liquid pressure in a way similar to semi-monocoques braced by a solid frame. This becomes obvious when internal pressure is lost and the structure collapses. Monocoque tanks can also be cheaper to manufacture than more traditional 
+orthogrids
+. 
+Blue Origin
+'s upcoming 
+New Glenn
+ launch vehicle will use monocoque construction on its second stage despite the mass penalty in order to reduce the cost of production. This is especially important when the stage is 
+expendable
+, as with the 
+New Glenn
+ second stage.
+[
+31
+]
+
+See also
+[
+edit
+]
+
+Backbone chassis
+
+Body-on-frame
+
+Coachbuilder
+
+List of carbon fiber monocoque cars
+
+Space frame
+
+Stressed skin
+
+Thin-shell structure
+
+Vehicle frame
+
+References
+[
+edit
+]
+
+Wikimedia Commons has media related to 
+Monocoques
+.
+
+Citations
+[
+edit
+]
+
+↑
+ 
+Merriam-Webster Dictionary, 2011
+
+1
+ 
+2
+ 
+Garson, Paul (May–June 2018). 
+"Art Deco on Wheels: 1930 Majestic"
+. 
+Motorcycle Classics
+. Retrieved 
+October 6,
+ 2018
+.
+
+↑
+ 
+Airframe and Powerplant Mechanics Airframe Handbook (Publication AC65-15A)
+. Washington, DC: US Department of Transportation Federal Aviation Administration Standards Division. 1976. p.
+ 
+4. 
+ISBN
+ 
+0-16-036209-1
+.
+
+↑
+ 
+Megson, 1972, p.198
+
+↑
+ 
+Robertson, 1996, pp. 1–2
+
+1
+ 
+2
+ 
+Aeronautics, 1912, p. 112
+
+↑
+ 
+FAA, 2001, p. 1.2
+
+1
+ 
+2
+ 
+3
+ 
+Terry, 1981, pp. 97–117
+
+↑
+ 
+Grosz, 1998
+
+↑
+ 
+Haddow, Grosz, 1988 pp. 289–293
+
+↑
+ 
+ Monocoque – Survival Cell, Technical F1 dictionary
+
+↑
+ 
+ Passive car safety, Steven De Groote, 26 Mar 2006
+
+↑
+ 
+Parker, Lee (2 January 2025). 
+"What Is An F1 Monocoque? F1 Chassis Explained"
+. 
+Formula One History
+. Retrieved 
+5 July
+ 2025
+.
+
+↑
+ 
+NAAA Structural Damage Policy
+ dated 1 January 2011, retrieved 29 March 2012
+
+↑
+ 
+Allan, Rob. 
+The Killeen Cars
+ Accessdate:October 2014
+
+↑
+ 
+"1991 Jaguar XJR-15"
+.
+
+↑
+ 
+The Motor Cycle
+, two-page road test, 7 March 1957, pp.298-299. Accessed 15 June 2019
+
+↑
+ 
+1960 MF-1
+ yamaha-motor.com Retrieved 23 March 2021
+
+1
+ 
+2
+ 
+3
+ 
+Robinson, James (September 2001). "Santiago Herrero – Spanish Flyer". 
+Classic Racer
+ (91): 
+35–
+40. 
+ISSN
+ 
+1470-4463
+.
+
+↑
+ 
+"8W – Who? – Eric Offenstadt"
+. Forix.autosport.com
+. Retrieved 
+2010-10-20
+.
+
+↑
+ 
+F750 race result
+ iomtt.com. Retrieved 27 December 2019
+
+↑
+ 
+"Motorcycle Technology – Future Perfect – Up To Speed"
+. motorcyclistonline.com
+. Retrieved 
+17 December
+ 2011
+.
+
+↑
+ 
+"The Unconventional: Adopting a "Shrimp Shell" Frame"
+. 
+Challenging Spirits of Honda
+. Honda Motor Co., Ltd
+. Retrieved 
+2009-12-26
+.
+
+↑
+ 
+"The Aero Bike"
+. Britten Motorcycle Company. Archived from 
+the original
+ on 2009-06-15
+. Retrieved 
+2009-06-19
+.
+
+↑
+ 
+"Kawasaki Technology"
+. 
+Kawasaki Heavy Industries Motorcycle & Engine
+. Archived from 
+the original
+ on January 12, 2017
+. Retrieved 
+December 18,
+ 2016
+.
+
+↑
+ 
+Anderson, Steve (January 2000). 
+"MEAN GREENIES"
+. 
+Cycle World
+. p.
+ 
+34
+. Retrieved 
+27 December
+ 2019
+.
+
+↑
+ 
+"Carbon Fiber"
+. Archived from 
+the original
+ on February 24, 2013
+. Retrieved 
+February 16,
+ 2013
+.
+, Velocite-bikes.com
+
+↑
+ 
+Mike Rowbottom (1992-07-30). 
+"OLYMPICS / Barcelona 1992: Cycling: Boardman takes his golden bow"
+. 
+The Independent
+. Retrieved 
+2025-08-18
+.
+
+↑
+ 
+Wade, Mark. 
+"Encyclopedia Astronautica – Atlas"
+. Archived from 
+the original
+ on August 14, 2008
+. Retrieved 
+14 November
+ 2011
+.
+
+↑
+ 
+Wade, Mark. 
+"Encyclopedia Astronautica – Falcon 1"
+. Archived from 
+the original
+ on 11 November 2011
+. Retrieved 
+14 November
+ 2011
+.
+
+↑
+ 
+Everyday Astronaut (2024-08-15). 
+First Look Inside Blue Origin's New Glenn Factory w/ Jeff Bezos!
+. Retrieved 
+2024-08-15
+ 
+–
+ via YouTube.
+
+Bibliography
+[
+edit
+]
+
+Grosz, Peter (1998). 
+Dornier D.I
+. Windsock Mini datafile # 12. Hertfordshire, UK: Albatros Publications. 
+ISBN
+ 
+9780948414923
+.
+
+Haddow, G.W.; Grosz, Peter M. (1988). 
+The German Giants - The German R-Planes 1914-1918
+ (third
+ 
+ed.). London: Putnam. pp.
+ 
+289–
+293. 
+ISBN
+ 
+0851778127
+.
+.
+
+Megson, T.H.G. (1972). 
+Aircraft Structures for Engineering Students
+. London: Edward Arnold Publishers LTD. 
+ISBN
+ 
+0-7131-3393-7
+.
+
+Robertson, Bruce (1996). 
+WWI British Aeroplane Colours and Markings
+. Berkhampstead: Albatros Publications Inc. pp.
+ 
+1–
+2. 
+ISBN
+ 
+0-948414-65-0
+.
+
+"Monococque definition"
+. 
+Merriam-Webster Dictionary
+. Encyclopædia Britannica. 26 September 2011.
+
+Schatzberg, Eric (1999). 
+Wings of Wood, Wings of Metal: Culture and Technical Choice in American Airplane Materials, 1914–1945
+. Princeton, N.J.: Princeton University Press. 
+ISBN
+ 
+978-0691087733
+.
+
+Terry, Gerard (1981). "The Development of Dornier Landplanes 1914–1918". 
+Cross & Cockade Great Britain Journal
+. 
+12
+ (3). Society of WW1 Aero Historians: 
+97–
+117.
+
+Acceptable Methods, Techniques, and Practices – Aircraft Inspection and Repair (Publication AC 43.13-1B)
+. Washington, DC: US Department of Transportation Federal Aviation Administration Standards Division. 2001. p.
+ 
+1.2. 
+ISBN
+ 
+0-16-036209-1
+.
+
+Unknown (1912). "unknown". 
+Aeronautics
+ (October): 112.
+ 
+{{
+cite journal
+}}
+: 
+Cite uses generic title (
+help
+)
+
+v
+t
+e
+Automotive design
+Part of a series of articles on 
+cars
+Body
+Framework
+
+Backbone chassis
+
+Beltline
+
+Body-on-frame
+
+Bumper
+
+Dagmar
+
+Cabrio coach
+
+Chassis
+
+Continental tire
+
+Crumple zone
+
+Fender
+
+ponton
+
+skirts
+
+Grille
+
+Hood
+
+scoop
+
+shaker
+
+Monocoque
+
+Overhang
+
+Pillar
+
+Platform
+
+Quarter panel
+
+Roof
+
+rack
+
+Spoiler
+
+Stressed member engine
+
+Subframe
+
+Tonneau
+
+Trunk lid
+
+Compartments
+
+Hood/bonnet
+
+Trunk/boot/dickie
+
+Doors
+
+Butterfly
+
+Canopy
+
+Dihedral
+
+Gull-wing
+
+Scissor
+
+Sliding
+
+Suicide
+
+Swan
+
+Glass
+
+Glass run channel
+
+Greenhouse
+
+Opera window
+
+Power window
+
+Quarter glass
+
+Sunroof
+
+Windshield/windscreen
+
+washer fluid
+
+wiper
+
+Other elements
+
+Bumper sticker
+
+Curb feeler
+
+Front-end bra
+
+Hood ornament
+
+Horn
+
+Instruments
+
+Japan black
+
+Nerf bar
+
+Omniview technology
+
+Parts
+
+Tire/tyre
+
+run-flat
+
+spare
+
+Geometry
+
+Approach and departure angles
+
+Breakover angle
+
+Overhang
+
+Ride height
+
+Roll center
+
+Turning radius
+
+Weight distribution
+
+Exterior
+equipment
+Lighting
+
+Automotive light bulb types
+
+Daytime running lamp
+
+Headlamp
+
+hidden
+
+high-intensity discharge
+
+sealed beam
+
+trafficators
+
+Other elements
+
+Side-view mirror
+
+power
+
+Tow hitch
+
+Window deflector
+
+Legal
+
+Registration plate
+
+vanity plate
+
+Theft
+
+Vehicle identification number (VIN)
+
+Category
+
+Commons
+
+Portal
+
+Retrieved from "
+https://en.wikipedia.org/w/index.php?title=Monocoque&oldid=1368347093
+"
+
+Categories
+: 
+Automotive chassis types
+Motorcycle frames
+Airship technology
+Structural engineering
+Aircraft components
+Hidden categories: 
+Articles with short description
+Short description is different from Wikidata
+All articles with unsourced statements
+Articles with unsourced statements from August 2021
+Commons category link is on Wikidata
+CS1 errors: generic title

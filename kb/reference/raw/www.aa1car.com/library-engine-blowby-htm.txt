@@ -1,0 +1,97 @@
+Home
+,
+
+ Auto Repair Library
+, 
+ Auto Parts
+, 
+
+Accessories
+, 
+ Tools
+,
+
+Manuals & Books
+, 
+Car BLOG
+, 
+
+Links
+, 
+Index
+
+What Is Engine Blowby?
+
+by 
+Larry Carley
+ copyright AA1Car.com
+
+Piston rings seal the combustion chamber and prevent engine blowby. But no set of rings can totally prevent some pressure loss past the pistons. Rings that do not seal well may allow excessive blowby and reduce the engine power 10 to 20 horsepower or more. Blowby also dilutes the oil in the crankcase with fuel and combustion byproducts, which can shorten the life of the oil and lead to premature engine failure. It will also increase crankcase emissions and the load on the positive crankcase ventilation (PCV) system. So one way to check ring sealing is to measure blowby.
+
+Engine Blowby Flow Meter
+
+A blowby flow meter can tell you precisely how much blowby is occurring inside the engine. Unlike a 
+cranking compression test
+ or a 
+static leakdown test
+, a blowby test actually measures the volume of gases that are entering the crankcase past the piston rings. The flow meter allows you to measure blowby from any engine speed, all the way from idle to wide-open throttle.
+
+Engine Blowby Test
+
+A blowby test requires a blowby flow meter. The meter measures airflow, and is attached to either the crankcase vent on a valve cover breather, or the PCV valve fitting. On a V6 or V8 engine, the opening on the opposite valve cover must be temporarily blocked so all the airflow from the crankcase will flow past the meter.
+
+When the engine is running, all blowby that leaks past the rings will flow through the crankcase, out the valve cover opening and through the blowby flow meter sensor. The meter outputs an analog voltage signal that ranges from zero to five volts. The display can then be converted into units that show you the volume of airflow per unit of time. Most engine builders typically display the reading in cubic feet per minute (cfm), though heavy-duty engine builders more often use cubic feet per hour (cfh).
+
+One supplier of blowby flow meters said contrary to what many people think an engine typically has more blowby at idle than at higher rpms. As the speed goes up, the rings actually seal better and blowby drops.
+
+How Much Engine Blowby Is Normal?
+
+How much blowby is normal? Dividing an engine's maximum horsepower output by 50 will give you a ballpark number for how much blowby you would normally expect to see. For example, a street performance engine that makes around 500 horsepower will typically have about 10 cfm of blowby with conventional pistons rings and ring end gap tolerances. Higher performance engines that are built to tighter tolerances will usually have less blowby, as might those with gapless piston rings. An 800 to 900 horsepower NASCAR motor, for example, might only have 5 cfm of blowby.
+
+Less engine blowby means more usable horsepower. Being able to baseline the actual blowby in an engine means you can then go back and try different ring configurations, ring types (conventional or gapless), different ring end gap settings and cylinder wall finishes to see which combination gives the best seal and the least amount of blowby.
+
+Measuring engine blowby has been one of the best kept secrets with performance engine builders because it allows them to see how well the rings are or are not sealing. It also allows them to detect any ring flutter that may be occurring within a particular rpm range, and to then change the mass or end gaps of the rings to minimize the problem.
+
+Engine Blowby Meter Suppliers:
+
+AVL
+
+J-Tec
+
+Labcell
+
+Taylor Dynamometers
+
+ More Engine Diagnosis & Repair Articles:
+
+Engine Compression Testing
+
+Engine Leakdown Testing
+
+Causes of High Oil Consumption"
+
+Compression Ratio
+
+Update On Cylinder Bore Honing Techniques 
+
+Cylinder Bore Surface Finishes By The Numbers
+
+Plateau Cylinder Bore Finishes
+
+Piston Ring Technology
+
+Piston Rings: Stock & Performance
+
+Piston Ring End Gap Recommendations
+
+Engine Replacement Issues 
+
+ Click Here to See More Carley Automotive Technical Articles
+
+ Be sure to visit our other websites: 
+
+OBD2HELP
+
+ScanToolHelp
+
+TROUBLE-CODES

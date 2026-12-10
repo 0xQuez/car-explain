@@ -1,0 +1,354 @@
+{
+  "summary": {
+    "panels": 11,
+    "passing": 1,
+    "dangling_citations": 0,
+    "weak_claims": 22,
+    "corpus_era": {
+      "unclassified": {
+        "docs": 23,
+        "dated_docs": 2,
+        "pre_2000": 0,
+        "pre_2000_share": 0.0
+      },
+      "ignition": {
+        "docs": 16,
+        "dated_docs": 0,
+        "pre_2000": 0,
+        "pre_2000_share": 0.0
+      },
+      "engine": {
+        "docs": 41,
+        "dated_docs": 0,
+        "pre_2000": 0,
+        "pre_2000_share": 0.0
+      },
+      "cooling": {
+        "docs": 10,
+        "dated_docs": 1,
+        "pre_2000": 0,
+        "pre_2000_share": 0.0
+      },
+      "exhaust": {
+        "docs": 7,
+        "dated_docs": 0,
+        "pre_2000": 0,
+        "pre_2000_share": 0.0
+      },
+      "wheels-tires": {
+        "docs": 6,
+        "dated_docs": 0,
+        "pre_2000": 0,
+        "pre_2000_share": 0.0
+      },
+      "suspension": {
+        "docs": 21,
+        "dated_docs": 0,
+        "pre_2000": 0,
+        "pre_2000_share": 0.0
+      },
+      "transmission": {
+        "docs": 24,
+        "dated_docs": 1,
+        "pre_2000": 0,
+        "pre_2000_share": 0.0
+      },
+      "electrical": {
+        "docs": 27,
+        "dated_docs": 10,
+        "pre_2000": 6,
+        "pre_2000_share": 0.6
+      },
+      "fuel-system": {
+        "docs": 26,
+        "dated_docs": 1,
+        "pre_2000": 0,
+        "pre_2000_share": 0.0
+      },
+      "brakes": {
+        "docs": 66,
+        "dated_docs": 8,
+        "pre_2000": 0,
+        "pre_2000_share": 0.0
+      },
+      "body-safety": {
+        "docs": 24,
+        "dated_docs": 0,
+        "pre_2000": 0,
+        "pre_2000_share": 0.0
+      },
+      "drivetrain": {
+        "docs": 17,
+        "dated_docs": 1,
+        "pre_2000": 0,
+        "pre_2000_share": 0.0
+      }
+    }
+  },
+  "panels": [
+    {
+      "component": "valves",
+      "system": "engine",
+      "dangling_sources": [],
+      "weak_claims": [
+        {
+          "claim": "Most modern engines put one or two camshafts directly above the valves.",
+          "flag": "SINGLE_HOST",
+          "hosts": [
+            "en.wikipedia.org"
+          ]
+        }
+      ],
+      "pass": false
+    },
+    {
+      "component": "brake-booster",
+      "system": "brakes",
+      "dangling_sources": [],
+      "weak_claims": [],
+      "pass": true
+    },
+    {
+      "component": "half-shaft",
+      "system": "drivetrain",
+      "dangling_sources": [],
+      "weak_claims": [
+        {
+          "claim": "The shaft must keep turning while the wheel steers and while the suspension moves up and down.",
+          "flag": "NO_CURRENT_SOURCE",
+          "hosts": [
+            "mechanicary.com",
+            "www.howacarworks.com",
+            "www.theautopian.com"
+          ]
+        },
+        {
+          "claim": "A split boot lets dirt reach the joint, and it fails soon after, usually clicking on turns.",
+          "flag": "NO_CURRENT_SOURCE",
+          "hosts": [
+            "mechanicary.com",
+            "motorphilia.com",
+            "www.aa1car.com"
+          ]
+        }
+      ],
+      "pass": false
+    },
+    {
+      "component": "water-pump",
+      "system": "cooling",
+      "dangling_sources": [],
+      "weak_claims": [
+        {
+          "claim": "Coolant enters at the centre of a spinning impeller and is thrown outward, so the pump pushes a steady flow rather than building high pressure.",
+          "flag": "NO_CURRENT_SOURCE",
+          "hosts": [
+            "archive.org",
+            "www.aa1car.com"
+          ]
+        },
+        {
+          "claim": "It then reaches the radiator, gives up that heat to the air, and returns.",
+          "flag": "SINGLE_HOST",
+          "hosts": [
+            "en.wikipedia.org"
+          ]
+        },
+        {
+          "claim": "When the seal starts to fail, coolant drips from a small weep hole underneath, which is a warning rather than a fault in itself.",
+          "flag": "NO_CURRENT_SOURCE",
+          "hosts": [
+            "www.aa1car.com",
+            "www.howacarworks.com"
+          ]
+        }
+      ],
+      "pass": false
+    },
+    {
+      "component": "engine-mount",
+      "system": "engine",
+      "dangling_sources": [],
+      "weak_claims": [
+        {
+          "claim": "A mount is a block of rubber bonded between two metal plates.",
+          "flag": "NO_CURRENT_SOURCE",
+          "hosts": [
+            "archive.org",
+            "www.howacarworks.com"
+          ]
+        },
+        {
+          "claim": "You feel a clunk when you pull away or change gear, and the whole car shakes at idle.",
+          "flag": "NO_CURRENT_SOURCE",
+          "hosts": [
+            "mechanicary.com",
+            "motorphilia.com",
+            "www.aa1car.com"
+          ]
+        }
+      ],
+      "pass": false
+    },
+    {
+      "component": "can-bus",
+      "system": "electrical",
+      "dangling_sources": [],
+      "weak_claims": [
+        {
+          "claim": "Because all traffic is shared, a fault on the bus can affect many systems at once, which is why diagnosis starts with the wiring.",
+          "flag": "SINGLE_HOST",
+          "hosts": [
+            "www.aa1car.com"
+          ]
+        }
+      ],
+      "pass": false
+    },
+    {
+      "component": "fuse-box",
+      "system": "electrical",
+      "dangling_sources": [],
+      "weak_claims": [
+        {
+          "claim": "A fuse is a deliberate weak point.",
+          "flag": "NO_CURRENT_SOURCE",
+          "hosts": [
+            "archive.org",
+            "www.aa1car.com"
+          ]
+        },
+        {
+          "claim": "That stops the wire behind it from overheating and starting a fire.",
+          "flag": "NO_CURRENT_SOURCE",
+          "hosts": [
+            "archive.org",
+            "www.aa1car.com"
+          ]
+        },
+        {
+          "claim": "The fuse box holds these fuses together, usually with relays beside them.",
+          "flag": "NO_CURRENT_SOURCE",
+          "hosts": [
+            "archive.org",
+            "www.aa1car.com",
+            "www.howacarworks.com"
+          ]
+        },
+        {
+          "claim": "Each fuse is rated in amps and protects one circuit, so the label on the lid matters more than the number on the fuse.",
+          "flag": "NO_CURRENT_SOURCE",
+          "hosts": [
+            "archive.org",
+            "www.aa1car.com"
+          ]
+        },
+        {
+          "claim": "Replacing a blown fuse with a larger one removes the protection and may damage the wiring instead.",
+          "flag": "NO_CURRENT_SOURCE",
+          "hosts": [
+            "archive.org",
+            "www.aa1car.com",
+            "www.howacarworks.com"
+          ]
+        },
+        {
+          "claim": "If a fuse blows again immediately, the fault is downstream: a short circuit or a component drawing too much current.",
+          "flag": "NO_CURRENT_SOURCE",
+          "hosts": [
+            "www.aa1car.com",
+            "www.howacarworks.com"
+          ]
+        },
+        {
+          "claim": "Testing a fuse means checking for continuity, not just looking at it.",
+          "flag": "NO_CURRENT_SOURCE",
+          "hosts": [
+            "archive.org",
+            "www.aa1car.com",
+            "www.howacarworks.com"
+          ]
+        }
+      ],
+      "pass": false
+    },
+    {
+      "component": "starter",
+      "system": "electrical",
+      "dangling_sources": [],
+      "weak_claims": [
+        {
+          "claim": "The starter is a powerful electric motor that turns the engine until it fires.",
+          "flag": "SINGLE_HOST",
+          "hosts": [
+            "en.wikipedia.org"
+          ]
+        },
+        {
+          "claim": "It draws a very large current from the battery, often several hundred amps, which is why the cables to it are thick.",
+          "flag": "NO_CURRENT_SOURCE",
+          "hosts": [
+            "www.aa1car.com",
+            "www.howacarworks.com"
+          ]
+        },
+        {
+          "claim": "A single click with no cranking usually means the battery is flat or the solenoid contacts are worn.",
+          "flag": "SINGLE_HOST",
+          "hosts": [
+            "en.wikipedia.org"
+          ]
+        }
+      ],
+      "pass": false
+    },
+    {
+      "component": "hvac",
+      "system": "body-safety",
+      "dangling_sources": [],
+      "weak_claims": [
+        {
+          "claim": "A blend door mixes hot and cold air to reach the temperature you asked for.",
+          "flag": "NO_CURRENT_SOURCE",
+          "hosts": [
+            "archive.org",
+            "www.aa1car.com",
+            "www.howacarworks.com"
+          ]
+        }
+      ],
+      "pass": false
+    },
+    {
+      "component": "unibody",
+      "system": "body-safety",
+      "dangling_sources": [],
+      "weak_claims": [
+        {
+          "claim": "In a crash, the front and rear sections are designed to fold and absorb energy, while the passenger cell stays rigid.",
+          "flag": "SINGLE_HOST",
+          "hosts": [
+            "en.wikipedia.org"
+          ]
+        }
+      ],
+      "pass": false
+    },
+    {
+      "component": "wheel-rim",
+      "system": "wheels-tires",
+      "dangling_sources": [],
+      "weak_claims": [
+        {
+          "claim": "The bolt pattern must match the hub, and on most cars the wheel centres on the hub bore rather than on the studs.",
+          "flag": "NO_CURRENT_SOURCE",
+          "hosts": [
+            "www.aa1car.com",
+            "www.howacarworks.com"
+          ]
+        }
+      ],
+      "pass": false
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+import { chromium } from 'playwright-core'
+const b = await chromium.launch({ channel: 'chrome', args: ['--enable-unsafe-swiftshader'] })
+const p = await b.newPage({ viewport: { width: 1440, height: 900 } })
+await p.goto('http://localhost:5173/', { waitUntil: 'networkidle', timeout: 60000 })
+await p.waitForTimeout(6000)
+console.log('header:', await p.locator('.brand strong').innerText(), '|', await p.locator('.brand span').innerText())
+await p.screenshot({ path: '/tmp/a.png' })
+await p.goto('http://localhost:5173/?cluster=engine-bay', { waitUntil: 'networkidle', timeout: 60000 })
+await p.waitForTimeout(6000)
+await p.screenshot({ path: '/tmp/fan.png' })
+console.log('pins in DOM (labels are hover-only):', await p.locator('.hotspot').count())
+await b.close()

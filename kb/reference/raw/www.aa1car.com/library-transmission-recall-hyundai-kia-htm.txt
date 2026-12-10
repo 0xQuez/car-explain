@@ -1,0 +1,92 @@
+Home
+,
+
+ Auto Repair Library
+, 
+ Auto Parts
+, 
+
+Accessories
+, 
+ Tools
+, 
+
+Manuals & Books
+, 
+Car BLOG
+,
+
+Links
+, 
+Index
+
+Transmission Recall: 2021-22 Hyundai & KIA
+
+by 
+Larry Carley
+ copyright AA1Car.com
+
+A problem has been discovered with nearly 70,000 2021 Hyundai models as well as 2022 Hyundai and KIA models equipped with an 8-speed dual-clutch automatic transmission. The electric oil pump inside the transmission may suddenly fail, causing a loss of oil pressure inside the transmission. When this happens, the transmission defaults into neutral and ceases to transmit engine torque to the wheels. This will prevent the vehicle from being driven.
+
+The fault may occur with little or no warning, but your car will sound a chime and display a message on the instrument cluster that says "stop safely immediately."
+
+Sometimes the fault can be temporarily overcome by stopping, turning the igntion off, waiting a few seconds, then restarting your car. Also, some owners have reported that switching driving modes from "smart" to "sport" may sometimes restore normal operation temporarily.
+
+The NHTSA Campaign Numbers for this recall are 22v746000 and 22V760000.
+
+Models affected by the recall include:
+
+2021-2022 Hyundai Santa Fe
+
+2021-2022 Hyundai Sonata
+
+2021-2022 Hyundai Veloster N
+
+2022 Hyundai Elantra N
+
+2022 Hyundai Kona N
+
+2022 Hyundai Santa Cruz
+
+2021-2023 Kia K5
+
+2021-2022 Kia Sorento
+
+Hyundai and KIA dealers will inspect and replace the transmission, as necessary. Dealers will also update the transmission control unit software. All repairs will be performed free of charge.
+
+Replacing the transmission may be needed if the unit has suffered internal damage from loss of oil pressure
+
+For further information, vehicle owners can contact Hyundai customer service at 855-371-9460 (mention recall 236) or KIA customer service at 800-333-4542 (recall number SC250).
+
+ More Transmission Related Articles:
+
+Automatic Transmission Slipping?
+
+Automatic Transmission Fluid & Filter Service
+
+Automatic Transmission Fluid (types and applications)
+
+Automatic Transmission Service
+
+Diagnosing Automatic Transmission Problems
+
+About Electronic Automatic Transmissions
+
+Chrysler 45RFE Automatic Transmission Shift Problems
+
+Ford AX4S Automatic Transmission
+ (Windstar & Taurus)
+
+Torque Converters (basic operation & diagnosis)
+
+ Click Here to See More Carley Automotive Technical Articles
+
+Be sure to visit our other websites: 
+
+AA1Car Automotive Diagnostic & Repair Help 
+
+OBD2HELP
+
+ScanToolHelp
+
+TROUBLE-CODES

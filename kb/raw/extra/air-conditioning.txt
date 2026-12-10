@@ -1,0 +1,6205 @@
+From Wikipedia, the free encyclopedia
+
+Cooling of air in an enclosed space
+
+This article is about cooling of air. For the Curved Air album, see 
+Air Conditioning (album)
+. For a similar device capable of both cooling and heating, see 
+Heat pump
+.
+
+"a/c" redirects here. For the abbreviation used in banking and book-keeping, see 
+Account (disambiguation)
+. For other uses, see 
+AC
+.
+
+There are various types of air conditioners. Popular examples include: Window-mounted air conditioner (
+China
+, 2023); Ceiling-mounted cassette air conditioner (China, 2023); Wall-mounted air conditioner (
+Japan
+, 2020); Ceiling-mounted console (Also called ceiling suspended) air conditioner (China, 2023); and portable air conditioner (
+Vatican City
+, 2018).
+
+Air conditioning
+, often abbreviated as 
+A/C
+ (US) or 
+air con
+ (UK),
+[
+1
+]
+ is the process of removing 
+heat
+ from an enclosed space to achieve a more comfortable interior temperature and, in some cases, controlling the 
+humidity
+ of internal air. Air conditioning can be achieved using a mechanical 
+air conditioner
+ or through other methods, such as 
+passive cooling
+ and 
+ventilative cooling
+.
+[
+2
+]
+[
+3
+]
+ Air conditioning is a member of a family of systems and techniques that provide 
+heating, ventilation, and air conditioning
+ (HVAC).
+[
+4
+]
+ 
+Heat pumps
+ are similar in many ways to air conditioners but use a 
+reversing valve
+, allowing them to both heat and cool an enclosed space.
+[
+5
+]
+
+In hot weather, air conditioning can prevent 
+heat stroke
+, 
+dehydration
+ due to excessive 
+sweating
+, 
+electrolyte imbalance
+, 
+kidney failure
+, and other issues due to 
+hyperthermia
+.
+[
+6
+]
+[
+7
+]
+[
+8
+]
+ An estimated 190,000 heat-related deaths are averted annually owing to air conditioning.
+[
+9
+]
+[
+10
+]
+ Air conditioners increase productivity in hot climates, and historians rank air conditioning as a key factor that shaped postwar metropolitan growth, alongside highways, automobiles, shopping malls, and suburban housing.
+[
+11
+]
+[
+12
+]
+ 
+As of 2022
+[
+update
+]
+, air conditioning used about 7% of global electricity and emitted 3% of 
+greenhouse gas
+.
+[
+13
+]
+
+Air conditioners, which typically use 
+vapor-compression refrigeration
+, range in size from small units used in vehicles or single rooms to massive units that can cool large buildings.
+[
+14
+]
+ 
+Air source heat pumps
+, which can be used for heating as well as 
+cooling
+, are becoming increasingly common in cooler climates. According to the 
+International Energy Agency
+ (IEA) 1.6 billion air conditioning units were used globally in 2016.
+[
+6
+]
+ The 
+United Nations
+ has called for the technology to be made more 
+sustainable
+ to 
+mitigate climate change
+ and for the use of alternatives, such as passive cooling, 
+evaporative cooling
+, selective shading, 
+windcatchers
+, and 
+thermal insulation
+.
+
+History
+[
+edit
+]
+
+An array of air conditioner condenser units outside a commercial office building
+
+Air conditioning dates back to 
+prehistory
+.
+[
+15
+]
+ Double-walled living quarters, with a gap between the two walls to encourage air flow, were found in the ancient city of 
+Hamoukar
+, in modern 
+Syria
+.
+[
+16
+]
+ 
+Ancient Egyptian
+ buildings also used a wide variety of passive air-conditioning techniques.
+[
+17
+]
+ These became widespread from the 
+Iberian Peninsula
+ through 
+North Africa
+, the 
+Middle East
+, and 
+Northern India
+.
+[
+18
+]
+
+Passive techniques remained widespread until the 20th century when they fell out of fashion and were replaced by powered air conditioning. Using information from engineering studies of 
+traditional buildings
+, passive techniques are being revived and modified for 
+21st-century architectural designs
+.
+[
+19
+]
+[
+18
+]
+
+Air conditioners allow the building's indoor environment to remain relatively constant, largely independent of changes in external weather conditions and internal heat loads. They also enable 
+deep plan
+ buildings to be created and have allowed people to live comfortably in hotter parts of the world.
+[
+20
+]
+
+Development
+[
+edit
+]
+
+Preceding discoveries
+[
+edit
+]
+
+In 1558, 
+Giambattista della Porta
+ described a method of chilling ice to 
+temperatures
+ far below its 
+freezing point
+ by mixing it with 
+potassium nitrate
+ (then called "nitre") in his 
+popular science
+ book 
+Natural Magic
+.
+[
+21
+]
+[
+22
+]
+[
+23
+]
+ In 1620, 
+Cornelis Drebbel
+ demonstrated "Turning Summer into Winter" for 
+James I of England
+, chilling part of the Great Hall of 
+Westminster Abbey
+ with an apparatus of troughs and vats.
+[
+24
+]
+ Drebbel's contemporary 
+Francis Bacon
+, like della Porta a believer in 
+science communication
+, may not have been present at the demonstration, but in a book published later the same year, he described it as "experiment of artificial freezing" and said that "Nitre (or rather its spirit) is very cold, and hence nitre or salt when added to snow or ice intensifies the cold of the latter, the nitre by adding to its cold, but the salt by supplying activity to the cold of the snow."
+[
+21
+]
+
+In 1758, 
+Benjamin Franklin
+ and 
+John Hadley
+, a chemistry professor at the 
+University of Cambridge
+, conducted experiments applying the principle of evaporation as a means to cool an object rapidly. Franklin and Hadley confirmed that the evaporation of highly 
+volatile liquids
+ (such as 
+alcohol
+ and 
+ether
+) could be used to drive down the temperature of an object past the freezing point of water. They experimented with the bulb of a 
+mercury-in-glass thermometer
+ as their object. They used a bellows to speed up the 
+evaporation
+. They lowered the temperature of the thermometer bulb down to 
+−14
+ 
+°C (7
+ 
+°F)
+ while the ambient temperature was 
+18
+ 
+°C (64
+ 
+°F)
+. Franklin noted that soon after they passed the freezing point of water 
+0
+ 
+°C (32
+ 
+°F)
+, a thin film of ice formed on the surface of the thermometer's bulb and that the ice mass was about 
+6
+ 
+mm (
+1
+⁄
+4
+ 
+in)
+ thick when they stopped the experiment upon reaching 
+−14
+ 
+°C (7
+ 
+°F)
+. Franklin concluded: "From this experiment, one may see the possibility of freezing a man to death on a warm summer's day."
+[
+25
+]
+
+The 19th century included many developments in compression technology. In 1820, English scientist and inventor 
+Michael Faraday
+ discovered that compressing and liquefying 
+ammonia
+ could chill air when the liquefied ammonia was allowed to evaporate.
+[
+26
+]
+ In 1842, Florida physician 
+John Gorrie
+ used compressor technology to create ice, which he used to cool air for his patients in his hospital in 
+Apalachicola, Florida
+. He hoped to eventually use his ice-making machine to regulate the temperature of buildings.
+[
+26
+]
+[
+27
+]
+ He envisioned centralized air conditioning that could cool entire cities. Gorrie was granted a patent in 1851,
+[
+28
+]
+ but following the death of his main backer, he was not able to realize his invention.
+[
+29
+]
+ In 1851, 
+James Harrison
+ created the first mechanical ice-making machine in 
+Geelong, Australia
+, and was granted a patent for an ether 
+vapor-compression refrigeration
+ system in 1855 that produced three tons of ice per day.
+[
+30
+]
+ In 1860, Harrison established a second ice company. He later entered the debate over competing against the American advantage of ice-refrigerated beef sales to the United Kingdom.
+[
+30
+]
+
+First devices
+[
+edit
+]
+
+The István Röck factory exhibits a small home refrigerator, an air cooling device for large rooms, and a large industrial refrigerator (in the background) at the 1896 National Millennium Exhibition in Budapest
+
+Willis Carrier
+, who developed the first modern electrical air-conditioning system; an important early industrial installation of his technology took place at Chronicle Cotton Mills in 
+Belmont, North Carolina
+, in 1906
+
+While early cooling systems typically relied on bulky reciprocating steam engines for power, a significant technological shift occurred in 1894 when Hungarian engineer István Röck began manufacturing industrial ammonia compressors driven by electric motors (developed in collaboration with the 
+Ganz Works
+). This innovation made the systems more compact and suitable for urban environments. By 1896, his factory produced 'dry air cooling apparatuses' specifically designed for the cooling and dehumidification of hospitals, theaters, large public halls, and even residential rooms, several years before the widespread commercialization of modern air conditioning. This system operated by using an electric motor-driven ammonia compressor to chill a secondary refrigerant, typically brine (salt water). This cold brine was circulated through pipes to a 'dry air cooling unit' (a precursor to the modern air handler), where a fan forced ambient air over the chilled coils. This process not only lowered the temperature but also dehumidified the air by condensing moisture on the cold surfaces.
+[
+31
+]
+[
+32
+]
+[
+33
+]
+[
+34
+]
+
+Electricity made more practical mechanically powered systems possible. In 1902, American engineer 
+Willis Carrier
+ designed what is widely regarded as the first modern electrical air-conditioning system for the Sackett-Wilhelms Lithographing & Publishing Company in 
+Brooklyn, New York
+.
+[
+35
+]
+[
+36
+]
+[
+37
+]
+ The installation controlled both temperature and humidity, helping stabilize paper dimensions and the alignment of inks during color printing.
+[
+35
+]
+[
+38
+]
+ On January 2, 1906, Carrier received 
+U.S. patent 808,897
+ for an 
+Apparatus for Treating Air
+, a spray-type system designed to humidify or dehumidify air.
+[
+35
+]
+[
+39
+]
+
+Early industrial systems
+[
+edit
+]
+
+The textile industry became an important early setting for the development of mechanical air conditioning because temperature and humidity affected fibers and manufacturing processes.
+[
+40
+]
+ In 1906, Carrier sold his spray-type apparatus to Chronicle Cotton Mills in 
+Belmont, North Carolina
+, in 
+Gaston County, North Carolina
+.
+[
+40
+]
+[
+41
+]
+ The equipment was connected to the mill's existing fan-heating system and became the first central-station humidifying system installed for an industrial facility.
+[
+40
+]
+[
+42
+]
+
+The Chronicle installation did not initially operate successfully, but the problems encountered in Belmont influenced Carrier's subsequent designs. In 1907, using lessons from the Chronicle project, Carrier installed a counter-flow device at Lowell Cotton Mill elsewhere in Gaston County to introduce greater moisture into the air.
+[
+42
+]
+ The 
+Encyclopedia of North Carolina
+ identifies the 1906 Chronicle Mills installation as the first air-conditioning system in the 
+Southern United States
+, while North Carolina State University's textile-history project describes it as one of the first industrial air-cooling or humidification systems in the United States.
+[
+43
+]
+[
+41
+]
+
+Gaston County became an important early center of industrial-process air-conditioning experimentation. In addition to Carrier's work in Belmont and at Lowell Cotton Mill, 
+Stuart W. Cramer
+ developed humidification and air-conditioning systems for textile mills in the county, including at Mays Mills in what became 
+Cramerton, North Carolina
+, and at Loray Mill in 
+Gastonia, North Carolina
+. The National Register documentation for Loray Mill describes these projects collectively as nationally significant experiments in the development of industrial process air conditioning.
+[
+42
+]
+
+Cramer, an engineer and textile-mill owner based in 
+Charlotte, North Carolina
+, coined the term "air conditioning" in 1906. In a paper presented to the American Cotton Manufacturers Association that year, he used the term to encompass humidifying, air cleaning, heating and ventilation.
+[
+40
+]
+[
+44
+]
+ Carrier subsequently incorporated the term into the name of the Carrier Air Conditioning Company of America, established by Buffalo Forge in 1907 to manufacture Carrier equipment and engineer systems for customers.
+[
+40
+]
+[
+35
+]
+
+In 1914, the first domestic air conditioning was installed in 
+Minneapolis
+ in the home of 
+Charles Gilbert Gates
+. It is, however, possible that the considerable device (c. 
+2.1
+ 
+m ×
+ 
+1.8
+ 
+m ×
+ 
+6.1
+ 
+m; 7
+ 
+ft ×
+ 
+6
+ 
+ft ×
+ 
+20
+ 
+ft
+) was never used, as the house remained uninhabited
+[
+26
+]
+ (Gates had already died in October 1913.)
+
+In 1915, Carrier and six colleagues founded the Carrier Engineering Corporation to manufacture and sell heating, ventilation and air-conditioning systems.
+[
+35
+]
+ The company later became 
+Carrier Corporation
+.
+
+In 1931, H.H. Schultz and J.Q. Sherman developed what would become the most common type of individual room air conditioner: one designed to sit on a window ledge. The units went on sale in 1932 at US$10,000 to $50,000 (the equivalent of $
+200,000
+ to $
+1,200,000
+ in 
+2025
+.)
+[
+26
+]
+ A year later, the first 
+air conditioning systems for cars
+ were offered for sale.
+[
+45
+]
+ 
+Chrysler Motors
+ introduced the first practical semi-portable air conditioning unit in 1935,
+[
+46
+]
+ and 
+Packard
+ became the first automobile manufacturer to offer an air conditioning unit in its cars in 1939.
+[
+47
+]
+
+Further development
+[
+edit
+]
+
+Innovations in the latter half of the 20th century allowed more ubiquitous air conditioner use. In 1945, Robert Sherman of 
+Lynn, Massachusetts
+, invented a portable, in-window air conditioner that cooled, heated, humidified, dehumidified, and filtered the air.
+[
+48
+]
+ Henry Galson developed a more compact and inexpensive version of the in-window air conditioner, selling more than 43,000 units by 1947. It allowed air conditioning to be accessible by the general public.
+[
+49
+]
+[
+50
+]
+ The first inverter air conditioners were released in 1980–1981.
+[
+51
+]
+[
+52
+]
+
+In 1954, Ned Cole, a 1939 architecture graduate from the 
+University of Texas at Austin
+, developed the first experimental "suburb" with inbuilt air conditioning in each house. 22 homes were developed on a flat, treeless track in northwest 
+Austin, Texas
+, and the community was christened the 'Austin Air-Conditioned Village.' The residents were subjected to a year-long study of the effects of air conditioning led by the nation's premier air conditioning companies, builders, and social scientists. In addition, researchers from UT's Health Service and Psychology Department studied the effects on the "artificially cooled humans". One of the more amusing discoveries was that each family reported being troubled with scorpions, the leading theory being that scorpions sought cool, shady places. Other reported changes in lifestyle were that mothers baked more, families ate heavier foods, and they were more apt to choose hot drinks.
+[
+53
+]
+[
+54
+]
+
+Air conditioner adoption tends to increase above around $10,000 (circa 2021) annual household income in warmer areas.
+[
+55
+]
+ Global 
+GDP growth
+ explains around 85% of increased air condition adoption by 2050, while the remaining 15% can be explained by 
+climate change
+.
+[
+55
+]
+
+Air conditioning linked to heat island effect
+[
+edit
+]
+
+Further information: 
+Luke Howard (meteorologist) §
+ 
+Later meteorological work
+
+The 
+urban heat island effect
+ was first scientifically noted by 
+Luke Howard
+ in the 1810s, who described London being several degrees warmer than its rural surroundings at night. The phenomenon gained attention in the late 1960s, mainly in 
+Japan
+ and 
+North America
+.
+[
+56
+]
+[
+57
+]
+
+From the late 1980s to early 2010s, studies began to link air conditioners to the urban heat island effect.
+[
+58
+]
+[
+59
+]
+[
+60
+]
+ The phenomenon was observed in various cities such as 
+Tokyo
+ and 
+Houston
+.
+
+Use by region
+[
+edit
+]
+
+Projected number of air conditionning units from 2017 onward.
+[
+61
+]
+
+As of 2016
+[
+update
+]
+, an estimated 1.6 billion air conditioning units were used worldwide, with over half of them in 
+China
+ and the 
+United States
+, and with a total cooling capacity of 11,675 gigawatts.
+[
+62
+]
+ The 
+International Energy Agency
+ predicted in 2018 that the number of air conditioning units would grow to around 4 billion units by 2050 and that the total cooling capacity would grow to around 23,000 GW, with the biggest increases in 
+India
+ and 
+China
+.
+[
+6
+]
+
+Asia
+[
+edit
+]
+
+Between 1995 and 2004, the proportion of urban households in China with air conditioners increased from 8% to 70%.
+[
+63
+]
+ Between 2010 and 2023, air conditioner use in India tripled to 24 units per 100 households,
+[
+64
+]
+ with the most ownership in 
+Haryana
+, 
+Chandigarh
+, 
+Rajasthan
+, and 
+Delhi
+ and the least in 
+Meghalaya
+, 
+Tripura
+, 
+Manipur
+, and 
+Himachal Pradesh
+.
+[
+65
+]
+
+North America
+[
+edit
+]
+
+As of 2015
+[
+update
+]
+, nearly 100 million homes in the United States, or about 87% of US households, had air conditioning systems.
+[
+66
+]
+ In 2019, it was estimated that 90% of new single-family homes constructed in the US included air conditioning, ranging from 99% in the 
+South
+ to 62% in the 
+West
+.
+[
+67
+]
+[
+68
+]
+
+Europe
+[
+edit
+]
+
+As of 2025
+[
+update
+]
+, roughly half of homes in Italy, 40 percent of homes in Spain, and 20 to 25 percent of homes in France had air conditioning.
+[
+69
+]
+
+Operation
+[
+edit
+]
+
+Operating principles
+[
+edit
+]
+
+Main article: 
+Vapor-compression refrigeration
+
+A simple stylized diagram of the refrigeration cycle: 1)
+ 
+condensing coil
+, 2)
+ 
+expansion valve
+, 3)
+ 
+evaporator coil
+, 4)
+ 
+compressor
+
+Cooling in traditional air conditioner systems is accomplished using the vapor-compression cycle, which uses a refrigerant's forced circulation and 
+phase change
+ between gas and 
+liquid
+ to transfer heat.
+[
+70
+]
+[
+71
+]
+ The vapor-compression cycle can occur within a unitary, or packaged piece of equipment, or within a chiller that is connected to terminal cooling equipment (such as a fan coil unit in an air handler) on its evaporator side and heat rejection equipment such as a cooling tower on its condenser side. An 
+air source heat pump
+ shares many components with an air conditioning system, but includes a 
+reversing valve
+, which allows the unit to be used to heat as well as cool a space.
+[
+72
+]
+
+Air conditioning equipment will reduce the absolute humidity of the air processed by the system if the surface of the evaporator coil is significantly cooler than the 
+dew point
+ of the surrounding air. An air conditioner designed for an occupied space will typically achieve a 30% to 60% relative humidity in the occupied space.
+[
+73
+]
+
+Some air-conditioning systems can use reduced indoor airflow during cooling to increase the proportion of latent moisture removal. The effect depends on the equipment and operating conditions; reduced airflow can also lower sensible and total cooling capacity, and excessively low airflow can cause evaporator-coil icing.
+[
+74
+]
+
+A conventional refrigerant 
+dehumidifier
+ cools incoming air below its dew point at the evaporator, where moisture condenses, and then passes the dried air over the condenser to reheat it before returning it to the space.
+[
+75
+]
+
+Free cooling
+ can sometimes be selected when the external air is cooler than the internal air. In this case, the compressor does not need to be used, resulting in high cooling efficiencies for these times. This may also be combined with 
+seasonal thermal energy storage
+.
+[
+76
+]
+
+Heating
+[
+edit
+]
+
+Main article: 
+Heat pump
+
+Some air conditioning systems can reverse the 
+refrigeration cycle
+ and act as an 
+air source heat pump
+, thus heating instead of cooling the indoor environment. They are also commonly referred to as "reverse cycle air conditioners". The heat pump is significantly more energy-efficient than 
+electric resistance heating
+, because it moves energy from air or groundwater to the heated space and the heat from purchased electrical energy. When the heat pump is in heating mode, the indoor evaporator coil switches roles and becomes the condenser coil, producing heat and the outdoor condenser unit also switches roles to serve as the evaporator and discharges cold air (colder than the ambient outdoor air).
+[
+77
+]
+
+Most air source heat pumps become less efficient in outdoor temperatures lower than 4
+ 
+°C or 40
+ 
+°F.
+[
+78
+]
+ This is partly because ice forms on the outdoor unit's heat exchanger coil, which blocks air flow over the coil. To compensate for this, the heat pump system must temporarily switch back into the regular air conditioning mode to switch the outdoor evaporator coil back to being the condenser coil, so it can heat up and defrost. Therefore, some heat pump systems will have electric resistance heating in the indoor air path that is activated only in this mode to compensate for the temporary indoor air cooling, which would otherwise be uncomfortable in the winter.
+
+Newer models have improved cold-weather performance, with efficient heating capacity down to 
+−14
+ 
+°F (−26
+ 
+°C)
+.
+[
+79
+]
+[
+78
+]
+[
+80
+]
+ However, there is always a chance that the humidity that condenses on the heat exchanger of the outdoor unit could freeze, even in models that have improved cold-weather performance, requiring a defrosting cycle to be performed.
+
+Heat pumping capacity declines as temperature difference increases, while at the same time 
+heating needs increase
+, so heat pumps are sometimes installed in tandem with a more conventional form of heating, such as an electrical heater, a 
+natural gas
+, 
+heating oil
+, or wood-burning 
+fireplace
+ or 
+central heating
+, which is used instead of or in addition to the heat pump during harsher winter temperatures. In this case, the heat pump is used efficiently during milder temperatures, and the system is switched to the conventional heat source when the outdoor temperature is lower.
+
+Performance
+[
+edit
+]
+
+Main articles: 
+coefficient of performance
+, 
+Seasonal energy efficiency ratio
+, and 
+European seasonal energy efficiency ratio
+
+The 
+coefficient of performance
+ (COP) of an air conditioning system is a ratio of useful heating or cooling provided to the work required.
+[
+81
+]
+[
+82
+]
+ Higher COPs equate to lower operating costs. The COP usually exceeds 1; however, the exact value is highly dependent on operating conditions, especially absolute temperature and relative temperature between sink and system, and is often graphed or averaged against expected conditions.
+[
+83
+]
+ Air conditioner equipment power in the U.S. is often described in terms of "
+tons of refrigeration
+", with each approximately equal to the cooling power of one 
+short ton
+ (
+2,000 pounds (910
+ 
+kg)
+ of ice melting in a 24-hour period. The value is equal to 12,000 
+BTU
+IT
+ per hour, or 3,517 
+watts
+.
+[
+84
+]
+ Residential central air systems are usually from 1 to 5 tons (3.5 to 18
+ 
+kW) in capacity.
+[
+citation needed
+]
+
+The efficiency of air conditioners is often rated by the 
+seasonal energy efficiency ratio
+ (SEER), which is defined by the 
+Air Conditioning, Heating and Refrigeration Institute
+ in its 2008 standard AHRI 210/240, 
+Performance Rating of Unitary Air-Conditioning and Air-Source Heat Pump Equipment
+.
+[
+85
+]
+ A similar standard is the 
+European seasonal energy efficiency ratio
+ (ESEER).
+[
+citation needed
+]
+
+Efficiency is strongly affected by the humidity of the air to be cooled. 
+Dehumidifying
+ the air before attempting to cool it can reduce subsequent cooling costs by as much as 90 percent. Thus, reducing dehumidifying costs can materially affect overall air conditioning costs.
+[
+86
+]
+
+Control system
+[
+edit
+]
+
+A wireless remote controller
+The infrared transmitting LED on the remote
+The infrared receiver on the air conditioner
+
+Wireless remote control
+[
+edit
+]
+
+Main articles: 
+Remote control
+ and 
+Infrared blaster
+
+This type of controller uses an 
+infrared
+ 
+LED
+ to relay commands from a remote control to the air conditioner. The output of the infrared LED (like that of any infrared remote) is invisible to the human eye because its wavelength is beyond the range of visible light (940
+ 
+nm). This system is commonly used on mini-split air conditioners because it is simple and portable. Some window and ducted central air conditioners use it as well.
+
+Wired controller
+[
+edit
+]
+
+Main article: 
+Thermostat
+
+Several wired controllers (
+Indonesia
+, 2024)
+
+A wired controller, also called a "wired thermostat", is a device that controls an air conditioner by switching heating or cooling on or off. It uses different 
+sensors
+ to measure temperatures and actuate control operations. Mechanical thermostats commonly use 
+bimetallic strips
+, converting a temperature change into mechanical displacement, to actuate control of the air conditioner. Electronic thermostats, instead, use a 
+thermistor
+ or other semiconductor sensor, processing temperature change as electronic signals to control the air conditioner. 
+
+These controllers are usually used in apartments, hospitals, offices and hotel rooms, because they are permanently installed into a wall and hard-wired directly into the air conditioner unit, eliminating the need for batteries.
+
+Types
+[
+edit
+]
+
+Types
+
+Typical Capacity*
+
+Air supply
+
+Mounting
+
+Typical application
+
+Mini-split
+
+small – large
+
+Direct
+
+Wall
+
+Residential
+
+Window
+
+very small – small
+
+Direct
+
+Window
+
+Residential
+
+Portable
+
+very small – small
+
+Direct / Ducted
+
+Floor
+
+Residential, remote areas
+
+Ducted (individual)
+
+small – very large
+
+Ducted
+
+Ceiling
+
+Residential, commercial
+
+Ceiling suspended
+
+medium – large
+
+Direct
+
+Ceiling
+
+Commercial
+
+Ducted (central)
+
+medium – very large
+
+Ducted
+
+Ceiling
+
+Residential, commercial
+
+Cassette
+
+medium – large
+
+Direct / Ducted
+
+Ceiling
+
+Commercial
+
+Floor standing
+
+medium – large
+
+Direct / Ducted
+
+Floor
+
+Commercial
+
+Packaged
+
+very large
+
+Direct / Ducted
+
+Floor
+
+Commercial
+
+Packaged RTU (Rooftop Unit)
+
+very large
+
+Ducted
+
+Rooftop
+
+Commercial
+
+*
+ where the typical capacity is in kilowatt as follows:
+
+very small: <1.5 kW
+
+small: 1.5–3.5 kW
+
+medium: 4.2–7.1 kW
+
+large: 7.2–14 kW
+
+very large: >14 kW
+
+Mini-split and multi-split systems
+[
+edit
+]
+
+Evaporator, indoor unit, or terminal, side of a ductless split-type air conditioner
+
+Ductless systems (often mini-split, though there are now ducted mini-split) typically supply conditioned and heated air to a single or a few rooms of a building, without ducts and in a decentralized manner.
+[
+87
+]
+ Multi-zone or multi-split systems are a common application of ductless systems and allow up to eight rooms (zones or locations) to be conditioned independently from each other, each with its indoor unit and simultaneously from a single outdoor unit.
+
+The first mini-split system was sold in 1961 by 
+Toshiba
+ in Japan, and the first wall-mounted mini-split air conditioner was sold in 1968 in Japan by 
+Mitsubishi Electric
+, where small home sizes motivated their development. The Mitsubishi model was the first air conditioner with a 
+cross-flow fan
+.
+[
+88
+]
+[
+89
+]
+[
+90
+]
+ In 1969, the first mini-split air conditioner was sold in the US.
+[
+91
+]
+ Multi-zone ductless systems were invented by 
+Daikin
+ in 1973, and 
+variable refrigerant flow systems
+ (which can be thought of as larger multi-split systems) were also invented by Daikin in 1982. Both were first sold in Japan.
+[
+92
+]
+ Variable refrigerant flow systems when compared with central plant cooling from an 
+air handler
+, eliminate the need for large cool air ducts, air handlers, and chillers; instead cool refrigerant is transported through much smaller pipes to the indoor units in the spaces to be conditioned, thus allowing for less space above 
+dropped ceilings
+ and a lower structural impact, while also allowing for more individual and independent temperature control of spaces. The outdoor and indoor units can be spread across the building.
+[
+93
+]
+ Variable refrigerant flow indoor units can also be turned off individually in unused spaces.
+[
+citation needed
+]
+ The lower start-up power of VRF's DC inverter compressors and their inherent DC power requirements also allow VRF 
+solar-powered heat pumps
+ to be run using DC-providing solar panels.
+
+Ducted central systems
+[
+edit
+]
+
+Split-system central air conditioners consist of two 
+heat exchangers
+, an outside unit (the 
+condenser
+) from which heat is rejected to the environment and an internal heat exchanger (the 
+evaporator
+, or Fan Coil Unit, FCU) with the piped refrigerant being circulated between the two. The FCU is then connected to the spaces to be cooled by 
+ventilation ducts
+.
+[
+94
+]
+ Floor standing air conditioners are similar to this type of air conditioner but sit within spaces that need cooling. Compared to central chilled water systems described below, this is also known as direct expansion systems, because the evaporator heat exchanger is in direct contact with the air of the space being cooled, and no chilled water or brine is used.
+[
+95
+]
+
+Central plant cooling
+[
+edit
+]
+
+See also: 
+Chiller
+
+Industrial air cooled chillers on top of the shopping mall Passage in 
+Linz, Austria
+
+Large central cooling plants may use intermediate 
+coolant
+ such as 
+chilled water
+ pumped into 
+air handlers
+ or 
+fan coil units
+ near or in the spaces to be cooled which then duct or deliver cold air into the spaces to be conditioned, instead of ducting cold air directly to these spaces from the plant, which is not done due to the low density and 
+heat capacity
+ of air, which would require impractically large ducts. The chilled water is cooled by 
+chillers
+ in the plant, which uses a refrigeration cycle to cool water, often transferring its heat to the atmosphere in air-cooled or even in liquid-cooled chillers through the use of 
+cooling towers
+.
+[
+96
+]
+[
+97
+]
+ Then the chilled water is pumped through thermally insulated piping to air handling units or fan coil units, near the spaces to be cooled. Inside, the water passes through a heat exchanger similarly to the evaporator in a split air conditioner or rooftop air conditioner. Then the air can be routed into the spaces directly or through ducting.
+
+Portable units
+[
+edit
+]
+
+A portable system has an indoor unit on wheels connected to an outdoor unit via flexible pipes, similar to a permanently fixed installed unit (such as a ductless split air conditioner).
+
+Hose systems, which can be 
+monoblock
+ or 
+air-to-air
+, are vented to the outside via air ducts. The 
+monoblock
+ type collects the water in a bucket or tray and stops when full. The 
+air-to-air
+ type re-evaporates the water, discharges it through the ducted hose, and can run continuously. Many but not all portable units draw indoor air and expel it outdoors through a single duct, negatively impacting their overall cooling efficiency.
+
+Many portable air conditioners come with heat as well as a dehumidification function.
+[
+98
+]
+
+Window unit and packaged terminal
+[
+edit
+]
+
+Main article: 
+Packaged terminal air conditioner
+
+Through-the-wall PTAC units, University Motor Inn, 
+Philadelphia
+
+The packaged terminal air conditioner (PTAC), through-the-wall, and window air conditioners are similar. These units are installed on a window frame or on a wall opening. The unit usually has an internal partition separating its indoor and outdoor sides, which contain the unit's condenser and evaporator, respectively. PTAC systems may be adapted to provide heating in cold weather, either directly by using an electric strip, 
+gas
+, or other heaters, or by reversing the refrigerant flow to heat the interior and draw heat from the exterior air, converting the air conditioner into a 
+heat pump
+. They may be installed in a wall opening with the help of a special sleeve on the wall and a custom grill that is flush with the wall and window air conditioners can also be installed in a window, but without a custom grill.
+[
+99
+]
+
+Packaged air conditioner
+[
+edit
+]
+
+Packaged air conditioners (also known as self-contained units)
+[
+100
+]
+[
+101
+]
+ are central systems that integrate into a single housing all the components of a split central system, and deliver air, possibly through ducts, to the spaces to be cooled. Depending on their construction the units may be kept outdoors or indoors; draw the air to be conditioned from inside or outside a building and be water or air-cooled. Outdoor units are air-cooled or water cooled using a cooling tower while indoor units are air cooled.
+[
+94
+]
+[
+102
+]
+[
+103
+]
+[
+104
+]
+[
+105
+]
+[
+106
+]
+
+Types of compressors
+[
+edit
+]
+
+Compressor types
+
+Common applications
+
+Typical capacity
+
+Efficiency
+
+Durability
+
+Repairability
+
+Reciprocating
+
+Refrigerator
+, 
+Walk-in freezer
+, portable air conditioners, residential mini split and multi split, as well as central ducted.
+
+small – large
+
+very low (small capacity)
+
+medium (large capacity)
+
+very low
+
+medium
+
+Rotary vane
+
+Residential mini splits
+
+small
+
+low
+
+low
+
+easy
+
+Scroll
+
+Commercial and central systems, 
+VRF
+
+medium
+
+medium
+
+medium
+
+easy
+
+Rotary screw
+
+Commercial chiller
+
+medium – large
+
+medium
+
+medium
+
+hard
+
+Centrifugal
+
+Commercial chiller
+
+very large
+
+medium
+
+high
+
+hard
+
+Maglev
+ Centrifugal
+
+Commercial chiller
+
+very large
+
+high
+
+very high
+
+very hard
+
+Reciprocating
+[
+edit
+]
+
+Main article: 
+Reciprocating compressor
+
+This compressor consists of a 
+crankcase
+, 
+crankshaft
+, 
+piston rod
+, 
+piston
+, 
+piston ring
+, 
+cylinder head
+ and valves. 
+[
+citation needed
+]
+
+Scroll
+[
+edit
+]
+
+Main article: 
+Scroll compressor
+
+This compressor uses two interleaving scrolls to compress the refrigerant.
+[
+107
+]
+ it consists of one fixed and one orbiting scrolls. This type of compressor is more efficient because it has 70 percent less moving parts than a reciprocating compressor. 
+[
+citation needed
+]
+
+Screw
+[
+edit
+]
+
+Main article: 
+Rotary-screw compressor
+
+This compressor use two very closely meshing spiral rotors to compress the gas. The gas enters at the suction side and moves through the threads as the screws rotate. The meshing rotors force the gas through the compressor, and the gas exits at the end of the screws. The working area is the inter-lobe volume between the male and female rotors. It is larger at the intake end, and decreases along the length of the rotors until the exhaust port. This change in volume is the compression. 
+[
+citation needed
+]
+
+Capacity modulation technologies
+[
+edit
+]
+
+There are several ways to modulate the cooling capacity in refrigeration or air conditioning and 
+heating systems
+. The most common in air conditioning are: on-off cycling, hot gas bypass, use or not of liquid injection, manifold configurations of multiple compressors, 
+mechanical modulation
+ (also called digital), and inverter technology. 
+[
+citation needed
+]
+
+Hot gas bypass
+[
+edit
+]
+
+Hot gas bypass involves injecting a quantity of gas from discharge to the suction side. The compressor will keep operating at the same speed, but due to the bypass, the 
+refrigerant
+ mass flow circulating with the system is reduced, and thus the cooling capacity is also reduced. This naturally causes the compressor to run uselessly during the periods when the bypass is operating. The turn down capacity varies between 0 and 100%.
+[
+108
+]
+
+Manifold configurations
+[
+edit
+]
+
+Several compressors can be installed in the system to provide the peak cooling capacity. Each compressor can run or not in order to stage the cooling capacity of the unit. The turn down capacity is either 0/33/66 or 100% for a trio configuration and either 0/50 or 100% for a tandem.
+[
+citation needed
+]
+
+Mechanically modulated compressor
+[
+edit
+]
+
+This internal mechanical capacity modulation is based on periodic compression process with a 
+control valve
+, the two scroll set move apart stopping the compression for a given time period. This method varies refrigerant flow by changing the average time of compression, but not the actual speed of the motor. Despite an excellent 
+turndown ratio
+ – from 10 to 100% of the cooling capacity, mechanically modulated scrolls have high 
+energy consumption
+ as the motor continuously runs.
+[
+citation needed
+]
+
+Variable-speed compressor
+[
+edit
+]
+
+Main article: 
+Inverter compressor
+
+This system uses a 
+variable-frequency drive
+ (also called an Inverter) to control the speed of the compressor. The refrigerant flow rate is changed by the change in the speed of the compressor. The turn down ratio depends on the system configuration and manufacturer. It modulates from 15 or 25% up to 100% at full capacity with a single inverter from 12 to 100% with a hybrid tandem. This method is the most efficient way to modulate an air conditioner's capacity.
+[
+citation needed
+]
+
+Impact
+[
+edit
+]
+
+Health effects
+[
+edit
+]
+
+Rooftop 
+condenser
+ unit fitted on top of an 
+Osaka Municipal Subway 10 series
+ 
+subway
+ carriage. Air conditioning has become increasingly prevalent on 
+public transport
+ vehicles to for the comfort and health of passengers and drivers.
+
+In hot weather, air conditioning can prevent 
+heat stroke
+, 
+dehydration
+ due to excessive 
+sweating
+, 
+electrolyte imbalance
+, 
+kidney failure
+, and other issues due to 
+hyperthermia
+.
+[
+6
+]
+[
+7
+]
+ 
+Heat waves
+ are the most lethal type of weather phenomenon in the United States.
+[
+109
+]
+[
+110
+]
+ A 2020 study found that areas with lower use of air conditioning correlated with higher rates of heat-related mortality and hospitalizations.
+[
+111
+]
+ The 
+August 2003 France heatwave
+ resulted in approximately 15,000 deaths, where 80% of the victims were over 75 years old. In response, the French government required all retirement homes to have at least one air-conditioned room at 
+25
+ 
+°C (77
+ 
+°F)
+ per floor during heatwaves.
+[
+6
+]
+
+A 2021 report estimated that around 345,000 people aged 65 and older died in 2019 from the heat, which is preventable with air conditioning. An estimated 190,000 heat-related deaths are averted annually owing to air conditioning.
+[
+9
+]
+[
+10
+]
+
+Air conditioning (including filtration, humidification, cooling and disinfection) can be used to provide a clean, safe, 
+hypoallergenic
+ atmosphere in hospital operating rooms and other environments where proper atmosphere is critical to patient safety and well-being. It is sometimes recommended for home use by people with 
+allergies
+, especially 
+mold
+.
+[
+112
+]
+[
+113
+]
+ However, poorly maintained water cooling towers can promote the growth and spread of microorganisms such as 
+Legionella pneumophila
+, the infectious agent responsible for 
+Legionnaires' disease
+. As long as the cooling tower is kept clean (usually by means of a 
+chlorine
+ treatment), these health hazards can be avoided or reduced. The state of New York has codified requirements for registration, maintenance, and testing of cooling towers to protect against 
+Legionella
+.
+[
+114
+]
+
+Economic effects
+[
+edit
+]
+
+First designed to benefit targeted industries such as the press as well as large factories, the invention quickly spread to public agencies and administrations with studies with claims of increased productivity close to 24% in places equipped with air conditioning.
+[
+11
+]
+
+Air conditioning contributed to the economic development of the 
+American South
+ after the 1950s by enabling industrial activities in hot climates and supporting the expansion of white-collar work in cooled office spaces. It also influenced 
+urban sprawl
+ and commuting patterns, as air-conditioned vehicles made suburban development more viable. Historians rank air conditioning among key factors shaping postwar metropolitan growth, alongside highways, automobiles, shopping malls, and suburban housing.
+[
+12
+]
+
+Air conditioning caused various shifts in demography, notably that of the United States starting from the 1970s. In the US, the 
+birth rate
+ was lower in the spring than during other seasons until the 1970s but this difference then declined since then.
+[
+115
+]
+ 
+As of 2007
+[
+update
+]
+, the 
+Sun Belt
+ contained 30% of the total US population while it was inhabited by 24% of Americans at the beginning of the 20th century.
+[
+116
+]
+ Moreover, the summer 
+mortality rate
+ in the US, which had been higher in regions subject to a heat wave during the summer, also evened out.
+[
+8
+]
+
+The spread of the use of air conditioning acts as a main driver for the growth of global demand of electricity.
+[
+117
+]
+ According to a 2018 report from the 
+International Energy Agency
+ (IEA), it was revealed that the energy consumption for cooling in the United States, involving 328 million Americans, surpasses the combined energy consumption of 4.4 billion people in Africa, Latin America, the Middle East, and Asia (excluding China).
+[
+6
+]
+ A 2020 survey found that an estimated 88% of all US households use AC, increasing to 93% when solely looking at homes built between 2010 and 2020.
+[
+118
+]
+
+Environmental effects
+[
+edit
+]
+
+Air conditioner farm in the facade of a building in 
+Singapore
+
+Air conditioning used about 7% of global electricity in 2022, and emitted 3% of 
+greenhouse gas
+. In 2025, data from household surveys from 25 countries reported that owning air conditioners increased average household electricity consumption by about 36%. Findings showed the effect was related to weather conditions, income, and country.
+[
+119
+]
+[
+13
+]
+ A 2018 report on air conditioning efficiency by the 
+International Energy Agency
+ predicted an increase of electricity usage due to space cooling to around 6200 TWh by 2050,
+[
+6
+]
+[
+120
+]
+ and that with the progress currently seen, 
+greenhouse gas emissions
+ attributable to space cooling would double from 1,135 million tons (2016) to 2,070 million tons.
+[
+6
+]
+ There is some push to increase the energy efficiency of air conditioners. 
+United Nations Environment Programme (UNEP)
+ and the IEA found that if air conditioners could be twice as effective as now, 460 billion tons of GHG could be cut over 40 years.
+[
+121
+]
+ The UNEP and IEA also recommended legislation to decrease the use of 
+hydrofluorocarbons
+, better building 
+insulation
+, and more sustainable temperature-controlled food supply chains going forward.
+[
+121
+]
+
+Refrigerants have also caused and continue to cause serious environmental issues, including 
+ozone depletion
+ and 
+climate change
+, as several countries have not yet ratified the 
+Kigali Amendment
+ to reduce the consumption and production of 
+hydrofluorocarbons
+.
+[
+122
+]
+ 
+CFCs and HCFCs
+ 
+refrigerants
+ such as 
+R-12
+ and 
+R-22
+, respectively, used within air conditioners have caused damage to the 
+ozone layer
+,
+[
+123
+]
+ and hydrofluorocarbon refrigerants such as 
+R-410A
+ and 
+R-404A
+, which were designed to replace CFCs and HCFCs, are instead exacerbating 
+climate change
+.
+[
+124
+]
+ Both issues happen due to the venting of refrigerant to the atmosphere, such as during repairs. 
+HFO
+ refrigerants, used in some if not most new equipment, solve both issues with an ozone damage potential (ODP) of zero and a much lower 
+global warming potential
+ (GWP) in the single or double digits vs. the three or four digits of hydrofluorocarbons.
+[
+125
+]
+
+Hydrofluorocarbons would have raised global temperatures by around 
+0.3–0.5
+ 
+°C (0.5–0.9
+ 
+°F)
+ by 2100 without the 
+Kigali Amendment
+. With the Kigali Amendment, the increase of global temperatures by 2100 due to hydrofluorocarbons is predicted to be around 
+0.06
+ 
+°C (0.1
+ 
+°F)
+.
+[
+126
+]
+
+Air conditioning units also contribute to 
+pollution
+ as they are difficult to disassemble or repair. Separating metal and plastic at the end of a unit's life cycle is also costly and not practical, meaning units are frequently disposed of.
+[
+10
+]
+
+Several journalists say it is an 
+air conditioning paradox
+ that arises from the usage of 
+air conditioners
+ to adapt to the 
+effects of climate change
+, leading to higher 
+energy consumption
+ and heat generation as a byproduct, thereby exacerbating the problem.
+[
+127
+]
+[
+128
+]
+[
+129
+]
+
+Mitigation of some environmental drawbacks
+[
+edit
+]
+
+Alternatives are currently being explored by governments and researchers, such as more energy-efficient systems, 
+passive cooling techniques
+, and the development of low-
+GWP
+ refrigerants. However, balancing the demand for cooling with the need to reduce carbon footprints remains a complex and pressing issue.
+[
+130
+]
+[
+128
+]
+
+As 
+renewable energy
+ becomes cheaper
+[
+131
+]
+ and more popular, the energy source of air conditioners is shifting towards more renewable energy sources.
+[
+128
+]
+
+The danger of high-GWP refrigerants, such as HFCs, escaping into the atmosphere and trapping heat can be mitigated through development of low-GWP refrigerants.
+[
+9
+]
+
+Social and cultural effects
+[
+edit
+]
+
+Socioeconomic
+ groups with an annual household income below around $10,000 (circa 2021) tend to have a low rate of air conditioning adoption,
+[
+55
+]
+ which worsens heat-related mortality.
+[
+8
+]
+ The lack of cooling can be hazardous, as areas with lower use of air conditioning correlate with higher rates of heat-related mortality and hospitalizations.
+[
+111
+]
+ Premature mortality in New York City is projected to grow by between 47% and 95% in 30 years, with lower-income and vulnerable populations most at risk.
+[
+111
+]
+ Studies on the correlation between heat-related mortality and hospitalizations and living in low socioeconomic locations can be traced in Phoenix, Arizona;
+[
+132
+]
+ Hong Kong;
+[
+133
+]
+ China;
+[
+133
+]
+ Japan;
+[
+134
+]
+ and Italy.
+[
+135
+]
+[
+136
+]
+ Costs of health care can act as another barrier: the lack of private health insurance during a 2009 heat wave in Australia was associated with heat-related hospitalization.
+[
+136
+]
+
+Disparities in socioeconomic status and access to air conditioning are connected by some to 
+institutionalized racism
+, which leads to the association of specific marginalized communities with lower economic status, poorer health, residing in hotter neighborhoods, engaging in physically demanding labor, and experiencing limited access to cooling technologies such as air conditioning.
+[
+136
+]
+ A study examining the US cities of Chicago, Detroit, Minneapolis, and Pittsburgh found that black households were half as likely to have central air conditioning units when compared to their white counterparts.
+[
+137
+]
+ Especially in cities, 
+redlining
+ and other historical practices mean that racial disparities are also played out in 
+heat islands
+, increasing temperatures in certain parts of the city. This is due to heat-absorbing building materials and pavements and lack of vegetation and shade coverage.
+[
+136
+]
+[
+138
+]
+ There have been initiatives that provide cooling solutions to low-income communities, such as public 
+cooling spaces
+.
+[
+6
+]
+[
+138
+]
+
+Cooling has allowed for growth of indoor home space and has encouraged people, including children, to stay indoors more often.
+[
+139
+]
+ It has also created uniformity
+[
+clarification needed
+]
+ of different geographical areas and climate zones.
+[
+140
+]
+
+Alternative options for cooling
+[
+edit
+]
+
+Alternatives to continual air conditioning include 
+passive cooling
+, passive solar cooling, natural ventilation, operating shades to reduce solar gain, using trees, architectural shades, windows (and using window coatings) to reduce 
+solar gain
+.
+[
+citation needed
+]
+
+Buildings designed with passive air conditioning are generally less expensive to construct and maintain than buildings with conventional 
+HVAC
+ systems with lower energy demands.
+[
+141
+]
+ While tens of air changes per hour, and cooling of tens of degrees, can be achieved with passive methods, site-specific 
+microclimate
+ must be taken into account, complicating 
+building design
+.
+[
+18
+]
+
+Many techniques can be used to increase comfort and reduce the temperature in buildings. These include evaporative cooling, selective shading, wind, 
+thermal convection
+, and heat storage.
+[
+142
+]
+
+Passive ventilation
+[
+edit
+]
+
+This section is an excerpt from 
+Passive ventilation
+.
+[
+edit
+]
+
+The ventilation system of a regular 
+earthship
+
+Dogtrot houses
+ are designed to maximize natural ventilation.
+
+A 
+roof turbine ventilator
+, colloquially known as a 'Whirly Bird', is an application of wind driven ventilation.
+
+Passive ventilation
+ is the process of supplying air to and removing air from an indoor space without using 
+mechanical systems
+. It refers to the flow of external air to an indoor space as a result of 
+pressure
+ differences arising from natural forces. 
+
+There are two types of natural 
+ventilation
+ occurring in buildings: 
+wind driven ventilation
+ and 
+buoyancy-driven ventilation
+. Wind driven ventilation arises from the different pressures created by wind around a building or structure, and openings being formed on the perimeter which then permit flow through the building. Buoyancy-driven ventilation occurs as a result of the directional buoyancy force that results from temperature differences between the interior and exterior.
+[
+143
+]
+
+Since the internal heat gains which create temperature differences between the interior and exterior are created by natural processes, including the heat from people, and wind effects are variable, naturally ventilated buildings are sometimes called "breathing buildings".
+
+Natural solutions
+[
+edit
+]
+
+See also: 
+Passive cooling
+
+The 
+Chicago City Hall
+'s green roof
+
+Natural solutions do not require energy for cooling purposes, and are therefore a very attractive solution. Many ways to achieve this have been explored.
+[
+citation needed
+]
+
+The structure of a building can help dissipate heat. For example, in 
+Zimbabwe
+, Eastgate Development cut its energy use by 90% by utilizing 
+termite mound
+ inspired structures.
+[
+128
+]
+
+Coverage of windows can help reduce internal heat gain from sunlight. The 
+U.S. Department of Energy
+ estimates that window awnings can lower internal heat gain from sunlight by up to 77%.
+[
+128
+]
+
+The coating of roofs have also seen great success. In the United States, painting roofs white has been shown to lower roof temperatures by as much as 30
+ 
+°C. Meanwhile, in 
+China
+, a project involving the installation of 
+green roofs
+ — roofs covered with vegetation — not only reduced the cooling demands of buildings, but also lowered the average land surface temperature in the area by 0.91
+ 
+°C.
+[
+128
+]
+
+Planting trees can also help mitigate the 
+heat island effect
+. A study in Europe discovered that tree cover can reduce land surface temperatures in cities by as much as 12
+ 
+°C during the summer. In the United States, another study found that when tree cover reaches 40%, ground-level temperatures were lowered by nearly 6
+ 
+°C.
+[
+128
+]
+
+Passive cooling
+[
+edit
+]
+
+This section is an excerpt from 
+Passive cooling
+.
+[
+edit
+]
+
+A traditional Iranian solar cooling design using a 
+wind tower
+
+Passive cooling
+ is a building design approach that focuses on heat gain control and heat dissipation in a building in order to improve the indoor 
+thermal comfort
+ with low or no energy consumption.
+[
+144
+]
+[
+145
+]
+ This approach works either by preventing heat from entering the interior (heat gain prevention) or by removing heat from the building (natural cooling).
+[
+146
+]
+
+Natural cooling utilizes on-site energy, available from the natural environment, combined with the architectural design of building components (e.g. 
+building envelope
+), rather than mechanical systems to dissipate heat.
+[
+147
+]
+ Therefore, natural cooling depends not only on the architectural design of the building but on how the site's natural resources are used as 
+heat sinks
+ (i.e. everything that absorbs or dissipates heat). Examples of on-site heat sinks are the upper atmosphere (night sky), the outdoor air (wind), and the earth/soil.
+
+Passive cooling is an important tool for design of buildings for 
+climate change adaptation
+ 
+–
+ 
+reducing dependency on energy-intensive air conditioning in warming environments.
+[
+148
+]
+[
+149
+]
+
+Passive cooling covers all natural processes and techniques of heat dissipation and modulation without the use of energy.
+[
+144
+]
+ Some authors consider that minor and simple mechanical systems (e.g. 
+pumps
+ and economizers) can be integrated in passive cooling techniques, as long they are used to enhance the effectiveness of the natural cooling process.
+[
+150
+]
+ Such applications are also called 'hybrid cooling systems'.
+[
+144
+]
+ The techniques for passive cooling can be grouped in two main categories:
+
+Preventive techniques that aim to provide protection and/or prevention of external and internal heat gains.
+
+Modulation and heat dissipation techniques that allow the building to store and dissipate heat gain through the transfer of heat from heat sinks to the climate. This technique can be the result of 
+thermal mass
+ or natural cooling.
+
+A pair of short 
+windcatchers
+ (
+malqaf
+) used in traditional architecture; wind is forced down on the 
+windward
+ side and leaves on the 
+leeward
+ side (
+cross-ventilation
+). In the absence of wind, the circulation can be driven with evaporative cooling in the inlet (which is also designed to catch dust). In the center, a 
+shuksheika
+ (
+roof lantern
+ vent), used to shade the 
+qa'a
+ below while allowing hot air rise out of it (
+stack effect
+).
+[
+17
+]
+
+Daytime radiative cooling
+[
+edit
+]
+
+Passive daytime radiative cooling
+ (PDRC) surfaces reflect incoming solar radiation and heat back into outer space through the 
+infrared window
+ for cooling during the daytime. Daytime radiative cooling became possible with the ability to suppress 
+solar heating
+ using 
+photonic structures
+, which emerged through a study by Raman et al. (2014).
+[
+151
+]
+ PDRCs can come in a variety of forms, including paint coatings and films, that are designed to be high in 
+solar reflectance
+ and 
+thermal emittance
+.
+[
+152
+]
+[
+153
+]
+
+PDRC applications on building roofs and 
+envelopes
+ have demonstrated significant decreases in energy consumption and costs.
+[
+153
+]
+ In 
+suburban
+ 
+single-family residential areas
+, PDRC application on roofs can potentially lower energy costs by 26% to 46%.
+[
+154
+]
+ PDRCs are predicted to show a market size of ~$27 billion for indoor space cooling by 2025 and have undergone a surge in research and development since the 2010s.
+[
+155
+]
+[
+156
+]
+
+Fan
+[
+edit
+]
+
+Main article: 
+Ceiling fan
+
+Passive daytime radiative cooling (PDRC) surfaces are high in solar reflectance and heat emittance, cooling with zero energy use or pollution.
+[
+152
+]
+
+Hand fans
+ have existed since 
+prehistory
+. Large human-powered fans built into buildings include the 
+punkah
+.
+[
+citation needed
+]
+
+The Chinese inventor 
+Ding Huan
+ (1st century CE) of the 
+Han dynasty
+ invented a 
+rotary fan
+ for air conditioning, with seven wheels 
+3
+ 
+m (10
+ 
+ft)
+ in diameter and manually powered by prisoners.
+[
+157
+]
+:
+ 
+99,
+ 
+151,
+ 
+233
+ 
+ In 747, 
+Emperor Xuanzong
+ (r. 712–762) of the 
+Tang dynasty
+ (618–907) had the Cool Hall (
+Liang Dian
+ 
+涼殿
+) built in the imperial palace, which the 
+Tang Yulin
+ describes as having 
+water-powered
+ fan wheels for air conditioning as well as rising 
+jet streams
+ of water from fountains. During the subsequent 
+Song dynasty
+ (960–1279), written sources mentioned the air conditioning rotary fan as even more widely used.
+[
+157
+]
+:
+ 
+134,
+ 
+151
+
+Thermal buffering
+[
+edit
+]
+
+In areas that are 
+cold at night
+ or in winter, heat storage is used. Heat may be stored in earth or masonry; air is drawn past the masonry to heat or cool it.
+[
+19
+]
+
+In areas that are below freezing at night in winter, snow and ice can be collected and stored in 
+ice houses
+ for later use in cooling.
+[
+19
+]
+ This technique is over 3,700 years old in the Middle East.
+[
+158
+]
+ Harvesting outdoor ice during winter and transporting and storing for use in summer was practiced by wealthy Europeans in the early 1600s,
+[
+21
+]
+ and became popular in Europe and the Americas towards the end of the 1600s.
+[
+159
+]
+ This practice was replaced by mechanical compression-cycle 
+icemakers
+.
+
+Evaporative cooling
+[
+edit
+]
+
+Main article: 
+Evaporative cooler
+
+An evaporative cooler
+
+In dry, hot climates, the evaporative cooling effect may be used by placing water at the air intake, such that the draft draws air over water and then into the house. For this reason, it is sometimes said that the fountain, in the architecture of hot, arid climates, is like the fireplace in the architecture of cold climates.
+[
+17
+]
+ Evaporative cooling also makes the air more humid, which can be beneficial in a dry desert climate.
+[
+160
+]
+
+Evaporative coolers tend to feel as if they are not working during times of high humidity, when there is not much dry air with which the coolers can work to make the air as cool as possible for dwelling occupants. Unlike other types of air conditioners, evaporative coolers rely on the outside air to be channeled through cooler pads that cool the air before it reaches the inside of a house through its air duct system; this cooled outside air must be allowed to push the warmer air within the house out through an exhaust opening such as an open door or window.
+[
+161
+]
+
+Political debate
+[
+edit
+]
+
+This section is an excerpt from 
+Politics of air conditioning
+.
+[
+edit
+]
+
+There is a political controversy about air conditioning, especially in 
+South Asia
+, partly due to the cost of electricity, unit prices, and the cost for governments to upgrade 
+electrical grids
+.
+[
+162
+]
+ There have been protests against 
+power cuts
+ in India, Pakistan and Bangladesh.
+[
+163
+]
+
+Europe is getting hotter
+ faster than other continents,
+[
+164
+]
+ and in the 2020s Europe suffered many deaths due to the lack of air conditioning: less than a quarter of households had it.
+[
+165
+]
+ Air conditioning is an important part of 
+adapting to climate change
+.
+[
+166
+]
+
+In the United States, where air conditioning is widely adopted, political energy revolves around inequality in who has access to air conditioning. Air conditioning is also viewed as a necessity in Southeast Asia. But as green policies move forward, local discussions are now focusing on how to set the right temperature and exactly when or how many people are needed to turn it on.
+[
+167
+]
+[
+168
+]
+ Meanwhile, in Northeast Asian countries with four distinct seasons, newer 
+HVAC
+ technology that generates heat in winter and functions as air conditioning in summer have drawn significant attention. While governments claim it is necessary to phase out inefficient cooling units and kerosene heaters, whether society can bear the costs of mandatory upgrades for environmental causes has also become a focal point of public debate.
+[
+169
+]
+[
+170
+]
+ In South American countries like Venezuela, electricity is often rationed. This leads to mandatory decreases in air conditioning usage due to its power draw, which is met with controversy.
+
+See also
+[
+edit
+]
+
+Air filter
+
+Air purifier
+
+Cleanroom
+
+Crankcase heater
+
+Energy recovery ventilation
+
+Indoor air quality
+
+Particulates
+
+References
+[
+edit
+]
+
+↑
+ 
+"Air Con"
+. Cambridge Dictionary. 
+Archived
+ from the original on May 3, 2022
+. Retrieved 
+January 6,
+ 2023
+.
+
+↑
+ 
+Dissertation Abstracts International: The humanities and social sciences. A
+. University Microfilms. 2005. p.
+ 
+3600.
+
+↑
+ 
+1993 ASHRAE Handbook: Fundamentals
+. ASHRAE. 1993. 
+ISBN
+ 
+978-0-910110-97-6
+.
+
+↑
+ 
+Enteria, Napoleon; Sawachi, Takao; Saito, Kiyoshi (January 31, 2023). 
+Variable Refrigerant Flow Systems: Advances and Applications of VRF
+. Springer Nature. p.
+ 
+46. 
+ISBN
+ 
+978-981-19-6833-4
+.
+
+↑
+ 
+Agencies, United States Congress House Committee on Appropriations Subcommittee on Dept of the Interior and Related (1988). 
+Department of the Interior and Related Agencies Appropriations for 1989: Testimony of public witnesses, energy programs, Institute of Museum Services, National Endowment for the Arts, National Endowment for the Humanities
+. U.S. Government Printing Office. p.
+ 
+629.
+
+1
+ 
+2
+ 
+3
+ 
+4
+ 
+5
+ 
+6
+ 
+7
+ 
+8
+ 
+9
+
+International Energy Agency (May 15, 2018). 
+The Future of Cooling - Opportunities for energy-efficient air conditioning
+ 
+(PDF)
+ (Report). 
+Archived
+ 
+(PDF)
+ from the original on June 26, 2024
+. Retrieved 
+July 1,
+ 2024
+.
+
+1
+ 
+2
+ 
+"Heat Stroke (Hyperthermia)"
+. 
+Harvard Health
+. January 2, 2019. 
+Archived
+ from the original on January 29, 2021
+. Retrieved 
+May 13,
+ 2021
+.
+
+1
+ 
+2
+ 
+3
+ 
+Barreca, Alan; Clay, Karen; Deschenes, Olivier; Greenstone, Michael; Shapiro, Joseph S. (February 2016). 
+"Adapting to Climate Change: The Remarkable Decline in the US Temperature-Mortality Relationship over the Twentieth Century"
+. 
+Journal of Political Economy
+. 
+124
+ (1): 
+105–
+159. 
+doi
+:
+10.1086/684582
+.
+
+1
+ 
+2
+ 
+3
+ 
+Kusuma, Nazalea (July 10, 2024). 
+"The Cooling Paradox: Sustainable cooling should not heat the planet even more Green Network Asia"
+. 
+Green Network Asia
+. Retrieved 
+June 5,
+ 2025
+.
+
+1
+ 
+2
+ 
+3
+ 
+"The AC paradox"
+. 
+WUFT | News and public media for north central Florida
+. April 14, 2025
+. Retrieved 
+June 5,
+ 2025
+.
+
+1
+ 
+2
+ 
+Nordhaus, William D. (February 10, 2010). 
+"Geography and macroeconomics: New data and new findings"
+. 
+Proceedings of the National Academy of Sciences
+. 
+103
+ (10): 
+3510–
+3517. 
+doi
+:
+10.1073/pnas.0509842103
+. 
+ISSN
+ 
+0027-8424
+. 
+PMC
+ 
+1363683
+. 
+PMID
+ 
+16473945
+.
+
+1
+ 
+2
+ 
+"How Air-Conditioning Conquered America (Even the Pacific Northwest) (Published 2017)"
+. 
+The New York Times
+. August 4, 2017
+. Retrieved 
+August 23,
+ 2025
+.
+
+1
+ 
+2
+ 
+Ritchie, Hannah (July 29, 2024). 
+"Air conditioning causes around 3% of greenhouse gas emissions. How will this change in the future?"
+. 
+Our World in Data
+.
+
+↑
+ 
+"Earth Tubes: Providing the freshest possible air to your building"
+. 
+Earth Rangers Centre for Sustainable Technology Showcase
+. Archived from 
+the original
+ on January 28, 2021
+. Retrieved 
+May 12,
+ 2021
+.
+
+↑
+ 
+Laub, Julian M. (1963). 
+Air Conditioning & Heating Practice
+. Holt, Rinehart and Winston. p.
+ 
+367.
+ Reprint: 
+ISBN
+ 
+978-0-03-011225-6
+.
+
+↑
+ 
+"Air-conditioning found at 'oldest city in the world'
+"
+. 
+The Independent
+. June 24, 2000. 
+Archived
+ from the original on December 8, 2023
+. Retrieved 
+December 9,
+ 2023
+.
+
+1
+ 
+2
+ 
+3
+ 
+Mohamed, Mady A.A. (January 2010). Lehmann, S.; Waer, H.A.; Al-Qawasmi, J. (eds.). 
+Traditional Ways of Dealing with Climate in Egypt
+. The Seventh International Conference of Sustainable Architecture and Urban Development (SAUD 2010). Amman, Jordan: The Center for the Study of Architecture in Arab Region (CSAAR Press). pp.
+ 
+247–
+266. 
+Archived
+ from the original on May 13, 2021
+. Retrieved 
+May 12,
+ 2021
+.
+
+1
+ 
+2
+ 
+3
+ 
+Ford, Brian (September 2001). 
+"Passive downdraught evaporative cooling: principles and practice"
+. 
+Architectural Research Quarterly
+. 
+5
+ (3): 
+271–
+280. 
+doi
+:
+10.1017/S1359135501001312
+.
+
+1
+ 
+2
+ 
+3
+ 
+Attia, Shady; Herde, André de (June 22–24, 2009). 
+Designing the Malqaf for Summer Cooling in Low-Rise Housing, an Experimental Study
+. 26th Conference on Passive and Low Energy Architecture (PLEA2009). Quebec City. 
+Archived
+ from the original on May 13, 2021
+. Retrieved 
+May 12,
+ 2021
+ 
+–
+ via ResearchGate.
+
+↑
+ 
+"Heating, Ventilation and Air-Conditioning Systems, Part of Indoor Air Quality Design Tools for Schools"
+. 
+US EPA
+. October 17, 2014. 
+Archived
+ from the original on July 5, 2022
+. Retrieved 
+July 5,
+ 2022
+.
+
+1
+ 
+2
+ 
+3
+ 
+Shachtman, Tom (1999). 
+"Winter in Summer"
+. 
+Absolute zero and the conquest of cold
+. Boston: Houghton Mifflin Harcourt. 
+ISBN
+ 
+978-0395938881
+. 
+OCLC
+ 
+421754998
+. 
+Archived
+ from the original on May 13, 2021
+. Retrieved 
+May 12,
+ 2021
+.
+
+↑
+ 
+Porta, Giambattista Della (1584). 
+Magiae naturalis
+ 
+(PDF)
+. London. 
+LCCN
+ 
+09023451
+. 
+Archived
+ 
+(PDF)
+ from the original on May 13, 2021
+. Retrieved 
+May 12,
+ 2021
+. 
+In our method I shall observe what our ancestors have said; then I shall show by my own experience, whether they be true or false
+
+↑
+ 
+Beck, Leonard D. (October 1974). 
+"Things Magical in the collections of the Rare Book and Special Collections Division"
+ 
+(PDF)
+. 
+Library of Congress Quarterly Journal
+. 
+31
+: 
+208–
+234. 
+Archived
+ 
+(PDF)
+ from the original on March 24, 2021
+. Retrieved 
+May 12,
+ 2021
+.
+
+↑
+ 
+Laszlo, Pierre (2001). 
+Salt: Grain of Life
+. Columbia University Press. p.
+ 
+117
+. 
+ISBN
+ 
+978-0231121989
+. 
+OCLC
+ 
+785781471
+. 
+Cornelius Drebbel air conditioning.
+
+↑
+ 
+Franklin, Benjamin (June 17, 1758). 
+"The Montgomery Family: An historical and photographic perspective"
+. Letter to John Lining. 
+Archived
+ from the original on February 25, 2021
+. Retrieved 
+May 12,
+ 2021
+.
+
+1
+ 
+2
+ 
+3
+ 
+4
+ 
+Green, Amanda (January 1, 2015). 
+"The Cool History of the Air Conditioner"
+. 
+Popular Mechanics
+. 
+Archived
+ from the original on April 10, 2021
+. Retrieved 
+May 12,
+ 2021
+.
+
+↑
+ 
+"John Gorrie"
+. 
+Encyclopædia Britannica
+. September 29, 2020. 
+Archived
+ from the original on March 13, 2021
+. Retrieved 
+May 12,
+ 2021
+.
+
+↑
+ 
+Gorrie, John 
+"Improved process for the artificial production of ice"
+ 
+Archived
+ July 10, 2024, at the 
+Wayback Machine
+ U.S. Patent no. 8080 (Issued: May 6, 1851).
+
+↑
+ 
+Wright, E. Lynne (2009). 
+It Happened in Florida: Remarkable Events That Shaped History
+. Rowman & Littlefield. pp.
+ 
+13–. 
+ISBN
+ 
+978-0762761692
+.
+
+1
+ 
+2
+ 
+Bruce-Wallace, L. G. (1966). 
+"Harrison, James (1816–1893)"
+. 
+Australian Dictionary of Biography
+. Vol.
+ 
+1. National Centre of Biography, 
+Australian National University
+. 
+ISBN
+ 
+978-0-522-84459-7
+. 
+ISSN
+ 
+1833-7538
+. 
+OCLC
+ 
+70677943
+. Retrieved 
+May 12,
+ 2021
+.
+
+↑
+ 
+Matlekovits, Sándor (1897). "Magyarország közgazdasági és közművelődési állapota ezeréves fennállásakor" [The Economic and Cultural State of Hungary at its Millennium]. Budapest: Pesti Könyvnyomda. Vol 2, pp. 479–480. Note: Specifically describes the István Röck Factory's electric-driven ammonia compressors and dry-air cooling systems for hospitals and residential use.
+
+↑
+ 
+"The Millennial Exhibition at Budapest". 
+Engineering
+. 
+62
+. London: 
+365–
+368. September 18, 1896. 
+Contemporary reports in Engineering documented the advanced refrigeration and ventilation systems exhibited by the Röck and Ganz factories, specifically the application of electric motors to drive ammonia compression systems for public building climate control.
+
+↑
+ 
+"Electric Power in Hungary". 
+The Electrical Review
+. 
+35
+. London: 532. November 2, 1894. 
+The journal highlights the pioneering integration of Ganz electric motors with industrial machinery, including ammonia compressors used for cooling purposes, noting the shift away from steam power.
+
+↑
+ 
+Nagengast, Bernard (1991). "A History of Sealed Refrigeration Systems". ASHRAE Journal. Note: Discusses the development of 19th-century ammonia compression technology in Europe.
+
+1
+ 
+2
+ 
+3
+ 
+4
+ 
+5
+ 
+"Patent for the Air Conditioner Issued to Willis H. Carrier"
+. 
+Library of Congress
+. Retrieved 
+September 21,
+ 2026
+.
+
+↑
+ 
+Varrasi, John (June 6, 2011). 
+"Global Cooling: The History of Air Conditioning"
+. American Society of Mechanical Engineers. 
+Archived
+ from the original on March 8, 2021
+. Retrieved 
+May 12,
+ 2021
+.
+
+↑
+ 
+Simha, R. V. (February 2012). "Willis H Carrier". 
+Resonance
+. 
+17
+ (2): 
+117–
+138. 
+doi
+:
+10.1007/s12045-012-0014-y
+. 
+ISSN
+ 
+0971-8044
+. 
+S2CID
+ 
+116582893
+.
+
+↑
+ 
+Gulledge III, Charles; Knight, Dennis (February 11, 2016). 
+"Heating, Ventilating, Air-Conditioning, And Refrigerating Engineering"
+. National Institute of Building Sciences. 
+Archived
+ from the original on April 20, 2021
+. Retrieved 
+May 12,
+ 2021
+. 
+Though he did not actually invent air-conditioning nor did he take the first documented scientific approach to applying it, Willis Carrier is credited with integrating the scientific method, engineering, and business of this developing technology and creating the industry we know today as air-conditioning.
+
+↑
+ 
+US
+ 
+patent US808897A
+,
+ 
+Carrier, Willis H.,
+ 
+"Apparatus for treating air",
+ 
+published January 2, 1906,
+ 
+issued January 2, 1906
+ 
+and Buffalo Forge Company
+
+1
+ 
+2
+ 
+3
+ 
+4
+ 
+5
+ 
+Siry, Joseph M. (2021). 
+Air-Conditioning in Modern American Architecture, 1890–1970
+. Pennsylvania State University Press. pp.
+ 
+27–
+28. 
+ISBN
+ 
+978-0-271-08694-1
+.
+
+1
+ 
+2
+ 
+"The Chronicle Mills"
+. 
+Textiles History
+. 
+North Carolina State University
+. Retrieved 
+September 21,
+ 2026
+.
+
+1
+ 
+2
+ 
+3
+ 
+National Register of Historic Places Registration Form: Loray Mill Historic District
+ 
+(PDF)
+ (Report). North Carolina State Historic Preservation Office. Section 8, p. 37
+. Retrieved 
+September 21,
+ 2026
+.
+
+↑
+ 
+Hill, Michael (2006). 
+"Air-Conditioning"
+. 
+Encyclopedia of North Carolina
+. University of North Carolina Press
+. Retrieved 
+September 21,
+ 2026
+ 
+–
+ via NCpedia.
+
+↑
+ 
+Cramer, Stuart W. 
+"Humidifying and air conditioning apparatus"
+ 
+Archived
+ July 11, 2024, at the 
+Wayback Machine
+ U.S. Patent no. 852,823 (filed: April 18, 1906; issued: May 7, 1907).
+
+See also: Cramer, Stuart W. (1906) 
+"Recent development in air conditioning"
+ in: 
+Proceedings of the Tenth Annual Convention of the American Cotton Manufacturers Association Held at Asheville, North Carolina May 16–17, 1906
+. Charlotte, North Carolina, USA: Queen City Publishing Co. pp. 182-211.
+
+↑
+ 
+"First Air-Conditioned Auto"
+. 
+Popular Science
+. Vol.
+ 
+123, no.
+ 
+5. November 1933. p.
+ 
+30. 
+ISSN
+ 
+0161-7370
+. 
+Archived
+ from the original on April 26, 2021
+. Retrieved 
+May 12,
+ 2021
+.
+
+↑
+ 
+"Room-size air conditioner fits under window sill"
+. 
+Popular Mechanics
+. Vol.
+ 
+63, no.
+ 
+6. June 1935. p.
+ 
+885. 
+ISSN
+ 
+0032-4558
+. 
+Archived
+ from the original on November 22, 2016
+. Retrieved 
+May 12,
+ 2021
+.
+
+↑
+ 
+"Michigan Fast Facts and Trivia"
+. 
+50states.com
+. 
+Archived
+ from the original on June 18, 2017
+. Retrieved 
+May 12,
+ 2021
+.
+
+↑
+ 
+US
+ 
+patent US2433960A
+,
+ 
+Sherman, Robert S.,
+ 
+"Air conditioning apparatus",
+ 
+published January 6, 1948,
+ 
+issued January 6, 1948
+
+↑
+ 
+"History of Air Conditioner: How AC Changed Mankind Forever"
+. 
+TCL
+. December 5, 2024
+. Retrieved 
+July 14,
+ 2026
+.
+
+↑
+ 
+"History of Air Conditioning"
+. 
+Energy.gov
+. July 20, 2015
+. Retrieved 
+July 14,
+ 2026
+.
+
+↑
+ 
+"IEEE milestones (39) Inverter Air Conditioners, 1980–1981"
+ 
+(PDF)
+. March 2021. 
+Archived
+ 
+(PDF)
+ from the original on January 21, 2024
+. Retrieved 
+February 9,
+ 2024
+.
+
+↑
+ 
+"Inverter Air Conditioners, 1980–1981 IEEE Milestone Celebration Ceremony"
+ 
+(PDF)
+. March 16, 2021. 
+Archived
+ 
+(PDF)
+ from the original on January 21, 2024
+. Retrieved 
+February 9,
+ 2024
+.
+
+↑
+ 
+Seale, Avrel (August 7, 2023). 
+"Texas alumnus and his alma mater central to air-conditioned homes"
+. 
+UT News
+. Retrieved 
+November 13,
+ 2024
+.
+
+↑
+ 
+"Air Conditioned Village"
+. 
+Atlas Obscura
+. Retrieved 
+November 13,
+ 2024
+.
+
+1
+ 
+2
+ 
+3
+ 
+Davis, Lucas; Gertler, Paul; Jarvis, Stephen; Wolfram, Catherine (July 2021). 
+"Air conditioning and global inequality"
+. 
+Global Environmental Change
+. 
+69
+ 102299. 
+Bibcode
+:
+2021GEC....6902299D
+. 
+doi
+:
+10.1016/j.gloenvcha.2021.102299
+.
+
+↑
+ 
+"Understanding urban heat islands"
+. 
+CNRS News
+. Retrieved 
+June 10,
+ 2025
+.
+
+↑
+ 
+Landsberg, Helmut Erich (1981). The urban climate. Academic Press, New York, p.3.
+
+↑
+ 
+Salamanca, F.; Georgescu, M.; Mahalov, A.; Moustaoui, M.; Wang, M. (2014). 
+"Anthropogenic heating of the urban environment due to air conditioning"
+. 
+Journal of Geophysical Research: Atmospheres
+. 
+119
+ (10): 
+5949–
+5965. 
+Bibcode
+:
+2014JGRD..119.5949S
+. 
+doi
+:
+10.1002/2013JD021225
+. 
+ISSN
+ 
+2169-8996
+.
+
+↑
+ 
+"Urban Heat Island Research Project"
+. 
+climateresearchgroup.uta.edu
+. Retrieved 
+June 10,
+ 2025
+.
+
+↑
+ 
+Ohashi, Yukitaka; et
+ 
+al. (January 1, 2007). 
+"Influence of Air-Conditioning Waste Heat on Air Temperature in Tokyo during Summer: Numerical Experiments Using an Urban Canopy Model Coupled with a Building Energy Model"
+. 
+American Meteorological Society
+. 
+46
+ (1): 66. 
+Bibcode
+:
+2007JApMC..46...66O
+. 
+doi
+:
+10.1175/JAM2441.1
+.
+
+↑
+ 
+"Green Technology Book: Solutions for confronting climate disasters - Extreme heat"
+. 
+Green Technology Book
+.
+
+↑
+ 
+Pierre-Louis, Kendra (May 15, 2018). 
+"The World Wants Air-Conditioning. That Could Warm the World"
+. 
+The New York Times
+. 
+Archived
+ from the original on February 16, 2021
+. Retrieved 
+May 12,
+ 2021
+.
+
+↑
+ 
+Carroll, Rory (October 26, 2015). 
+"How America became addicted to air conditioning"
+. 
+The Guardian
+. Los Angeles. 
+Archived
+ from the original on March 13, 2021
+. Retrieved 
+May 12,
+ 2021
+.
+
+↑
+ 
+"AC use rising sharply in India, will surpass all other home appliances by 2050: Report"
+. 
+Hindustan Times
+. October 24, 2023
+. Retrieved 
+August 15,
+ 2025
+.
+
+↑
+ 
+"How many Indian households own an air conditioner or air cooler? – Ground Report"
+. April 16, 2025
+. Retrieved 
+August 15,
+ 2025
+.
+
+↑
+ 
+Lester, Paul (July 20, 2015). 
+"History of Air Conditioning"
+. United States Department of Energy. 
+Archived
+ from the original on June 5, 2020
+. Retrieved 
+May 12,
+ 2021
+.
+
+↑
+ 
+Cornish, Cheryl; Cooper, Stephen; Jenkins, Salima. 
+Characteristics of New Housing
+ (Report). United States Census Bureau. 
+Archived
+ from the original on April 11, 2021
+. Retrieved 
+May 12,
+ 2021
+.
+
+↑
+ 
+"Central Air Conditioning Buying Guide"
+. 
+Consumer Reports
+. March 3, 2021. 
+Archived
+ from the original on May 9, 2021
+. Retrieved 
+May 12,
+ 2021
+.
+
+↑
+ 
+Breeden, Aurelien; Holder, Josh (August 12, 2025). 
+"As Europe's Heat Waves Intensify, France Bickers About Air-Conditioning"
+. 
+The New York Times
+. Retrieved 
+June 27,
+ 2026
+.
+
+↑
+ 
+Petchers, Neil (2003). 
+Combined Heating, Cooling & Power Handbook: Technologies & Applications
+ 
+: an Integrated Approach to Energy Resource Optimization
+. The Fairmont Press. p.
+ 
+737. 
+ISBN
+ 
+978-0-88173-433-1
+.
+
+↑
+ 
+Krarti, Moncef (December 1, 2020). 
+Energy Audit of Building Systems: An Engineering Approach, Third Edition
+. CRC Press. p.
+ 
+370. 
+ISBN
+ 
+978-1-000-25967-4
+.
+
+↑
+ 
+"What is a Reversing Valve"
+. 
+Samsung India
+. 
+Archived
+ from the original on February 22, 2019
+. Retrieved 
+May 12,
+ 2021
+.
+
+↑
+ 
+"Humidity and Comfort"
+ 
+(PDF)
+. 
+DriSteem
+. Archived from 
+the original
+ 
+(PDF)
+ on May 16, 2018
+. Retrieved 
+May 12,
+ 2021
+.
+
+↑
+ 
+Springer, David; Dakin, Bill (March 2013). 
+Measure Guideline: Air Conditioner Diagnostics, Maintenance, and Replacement
+ 
+(PDF)
+ (Report). U.S. Department of Energy, Building America Program. pp.
+ 
+11–
+12
+. Retrieved 
+August 21,
+ 2026
+.
+
+↑
+ 
+Williamson, J.; Puttagunta, S. (September 2013). 
+Systems Evaluation at the Cool Energy House
+ 
+(PDF)
+ (Report). U.S. Department of Energy, Building America Program. p.
+ 
+9
+. Retrieved 
+August 21,
+ 2026
+.
+
+↑
+ 
+Snijders, Aart L. (July 30, 2008). 
+"Aquifer Thermal Energy Storage (ATES) Technology Development and Major Applications in Europe"
+ 
+(PDF)
+. 
+Toronto and Region Conservation Authority
+. Arnhem: IFTech International. 
+Archived
+ 
+(PDF)
+ from the original on March 8, 2021
+. Retrieved 
+May 12,
+ 2021
+.
+
+↑
+ 
+"Air-Source Heat Pumps"
+. 
+Energy Star
+. US: Environmental Protection Agency
+. Retrieved 
+July 14,
+ 2026
+.
+
+1
+ 
+2
+ 
+"Cold Climate Air Source Heat Pump"
+ 
+(PDF)
+. 
+Minnesota Department of Commerce, Division of Energy Resources
+. US. 
+Archived
+ 
+(PDF)
+ from the original on January 2, 2022
+. Retrieved 
+March 29,
+ 2022
+.
+
+↑
+ 
+"Even in Frigid Temperatures, Air-Source Heat Pumps Keep Homes Warm From Alaska Coast to U.S. Mass Market"
+. 
+National Laboratories of the Rockies
+. US. 
+Archived
+ from the original on April 10, 2022
+. Retrieved 
+March 29,
+ 2022
+.
+
+↑
+ 
+"Heat Pumps: A Practical Solution for Cold Climates"
+. 
+Rocky Mountain Institute
+. US. December 10, 2020. 
+Archived
+ from the original on March 31, 2022
+. Retrieved 
+March 28,
+ 2022
+.
+
+↑
+ 
+"TEM Instruction Sheet"
+ 
+(PDF)
+. 
+TE Technology
+. March 14, 2012. Archived from 
+the original
+ 
+(PDF)
+ on January 24, 2013
+. Retrieved 
+May 12,
+ 2021
+.
+
+↑
+ 
+"Coefficient of Performance (COP) heat pumps"
+. 
+Grundfos
+. November 18, 2020. 
+Archived
+ from the original on May 3, 2021
+. Retrieved 
+May 12,
+ 2021
+.
+
+↑
+ 
+"Unpotted HP-199-1.4-0.8 at a hot-side temperature of 25 °C"
+ 
+(PDF)
+. 
+TE Technology
+. Archived from 
+the original
+ 
+(PDF)
+ on January 7, 2009
+. Retrieved 
+February 9,
+ 2024
+.
+
+↑
+ 
+Newell, David B.; Tiesinga, Eite, eds. (August 2019). 
+The International System of Units (SI)
+ 
+(PDF)
+. National Institute of Standards and Technology. 
+doi
+:
+10.6028/NIST.SP.330-2019
+. 
+Archived
+ 
+(PDF)
+ from the original on April 22, 2021
+. Retrieved 
+May 13,
+ 2021
+.
+
+↑
+ 
+ANSI/AHRI 210/240-2008: 2008 Standard for Performance Rating of Unitary Air-Conditioning & Air-Source Heat Pump Equipment
+. Air Conditioning, Heating and Refrigeration Institute. 2012. Archived from 
+the original
+ 
+(PDF)
+ on March 29, 2018
+. Retrieved 
+May 13,
+ 2021
+.
+
+↑
+ 
+Baraniuk, Chris. 
+"Cutting-Edge Technology Could Massively Reduce the Amount of Energy Used for Air Conditioning"
+. 
+Wired
+. 
+ISSN
+ 
+1059-1028
+. Retrieved 
+July 18,
+ 2024
+.
+
+↑
+ 
+"Technical Energy Consumption Estimator for Multi-Split Systems"
+. SmartKam Tools
+. Retrieved 
+January 13,
+ 2026
+. 
+Reference data for rated power input (Watts) and capacity range for multi-zone residential cooling systems, supporting energy efficiency calculations up to 8 zones.
+
+↑
+ 
+"エアコンの歴史とヒミツ | 調べよう家電と省エネ | キッズ版 省エネ家電 de スマートライフ（一般財団法人 家電製品協会） 学ぼう！スマートライフ"
+. 
+shouene-kaden.net
+. 
+Archived
+ from the original on September 7, 2022
+. Retrieved 
+January 21,
+ 2024
+.
+
+↑
+ 
+"Air conditioner | History"
+. 
+Toshiba Carrier
+. April 2016. 
+Archived
+ from the original on March 9, 2021
+. Retrieved 
+May 12,
+ 2021
+.
+
+↑
+ 
+"1920s–1970s | History"
+. 
+Mitsubishi Electric
+. Archived from 
+the original
+ on March 8, 2021
+. Retrieved 
+May 12,
+ 2021
+.
+
+↑
+ 
+Wagner, Gerry (November 30, 2021). 
+"The Duct Free Zone: History of the Mini Split"
+. 
+HPAC Magazine
+. Retrieved 
+February 9,
+ 2024
+.
+
+↑
+ 
+"History of Daikin Innovation"
+. 
+Daikin
+. 
+Archived
+ from the original on June 5, 2020
+. Retrieved 
+May 12,
+ 2021
+.
+
+↑
+ 
+Feit, Justin (December 20, 2017). 
+"The Emergence of VRF as a Viable HVAC Option"
+. 
+buildings.com
+. 
+Archived
+ from the original on December 3, 2020
+. Retrieved 
+May 12,
+ 2021
+.
+
+1
+ 
+2
+ 
+"Central Air Conditioning"
+. United States Department of Energy. Archived from 
+the original
+ on January 30, 2021
+. Retrieved 
+May 12,
+ 2021
+.
+
+↑
+ 
+Vakiloroaya, Vahid; Zhu, J. G.; Ha, Q. P. (June 29, 2011). 
+Modelling and Optimization of Direct Expansion Air Conditioning System for Commercial Building Energy Saving
+ 
+(PDF)
+. 28th International Symposium on Automation and Robotics in Construction. International Association for Automation and Robotics in Construction.
+
+↑
+ 
+Kreith, Frank; Wang, Shan K.; Norton, Paul (April 20, 2018). 
+Air Conditioning and Refrigeration Engineering
+. CRC Press. 
+ISBN
+ 
+978-1-351-46783-4
+.
+
+↑
+ 
+Wang, Shan K. (November 7, 2000). 
+Handbook of Air Conditioning and Refrigeration
+. McGraw-Hill Education. 
+ISBN
+ 
+978-0-07-068167-5
+.
+
+↑
+ 
+Hleborodova, Veronika (August 14, 2018). 
+"Portable Vs Split System Air Conditioning | Pros & Cons"
+. 
+Canstar Blue
+. 
+Archived
+ from the original on March 9, 2021
+. Retrieved 
+May 12,
+ 2021
+.
+
+↑
+ 
+Kamins, Toni L. (July 15, 2013). 
+"Through-the-Wall Versus PTAC Air Conditioners: A Guide for New Yorkers"
+. 
+Brick Underground
+. 
+Archived
+ from the original on January 15, 2021
+. Retrieved 
+May 12,
+ 2021
+.
+
+↑
+ 
+"Self-Contained Air Conditioning Systems"
+. 
+Daikin Applied Americas
+. 2015. Archived from 
+the original
+ on October 30, 2020
+. Retrieved 
+May 12,
+ 2021
+.
+
+↑
+ 
+"LSWU/LSWD Vertical Water-Cooled Self-Contained Unit Engineering Guide"
+ 
+(PDF)
+. 
+Johnson Controls
+. April 6, 2018. 
+Archived
+ 
+(PDF)
+ from the original on May 13, 2021
+. Retrieved 
+May 12,
+ 2021
+.
+
+↑
+ 
+"What is Packaged Air Conditioner? Types of Packged Air Condtioners"
+. 
+Bright Hub Engineering
+. January 13, 2010. 
+Archived
+ from the original on February 22, 2018
+. Retrieved 
+May 12,
+ 2021
+.
+
+↑
+ 
+Evans, Paul (November 11, 2018). 
+"RTU Rooftop Units explained"
+. 
+The Engineering Mindset
+. 
+Archived
+ from the original on January 15, 2021
+. Retrieved 
+May 12,
+ 2021
+.
+
+↑
+ 
+"water-cooled – Johnson Supply"
+. 
+studylib.net
+. 2000. 
+Archived
+ from the original on May 13, 2021
+. Retrieved 
+May 12,
+ 2021
+.
+
+↑
+ 
+"Water Cooled Packaged Air Conditioners"
+ 
+(PDF)
+. Japan: Daikin. May 2, 2003. 
+Archived
+ 
+(PDF)
+ from the original on June 19, 2018
+. Retrieved 
+May 12,
+ 2021
+.
+
+↑
+ 
+"Water Cooled Packaged Unit"
+ 
+(PDF)
+. Daikin. 
+Archived
+ 
+(PDF)
+ from the original on May 13, 2021
+. Retrieved 
+May 12,
+ 2021
+.
+
+↑
+ 
+Lun, Y. H. Venus; Tung, S. L. Dennis (November 13, 2019). 
+Heat Pumps for Sustainable Heating and Cooling
+. Springer Nature. p.
+ 
+25. 
+ISBN
+ 
+978-3-030-31387-6
+.
+
+↑
+ 
+Ghanbariannaeeni, Ali; Ghazanfarihashemi, Ghazalehsadat (June 2012). 
+"Bypass Method For Recip Compressor Capacity Control"
+. 
+Pipeline and Gas Journal
+. 
+239
+ (6). Archived from 
+the original
+ on August 12, 2014
+. Retrieved 
+February 9,
+ 2024
+.
+
+↑
+ 
+"Weather Related Fatality and Injury Statistics"
+. 
+National Weather Service
+. 2021. 
+Archived
+ from the original on August 24, 2022
+. Retrieved 
+August 24,
+ 2022
+.
+
+↑
+ 
+Hamilton, Val (October 19, 2012). 
+"Extreme Weather: A Guide to Surviving Flash Floods, Tornadoes, Hurricanes, Heat Waves, Snowstorms Tsunamis and Other Natural Disasters"
+. 
+Reference Reviews
+. 
+26
+ (8): 41. 
+doi
+:
+10.1108/09504121211278322
+. 
+ISSN
+ 
+0950-4125
+. 
+Archived
+ from the original on January 21, 2024
+. Retrieved 
+December 9,
+ 2023
+.
+
+1
+ 
+2
+ 
+3
+ 
+Gamarro, Harold; Ortiz, Luis; González, Jorge E. (August 1, 2020). 
+"Adapting to Extreme Heat: Social, Atmospheric, and Infrastructure Impacts of Air-Conditioning in Megacities—The Case of New York City"
+. 
+Journal of Engineering for Sustainable Buildings and Cities
+. 
+1
+ (3) 031005. 
+doi
+:
+10.1115/1.4048175
+. 
+ISSN
+ 
+2642-6641
+. 
+S2CID
+ 
+222121944
+.
+
+↑
+ 
+Spiegelman, Jay; Friedman, Herman; Blumstein, George I. (September 1, 1963). 
+"The effects of central air conditioning on pollen, mold, and bacterial concentrations"
+. 
+Journal of Allergy
+. 
+34
+ (5): 
+426–
+431. 
+doi
+:
+10.1016/0021-8707(63)90007-8
+. 
+ISSN
+ 
+0021-8707
+. 
+PMID
+ 
+14066385
+.
+
+↑
+ 
+Portnoy, Jay M.; Jara, David (February 1, 2015). 
+"Mold allergy revisited"
+. 
+Annals of Allergy, Asthma & Immunology
+. 
+114
+ (2): 
+83–
+89. 
+doi
+:
+10.1016/j.anai.2014.10.004
+. 
+ISSN
+ 
+1081-1206
+. 
+PMID
+ 
+25624128
+.
+
+↑
+ 
+"Subpart 4-1 – Cooling Towers"
+. 
+New York Codes, Rules and Regulations
+. June 7, 2016. 
+Archived
+ from the original on May 13, 2021
+. Retrieved 
+May 13,
+ 2021
+.
+
+↑
+ 
+Barreca, Alan; Deschenes, Olivier; Guldi, Melanie (2018). 
+"Maybe next month? Temperature shocks and dynamic adjustments in birth rates"
+. 
+Demography
+. 
+55
+ (4): 
+1269–
+1293. 
+doi
+:
+10.1007/s13524-018-0690-7
+. 
+PMC
+ 
+7457515
+. 
+PMID
+ 
+29968058
+.
+
+↑
+ 
+Glaeser, Edward L.; Tobio, Kristina (January 2008). "The Rise of the Sunbelt". 
+Southern Economic Journal
+. 
+74
+ (3): 
+609–
+643. 
+doi
+:
+10.1002/j.2325-8012.2008.tb00856.x
+.
+
+↑
+ 
+Sherman, Peter; Lin, Haiyang; McElroy, Michael (2018). 
+"Projected global demand for air conditioning associated with extreme heat and implications for electricity grids in poorer countries"
+. 
+Energy and Buildings
+. 
+268
+ 112198. 
+doi
+:
+10.1016/j.enbuild.2022.112198
+. 
+ISSN
+ 
+0378-7788
+. 
+S2CID
+ 
+248979815
+.
+
+↑
+ 
+Air Filters Used in Air Conditioning and General Ventilation Part 1: Methods of Test for Atmospheric Dust Spot Efficiency and Synthetic Dust Weight Arrestance
+ (Withdrawn Standard). British Standards Institution. March 29, 1985. BS 6540-1:1985.
+
+↑
+ 
+De Cian, Enrica; Falchetta, Giacomo; Pavanello, Filippo; Romitti, Yasmin; Sue Wing, Ian (May 2025). 
+"The impact of air conditioning on residential electricity consumption across world countries"
+. 
+Journal of Environmental Economics and Management
+. 
+131
+: 103122. 
+doi
+:
+10.1016/j.jeem.2025.103122
+.
+{{
+cite journal
+}}
+: CS1 maint: article number as page number (
+link
+)
+
+↑
+ 
+Mutschler, Robin; Rüdisüli, Martin; Heer, Philipp; Eggimann, Sven (April 15, 2021). 
+"Benchmarking cooling and heating energy demands considering climate change, population growth and cooling device uptake"
+. 
+Applied Energy
+. 
+288
+ 116636. 
+Bibcode
+:
+2021ApEn..28816636M
+. 
+doi
+:
+10.1016/j.apenergy.2021.116636
+. 
+ISSN
+ 
+0306-2619
+.
+
+1
+ 
+2
+ 
+"Climate-friendly cooling could cut years of Greenhouse Gas Emissions and save US$ trillions: UN"
+. 
+Climate Change and Law Collection
+. 
+doi
+:
+10.1163/9789004322714_cclc_2020-0252-0973
+.
+
+↑
+ 
+Gerretsen, Isabelle (December 8, 2020). 
+"How your fridge is heating up the planet"
+. 
+BBC Future
+. 
+Archived
+ from the original on May 10, 2021
+. Retrieved 
+May 13,
+ 2021
+.
+
+↑
+ 
+Encyclopedia of Energy: Ph-S
+. Elsevier. 2004. 
+ISBN
+ 
+978-0121764821
+.
+
+↑
+ 
+Corberan, J.M. (2016). "New trends and developments in ground-source heat pumps". 
+Advances in Ground-Source Heat Pump Systems
+. pp.
+ 
+359–
+385. 
+doi
+:
+10.1016/B978-0-08-100311-4.00013-3
+. 
+ISBN
+ 
+978-0-08-100311-4
+.
+
+↑
+ 
+Roselli, Carlo; Sasso, Maurizio (2021). 
+Geothermal Energy Utilization and Technologies 2020
+. MDPI. 
+ISBN
+ 
+978-3036507040
+.
+
+↑
+ 
+"Cooling Emissions and Policy Synthesis Report: Benefits of cooling efficiency and the Kigali Amendment, United Nations Environment Programme - International Energy Agency, 2020"
+ 
+(PDF)
+.
+
+↑
+ 
+Nugraha, Mochammad Suva; Fathir, Mirza; Azima, Tubagus Mulkan (March 25, 2024). 
+"Air conditioner: A paradox"
+ 
+(PDF)
+. 
+EDP Sciences
+: 5.
+
+1
+ 
+2
+ 
+3
+ 
+4
+ 
+5
+ 
+6
+ 
+7
+ 
+"The air conditioning paradox: cooling our way to a warmer world | Lombard Odier"
+. 
+www.lombardodier.com
+. April 26, 2024
+. Retrieved 
+June 5,
+ 2025
+.
+
+↑
+ 
+Irfan, Umair (May 18, 2022). 
+"The air conditioning paradox"
+. 
+Vox
+. Retrieved 
+July 14,
+ 2025
+.
+
+↑
+ 
+"The Future of Cooling – Analysis"
+. 
+IEA
+. May 15, 2018
+. Retrieved 
+June 5,
+ 2025
+.
+
+↑
+ 
+"Global renewable energy trends"
+. 
+Deloitte Insights
+. Retrieved 
+June 6,
+ 2025
+.
+
+↑
+ 
+Harlan, Sharon L.; Declet-Barreto, Juan H.; Stefanov, William L.; Petitti, Diana B. (February 2013). 
+"Neighborhood Effects on Heat Deaths: Social and Environmental Predictors of Vulnerability in Maricopa County, Arizona"
+. 
+Environmental Health Perspectives
+. 
+121
+ (2): 
+197–
+204. 
+Bibcode
+:
+2013EnvHP.121..197H
+. 
+doi
+:
+10.1289/ehp.1104625
+. 
+ISSN
+ 
+0091-6765
+. 
+PMC
+ 
+3569676
+. 
+PMID
+ 
+23164621
+.
+
+1
+ 
+2
+ 
+Chan, Emily Ying Yang; Goggins, William B; Kim, Jacqueline Jakyoung; Griffiths, Sian M (April 2012). 
+"A study of intracity variation of temperature-related mortality and socioeconomic status among the Chinese population in Hong Kong"
+. 
+Journal of Epidemiology and Community Health
+. 
+66
+ (4): 
+322–
+327. 
+doi
+:
+10.1136/jech.2008.085167
+. 
+ISSN
+ 
+0143-005X
+. 
+PMC
+ 
+3292716
+. 
+PMID
+ 
+20974839
+.
+
+↑
+ 
+Ng, Chris Fook Sheng; Ueda, Kayo; Takeuchi, Ayano; Nitta, Hiroshi; Konishi, Shoko; Bagrowicz, Rinako; Watanabe, Chiho; Takami, Akinori (2014). 
+"Sociogeographic Variation in the Effects of Heat and Cold on Daily Mortality in Japan"
+. 
+Journal of Epidemiology
+. 
+24
+ (1): 
+15–
+24. 
+doi
+:
+10.2188/jea.JE20130051
+. 
+PMC
+ 
+3872520
+. 
+PMID
+ 
+24317342
+.
+
+↑
+ 
+Stafoggia, Massimo; Forastiere, Francesco; Agostini, Daniele; Biggeri, Annibale; Bisanti, Luigi; Cadum, Ennio; Caranci, Nicola; de'Donato, Francesca; De Lisio, Sara; De Maria, Moreno; Michelozzi, Paola; Miglio, Rossella; Pandolfi, Paolo; Picciotto, Sally; Rognoni, Magda (2006). 
+"Vulnerability to Heat-Related Mortality: A Multicity, Population-Based, Case-Crossover Analysis"
+. 
+Epidemiology
+. 
+17
+ (3): 
+315–
+323. 
+doi
+:
+10.1097/01.ede.0000208477.36665.34
+. 
+hdl
+:
+2158/200540
+. 
+ISSN
+ 
+1044-3983
+. 
+JSTOR
+ 
+20486220
+. 
+PMID
+ 
+16570026
+. 
+S2CID
+ 
+20283342
+.
+
+1
+ 
+2
+ 
+3
+ 
+4
+ 
+Gronlund, Carina J. (September 2014). 
+"Racial and Socioeconomic Disparities in Heat-Related Health Effects and Their Mechanisms: a Review"
+. 
+Current Epidemiology Reports
+. 
+1
+ (3): 
+165–
+173. 
+doi
+:
+10.1007/s40471-014-0014-4
+. 
+PMC
+ 
+4264980
+. 
+PMID
+ 
+25512891
+.
+
+↑
+ 
+O'Neill, M. S. (May 11, 2005). 
+"Disparities by Race in Heat-Related Mortality in Four US Cities: The Role of Air Conditioning Prevalence"
+. 
+Journal of Urban Health: Bulletin of the New York Academy of Medicine
+. 
+82
+ (2): 
+191–
+197. 
+doi
+:
+10.1093/jurban/jti043
+. 
+PMC
+ 
+3456567
+. 
+PMID
+ 
+15888640
+.
+
+1
+ 
+2
+ 
+Sampson, Natalie R.; Gronlund, Carina J.; Buxton, Miatta A.; Catalano, Linda; White-Newsome, Jalonne L.; Conlon, Kathryn C.; O’Neill, Marie S.; McCormick, Sabrina; Parker, Edith A. (April 1, 2013). 
+"Staying cool in a changing climate: Reaching vulnerable populations during heat events"
+. 
+Global Environmental Change
+. 
+23
+ (2): 
+475–
+484. 
+Bibcode
+:
+2013GEC....23..475S
+. 
+doi
+:
+10.1016/j.gloenvcha.2012.12.011
+. 
+ISSN
+ 
+0959-3780
+. 
+PMC
+ 
+5784212
+. 
+PMID
+ 
+29375195
+.
+
+↑
+ 
+"The trouble with air conditioning: 'Damned if you do, damned if you don't'
+"
+. 
+WBUR
+. July 3, 2024
+. Retrieved 
+August 14,
+ 2025
+.
+
+↑
+ 
+Badger, Emily (August 16, 2024). 
+"How Air-Conditioning Made Us Expect Arizona to Feel the Same as Maine"
+. 
+The New York Times
+. Retrieved 
+August 14,
+ 2025
+.
+
+↑
+ 
+Niktash, Amirreza; Huynh, B. Phuoc (July 2–4, 2014). 
+Simulation and Analysis of Ventilation Flow Through a Room Caused by a Two-sided Windcatcher Using a LES Method
+ 
+(PDF)
+. World Congress on Engineering. 
+Lecture Notes in Engineering and Computer Science
+. Vol.
+ 
+2. London. 
+eISSN
+ 
+2078-0966
+. 
+ISBN
+ 
+978-9881925350
+. 
+ISSN
+ 
+2078-0958
+. 
+Archived
+ 
+(PDF)
+ from the original on April 26, 2018
+. Retrieved 
+May 13,
+ 2021
+.
+
+↑
+ 
+Zhang, Chen; Kazanci, Ongun Berk; Levinson, Ronnen; Heiselberg, Per; Olesen, Bjarne W.; Chiesa, Giacomo; Sodagar, Behzad; Ai, Zhengtao; Selkowitz, Stephen; Zinzi, Michele; Mahdavi, Ardeshir (November 15, 2021). 
+"Resilient cooling strategies – A critical review and qualitative assessment"
+. 
+Energy and Buildings
+. 
+251
+ 111312. 
+Bibcode
+:
+2021EneBu.25111312Z
+. 
+doi
+:
+10.1016/j.enbuild.2021.111312
+. 
+hdl
+:
+2117/363031
+. 
+ISSN
+ 
+0378-7788
+.
+
+↑
+ 
+Linden, P. F. (1999). "The Fluid Mechanics of Natural Ventilation". 
+Annual Review of Fluid Mechanics
+. 
+31
+: 
+201–
+238. 
+Bibcode
+:
+1999AnRFM..31..201L
+. 
+doi
+:
+10.1146/annurev.fluid.31.1.201
+.
+
+1
+ 
+2
+ 
+3
+ 
+Santamouris, M.; Asimakoupolos, D. (1996). 
+Passive cooling of buildings
+ (1st
+ 
+ed.). London: James & James (Science Publishers) Ltd. 
+ISBN
+ 
+978-1-873936-47-4
+.
+
+↑
+ 
+Leo Samuel, D.G.; Shiva Nagendra, S.M.; Maiya, M.P. (August 2013). "Passive alternatives to mechanical air conditioning of building: A review". 
+Building and Environment
+. 
+66
+: 
+54–
+64. 
+Bibcode
+:
+2013BuEnv..66...54S
+. 
+doi
+:
+10.1016/j.buildenv.2013.04.016
+.
+
+↑
+ 
+M.j, Limb (January 1, 1998). 
+"BIB 08: An Annotated Bibliography: Passive Cooling Technology for Office Buildings in Hot Dry and Temperate Climates"
+.
+
+↑
+ 
+Niles, Philip; Kenneth, Haggard (1980). 
+Passive Solar Handbook
+. California Energy Resources Conservation. 
+ASIN
+ 
+B001UYRTMM
+.
+
+↑
+ 
+"Cooling: The hidden threat for climate change and sustainable goals"
+. 
+phys.org
+. Retrieved 
+September 18,
+ 2021
+.
+
+↑
+ 
+Ford, Brian (September 2001). "Passive downdraught evaporative cooling: principles and practice". 
+Arq: Architectural Research Quarterly
+. 
+5
+ (3): 
+271–
+280. 
+doi
+:
+10.1017/S1359135501001312
+. 
+ISSN
+ 
+1474-0516
+. 
+S2CID
+ 
+110209529
+.
+
+↑
+ 
+Givoni, Baruch (1994). 
+Passive and Low Energy Cooling of Buildings
+ (1st
+ 
+ed.). New York, NY: John Wiley & Sons, Inc. 
+ISBN
+ 
+978-0-471-28473-4
+.
+
+↑
+ 
+Raman, Aaswath P.; Anoma, Marc Abou; Zhu, Linxiao; Rephaeli, Eden; Fan, Shanhui (November 2014). "Passive radiative cooling below ambient air temperature under direct sunlight". 
+Nature
+. 
+515
+ (7528): 
+540–
+544. 
+Bibcode
+:
+2014Natur.515..540R
+. 
+doi
+:
+10.1038/nature13883
+. 
+PMID
+ 
+25428501
+.
+
+1
+ 
+2
+ 
+Chen, Meijie; Pang, Dan; Chen, Xingyu; Yan, Hongjie; Yang, Yuan (2022). 
+"Passive daytime radiative cooling: Fundamentals, material designs, and applications"
+. 
+EcoMat
+. 
+4
+ e12153. 
+doi
+:
+10.1002/eom2.12153
+. 
+S2CID
+ 
+240331557
+. 
+Passive daytime radiative cooling (PDRC) dissipates terrestrial heat to the extremely cold outer space without using any energy input or producing pollution. It has the potential to simultaneously alleviate the two major problems of energy crisis and global warming.
+
+1
+ 
+2
+ 
+Bijarniya, Jay Prakash; Sarkar, Jahar; Maiti, Pralay (November 2020). "Review on passive daytime radiative cooling: Fundamentals, recent researches, challenges and opportunities". 
+Renewable and Sustainable Energy Reviews
+. 
+133
+ 110263. 
+Bibcode
+:
+2020RSERv.13310263B
+. 
+doi
+:
+10.1016/j.rser.2020.110263
+. 
+S2CID
+ 
+224874019
+.
+
+↑
+ 
+Mokhtari, Reza; Ulpiani, Giulia; Ghasempour, Roghayeh (July 2022). "The Cooling Station: Combining hydronic radiant cooling and daytime radiative cooling for urban shelters". 
+Applied Thermal Engineering
+. 
+211
+ 118493. 
+Bibcode
+:
+2022AppTE.21118493M
+. 
+doi
+:
+10.1016/j.applthermaleng.2022.118493
+.
+
+↑
+ 
+Yang, Yuan; Zhang, Yifan (July 2020). 
+"Passive daytime radiative cooling: Principle, application, and economic analysis"
+. 
+MRS Energy & Sustainability
+. 
+7
+ (1) 18. 
+doi
+:
+10.1557/mre.2020.18
+.
+
+↑
+ 
+Miranda, Nicole D.; Renaldi, Renaldi; Khosla, Radhika; McCulloch, Malcolm D. (October 2021). 
+"Bibliometric analysis and landscape of actors in passive cooling research"
+. 
+Renewable and Sustainable Energy Reviews
+. 
+149
+ 111406. 
+Bibcode
+:
+2021RSERv.14911406M
+. 
+doi
+:
+10.1016/j.rser.2021.111406
+.
+
+1
+ 
+2
+ 
+Needham, Joseph; Wang, Ling (1991). 
+Science and Civilisation in China, Volume 4: Physics and Physical Technology, Part 2, Mechanical Engineering
+. Cambridge University Press. 
+ISBN
+ 
+978-0521058032
+. 
+OCLC
+ 
+468144152
+.
+
+↑
+ 
+Dalley, Stephanie
+ (2002). 
+Mari and Karana: Two Old Babylonian Cities
+ (2nd
+ 
+ed.). Piscataway, New Jersey: Gorgias Press. p.
+ 
+91. 
+ISBN
+ 
+978-1931956024
+. 
+OCLC
+ 
+961899663
+. 
+Archived
+ from the original on January 29, 2021
+. Retrieved 
+May 13,
+ 2021
+.
+
+↑
+ 
+Nagengast, Bernard (February 1999). 
+"Comfort from a Block of Ice: A History of Comfort Cooling Using Ice"
+ 
+(PDF)
+. 
+ASHRAE Journal
+. 
+41
+ (2): 49. 
+ISSN
+ 
+0001-2491
+. 
+Archived
+ 
+(PDF)
+ from the original on May 13, 2021
+. Retrieved 
+May 13,
+ 2021
+.
+
+↑
+ 
+Bahadori, Mehdi N. (February 1978). "Passive Cooling Systems in Iranian Architecture". 
+Scientific American
+. 
+238
+ (2): 
+144–
+154. 
+Bibcode
+:
+1978SciAm.238b.144B
+. 
+doi
+:
+10.1038/SCIENTIFICAMERICAN0278-144
+.
+
+↑
+ 
+Smith, Shane (2000). 
+Greenhouse Gardener's Companion: Growing Food and Flowers in Your Greenhouse Or Sunspace
+. Illustrated by Marjorie C. Leggitt (illustrated, revised
+ 
+ed.). Golden, Colorado: Fulcrum Publishing. p.
+ 
+62. 
+ISBN
+ 
+978-1555914509
+. 
+OCLC
+ 
+905564174
+. 
+Archived
+ from the original on May 13, 2021
+. Retrieved 
+August 25,
+ 2020
+.
+
+↑
+ 
+"The geopolitics of air-conditioning"
+. 
+The Economist
+. 
+ISSN
+ 
+0013-0613
+. Retrieved 
+July 27,
+ 2026
+. 
+..... electricity firms, which are mostly state-owned in places like India, Pakistan and Bangladesh, sink deeper into debt when they make loss-making spot purchases in response to spikes in electricity demand. ....... In poor countries, most of which are in hot climates, the politics of ac will get a lot stickier. Both their populations and their governments face formidable budget constraints when adopting cooling technology: ac units are expensive, energy is often expensive, and upgrading grids is expensive.
+
+↑
+ 
+"The geopolitics of air-conditioning"
+. 
+The Economist
+. 
+ISSN
+ 
+0013-0613
+. Retrieved 
+July 27,
+ 2026
+. 
+.... in cities across Pakistan and Bangladesh, protesters blocked roads and surrounded electricity offices during weeks of power cuts in temperatures as hot as 45°C. ... In May power cuts during a heatwave in India led to similar protests in some rural villages, ...
+
+↑
+ 
+E; l; e; a; n; o; r; B; e (July 25, 2026). 
+"The cooling crisis: How climate change forced air conditioning onto France's agenda"
+. 
+NPR
+. Retrieved 
+July 27,
+ 2026
+.
+
+↑
+ 
+"The geopolitics of air-conditioning"
+. 
+The Economist
+. 
+ISSN
+ 
+0013-0613
+. Retrieved 
+July 27,
+ 2026
+. 
+... many deaths are from the lack of ac. The International Energy Agency notes that just 23% of European households have an ac unit.
+
+↑
+ 
+Spain, S. M. C. (June 11, 2026). 
+"Air conditioning and climate change: necessary or incompatible?"
+. 
+Science Media Centre
+. Retrieved 
+July 27,
+ 2026
+.
+
+↑
+ 
+"Singapore dials down on air-con as oil crunch grips Asia"
+. 
+www.bbc.com
+. April 9, 2026
+. Retrieved 
+July 2,
+ 2026
+.
+
+↑
+ 
+"Hong Kong helpers urge employers to relax 'air-con ban' in heatwave"
+. 
+South China Morning Post
+. June 3, 2026
+. Retrieved 
+July 2,
+ 2026
+.
+
+↑
+ 
+Daily, Seoul Economic (June 2, 2026). 
+"Japan Faces Air Conditioner Shortage as Heat, Regulation, Supply Crunch Collide"
+. 
+Seoul Economic Daily
+. Retrieved 
+July 2,
+ 2026
+.
+
+↑
+ 
+Daily, The Chosun (December 16, 2025). 
+"Climate Ministry Pushes Heat Pumps for Decarbonization"
+. 
+The Chosun Daily
+. Retrieved 
+July 2,
+ 2026
+.
+
+External links
+[
+edit
+]
+
+Wikimedia Commons has media related to 
+Air conditioners
+.
+
+Look up 
+Cassette air conditioner
+ in Wiktionary, the free dictionary.
+
+Wikiversity has learning resources about 
+Refrigeration and air conditioning
+
+U.S. patent 808,897
+ Carrier's original patent
+
+U.S. patent 1,172,429
+
+U.S. patent 2,363,294
+
+Artificial Cold
+. Munn & Company. August 28, 1880.
+
+The Presidential Cold Air Machine
+. Munn & Company. August 6, 1881.
+
+Ductless Mini-Split Air Conditioners
+, US 
+energy.gov
+
+Ahn, Yoonjung; Uejio, Christopher K. (October 31, 2025). 
+A Comprehensive Dataset of Residential Air Conditioning Prevalence in the Continental United States
+ (Technical report). Vol.
+ 
+12. US: Scientific Data. 
+doi
+:
+10.1038/s41597-025-06104-3
+. 1717
+. Retrieved 
+November 3,
+ 2025
+.
+
+Croome, Derek J., 
+The History of Air Conditioning and Ventilation
+ 
+(PDF)
+, UK: University of Reading
+, retrieved 
+July 15,
+ 2026
+
+v
+t
+e
+Heating, ventilation, and air conditioning
+Fundamental 
+concepts
+
+Air changes per hour
+ (ACH)
+
+Bake-out
+
+Building envelope
+
+Convection
+
+Dilution
+
+Domestic energy consumption
+
+Enthalpy
+
+Fluid dynamics
+
+Gas compressor
+
+Heat pump and refrigeration cycle
+
+Heat transfer
+
+Humidity
+
+Infiltration
+
+Latent heat
+
+Noise control
+
+Outgassing
+
+Particulates
+
+Psychrometrics
+
+Sensible heat
+
+Stack effect
+
+Thermal comfort
+
+Thermal destratification
+
+Thermal mass
+
+Thermodynamics
+
+Vapour pressure of water
+
+Technology
+
+Absorption–compression heat pump
+
+Absorption refrigerator
+
+Air barrier
+
+Air conditioning
+
+Antifreeze
+
+Automobile air conditioning
+
+Autonomous building
+
+Building insulation materials
+
+Central heating
+
+Central solar heating
+
+Chilled beam
+
+Chilled water
+
+Constant air volume
+ (CAV)
+
+Coolant
+
+Cross ventilation
+
+Dedicated outdoor air system
+ (DOAS)
+
+Deep water source cooling
+
+Demand controlled ventilation
+ (DCV)
+
+Displacement ventilation
+
+District cooling
+
+District heating
+
+Electric heating
+
+Energy recovery ventilation
+ (ERV)
+
+Firestop
+
+Forced-air
+
+Forced-air gas
+
+Free cooling
+
+Heat recovery ventilation
+ (HRV)
+
+Hybrid heat
+
+Hydronics
+
+Ice storage air conditioning
+
+Kitchen ventilation
+
+Mixed-mode ventilation
+
+Microgeneration
+
+Passive cooling
+
+Passive daytime radiative cooling
+
+Passive house
+
+Passive ventilation
+
+Radiant heating and cooling
+
+Radiant cooling
+
+Radiant heating
+
+Radon mitigation
+
+Raised floor
+
+Refrigeration
+
+Renewable heat
+
+Room air distribution
+
+Solar air heat
+
+Solar combisystem
+
+Solar cooling
+
+Solar heating
+
+Thermal insulation
+
+Thermosiphon
+
+Underfloor air distribution
+
+Underfloor heating
+
+Vapor barrier
+
+Vapor-compression refrigeration
+ (VCRS)
+
+Variable air volume
+ (VAV)
+
+Variable refrigerant flow
+ (VRF)
+
+Ventilation
+
+Water heat recycling
+
+Components
+
+Air conditioner inverter
+
+Air door
+
+Air filter
+
+Air handler
+
+Air ionizer
+
+Air-mixing plenum
+
+Air purifier
+
+Air source heat pump
+
+Attic fan
+
+Automatic balancing valve
+
+Back boiler
+
+Barrier pipe
+
+Blast damper
+
+Boiler
+
+Centrifugal fan
+
+Ceramic heater
+
+Chiller
+
+Condensate pump
+
+Condenser
+
+Condensing boiler
+
+Convection heater
+
+Compressor
+
+Cooling tower
+
+Damper
+
+Dehumidifier
+
+Duct
+
+Economizer
+
+Electrostatic precipitator
+
+Evaporative cooler
+
+Evaporator
+
+Exhaust hood
+
+Expansion tank
+
+Fan
+
+Fan coil unit
+
+Fan filter unit
+
+Fan heater
+
+Fire damper
+
+Fireplace
+
+Fireplace insert
+
+Freeze stat
+
+Flue
+
+Freon
+
+Fume hood
+
+Furnace
+
+Gas compressor
+
+Gas heater
+
+Gasoline heater
+
+Grease duct
+
+Grille
+
+Ground-coupled heat exchanger
+
+Ground source heat pump
+
+Heat exchanger
+
+Heat pipe
+
+Heat pump
+
+Heating film
+
+Heating system
+
+HEPA
+
+High efficiency glandless circulating pump
+
+High-pressure cut-off switch
+
+Humidifier
+
+Infrared heater
+
+Inverter compressor
+
+Kerosene heater
+
+Louver
+
+Mechanical room
+
+Oil heater
+
+Packaged terminal air conditioner
+
+Plenum space
+
+Pressurisation ductwork
+
+Process duct work
+
+Radiator
+
+Radiator reflector
+
+Recuperator
+
+Refrigerant
+
+Register
+
+Reversing valve
+
+Run-around coil
+
+Sail switch
+
+Scroll compressor
+
+Solar chimney
+
+Solar-assisted heat pump
+
+Space heater
+
+Smoke canopy
+
+Smoke damper
+
+Smoke exhaust ductwork
+
+Thermal expansion valve
+
+Thermal wheel
+
+Thermostatic radiator valve
+
+Trickle vent
+
+Trombe wall
+
+TurboSwing
+
+Turning vanes
+
+Ultra-low particulate air
+ (ULPA)
+
+Whole-house fan
+
+Windcatcher
+
+Wood-burning stove
+
+Zone valve
+
+Measurement
+and control
+
+Air flow meter
+
+Aquastat
+
+BACnet
+
+Blower door
+
+Building automation
+
+Carbon dioxide sensor
+
+Clean air delivery rate
+ (CADR)
+
+Control valve
+
+Gas detector
+
+Home energy monitor
+
+Humidistat
+
+HVAC control system
+
+Infrared thermometer
+
+Intelligent buildings
+
+LonWorks
+
+Minimum efficiency reporting value
+ (MERV)
+
+Normal temperature and pressure
+ (NTP)
+
+OpenTherm
+
+Programmable communicating thermostat
+
+Programmable thermostat
+
+Psychrometrics
+
+Room temperature
+
+Smart thermostat
+
+Standard temperature and pressure
+ (STP)
+
+Thermographic camera
+
+Thermostat
+
+Thermostatic radiator valve
+
+Professions,
+trades,
+and services
+
+Architectural acoustics
+
+Architectural engineering
+
+Architectural technologist
+
+Building services engineering
+
+Building information modeling
+ (BIM)
+
+Deep energy retrofit
+
+Duct cleaning
+
+Duct leakage testing
+
+Environmental engineering
+
+Hydronic balancing
+
+Kitchen exhaust cleaning
+
+Mechanical engineering
+
+Mechanical, electrical, and plumbing
+
+Mold growth, assessment, and remediation
+
+Refrigerant reclamation
+
+Testing, adjusting, balancing
+
+Industry 
+organizations
+
+AHRI
+
+AMCA
+
+ASHRAE
+
+ASTM International
+
+BRE
+
+BSRIA
+
+CIBSE
+
+Institute of Refrigeration
+
+IIR
+
+LEED
+
+SMACNA
+
+UMC
+
+Health and safety
+
+Indoor air quality
+ (IAQ)
+
+Passive smoking
+
+Sick building syndrome
+ (SBS)
+
+Volatile organic compound
+ (VOC)
+
+See also
+
+ASHRAE Handbook
+
+Building science
+
+Fireproofing
+
+Glossary of HVAC terms
+
+Warm Spaces
+
+World Refrigeration Day
+
+Template:Fire protection
+
+Template:Home automation
+
+Template:Plumbing
+
+Template:Solar energy
+
+v
+t
+e
+Home appliances
+Types
+
+Air conditioner
+
+Air fryer
+
+Air ioniser
+
+Air purifier
+
+Barbecue grill
+
+Blender
+
+Immersion blender
+
+Bread machine
+
+Bug zapper
+
+Coffee percolator
+
+Clothes dryer
+
+combo
+
+Clothes iron
+
+Coffeemaker
+
+Dehumidifier
+
+Dishwasher
+
+drying cabinet
+
+Domestic robot
+
+Deep fryer
+
+Electric blanket
+
+Electric drill
+
+Electric kettle
+
+Electric knife
+
+Electric water boiler
+
+Electric heater
+
+Electric shaver
+
+Electric toothbrush
+
+Epilator
+
+Espresso machine
+
+Evaporative cooler
+
+Food processor
+
+Fan
+
+attic
+
+bladeless
+
+ceiling
+
+Fan heater
+
+window
+
+Freezer
+
+Garbage disposer
+
+Hair dryer
+
+Hair iron
+
+Humidifier
+
+Icemaker
+
+Ice cream maker
+
+Induction cooker
+
+Instant hot water dispenser
+
+Juicer
+
+Kettle
+
+Kitchen hood
+
+Kitchen stove
+
+Laundry-folding machine
+
+Lawn mower
+
+Riding mower
+
+Robotic lawn mower
+
+Leaf blower
+
+Lighter
+
+Mixer
+
+Oven
+
+Convection oven
+
+Microwave oven
+
+Pie iron
+
+Pressure cooker
+
+Refrigerator
+
+Crisper drawer
+
+smart
+
+Rice cooker
+
+Sewing machine
+
+Slow cooker
+
+Television set
+
+Toaster
+
+Vacuum cleaner
+
+central
+
+manual
+
+robotic
+
+Waffle iron
+
+Water dispenser
+
+Washing machine
+
+Washer-dryer
+
+See also
+
+Appliance plug
+
+Appliance recycling
+
+v
+t
+e
+Roofs
+Shapes
+
+Barrel roof
+
+Board roof
+
+Bochka roof
+
+Bow roof
+
+Butterfly roof
+
+Clerestory
+
+Conical roof
+
+Dome
+
+Flat roof
+
+Gable roof
+
+Gablet roof
+
+Gambrel roof
+
+Half-hipped roof
+
+Hip roof
+
+Onion dome
+
+Mansard roof
+
+Pavilion roof
+
+Saddle roof
+
+Sawtooth roof
+
+Shed roof
+
+Tented roof
+
+Elements
+
+Attic
+
+Catslide
+
+Chimney
+
+Collar beam
+
+Dormer
+
+Eaves
+
+Flashing
+
+Gable
+
+Green roof
+
+Gutter
+
+Joist
+
+Lightning rod
+
+Loft
+
+Purlin
+
+Rafter
+
+Ridge vent
+
+Roof garden
+
+Roof ridge
+
+Roof tiles
+
+Roof truss
+
+Roof window
+
+Shingles
+
+Skylight
+
+Soffit
+
+Solar panels
+
+Spire
+
+Weathervane
+
+Wind brace
+
+v
+t
+e
+Electronics
+Branches
+
+Analogue electronics
+
+Digital electronics
+
+Electronic engineering
+
+Microelectronics
+
+Optoelectronics
+
+Power electronics
+
+Printed electronics
+
+Advanced
+topics
+
+2020s in computing
+
+Atomtronics
+
+Bioelectronics
+
+List of emerging electronics
+
+Failure of electronic components
+
+Flexible electronics
+
+Low-power electronics
+
+Molecular electronics
+
+Nanoelectronics
+
+Organic electronics
+
+Photonics
+
+Piezotronics
+
+Quantum electronics
+
+Spintronics
+
+Electronic
+equipment
+
+Air conditioner
+
+Central heating
+
+Clothes dryer
+
+Computer
+/
+Notebook
+
+Camera
+
+Dishwasher
+
+Freezer
+
+Home robot
+
+Home cinema
+
+Home theater PC
+
+Information technology
+
+Cooker
+
+Microwave oven
+
+Mobile phone
+
+Networking hardware
+
+Portable media player
+
+Radio
+
+Refrigerator
+
+Robotic vacuum cleaner
+
+Tablet
+
+Telephone
+
+Television
+
+Water heater
+
+Video game console
+
+Washing machine
+
+Applications
+
+Audio equipment
+
+Automotive electronics
+
+Avionics
+
+Control system
+
+Data acquisition
+
+e-book
+
+e-health
+
+Electromagnetic warfare
+
+Electronics industry
+
+Embedded system
+
+Home appliance
+
+Home automation
+
+Integrated circuit
+
+Home appliance
+
+Consumer electronics
+
+Major appliance
+
+Small appliance
+
+Marine electronics
+
+Microwave technology
+
+Military electronics
+
+Multimedia
+
+Nuclear electronics
+
+Open-source hardware
+
+Professional eletronics
+
+Radar
+ and 
+Radio navigation
+
+Radio electronics
+
+Terahertz technology
+
+Wired
+ and 
+Wireless
+ Communications
+
+Authority control databases
+ 
+International
+GND
+National
+Czech Republic
+
+Retrieved from "
+https://en.wikipedia.org/w/index.php?title=Air_conditioning&oldid=1386226742
+"
+
+Categories
+: 
+1902 introductions
+American inventions
+Ancient Egyptian technology
+Ancient Roman technology
+Building automation
+Cooling technology
+Gas technologies
+Home appliances
+Climate change feedbacks
+Hidden categories: 
+Articles with short description
+Short description is different from Wikidata
+Use mdy dates from February 2024
+Pages using multiple image with auto scaled images
+Articles containing potentially dated statements from 2022
+All articles containing potentially dated statements
+Webarchive template wayback links
+Pages with non-numeric formatnum arguments
+Articles containing potentially dated statements from 2016
+Articles containing potentially dated statements from 2015
+Articles containing potentially dated statements from 2025
+All articles with unsourced statements
+Articles with unsourced statements from May 2021
+Articles with unsourced statements from November 2023
+Articles with unsourced statements from May 2019
+Articles with unsourced statements from May 2023
+Articles containing potentially dated statements from 2007
+CS1 maint: article number as page number
+Wikipedia articles needing clarification from July 2026
+Articles with excerpts
+Articles with unsourced statements from June 2026
+Articles containing Chinese-language text
+Commons category link is locally defined

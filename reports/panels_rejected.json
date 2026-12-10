@@ -1,0 +1,55 @@
+[
+ {
+  "component_id": "piston",
+  "system": "engine",
+  "title": "Piston",
+  "status": "draft",
+  "text": "The piston is a solid metal plug that slides up and down inside the engine's cylinder. It fits closely enough to seal the combustion chamber while still moving freely. In a diesel engine, the piston rises to squeeze the trapped air, and the heat of that compression is enough to ignite the fuel when it is squirted in at the top of the stroke [1]. The expanding gases then force the piston down, and on its way back up it pushes out the burned gas through the exhaust valve [1]. This up-and-down motion is turned into rotation by the crankshaft. Because the piston works under intense heat and pressure, it can wear or suffer damage over time. Common problems include worn piston rings, which let oil into the chamber and reduce compression, and cracks or scoring on the piston itself. A damaged piston can cause poor running, smoke, or a misfire. [2]",
+  "support": 0.25,
+  "key_claims": [
+   "The piston slides inside the cylinder and seals the combustion chamber.",
+   "In a diesel engine, the piston compresses air until it is hot enough to ignite the fuel [1].",
+   "Expanding gases force the piston down, and its upward travel pushes out exhaust gas [1].",
+   "Worn rings or a cracked or scored piston can cause poor running, smoke, or a misfire."
+  ],
+  "sources": [
+   {
+    "url": "https://www.howacarworks.com/basics/how-a-diesel-engine-works",
+    "host": "howacarworks.com"
+   },
+   {
+    "url": "https://www.howacarworks.com/basics/how-a-diesel-engine-works",
+    "host": "howacarworks.com"
+   }
+  ],
+  "ok": false
+ },
+ {
+  "component_id": "damper",
+  "system": "suspension",
+  "title": "Shock absorber",
+  "status": "draft",
+  "text": "A shock absorber is a suspension part that controls spring movement and helps keep the tires in contact with the road. It works by turning the energy of bumps and body motion into heat inside a hydraulic damper, instead of letting the car bounce freely [2]. Some designs add an air chamber to carry load and adjust height [3]. Early cars used friction disk dampers, which mainly damped down oscillation and gave only limited shock absorption [1]. Modern shock absorbers can wear out, leak fluid, or lose their damping effect, which can cause a bouncy ride, poor handling, and uneven tire wear. Worn mounts or a damaged body can also cause clunks and looseness. Air-assisted types can develop leaks in the air chamber or lines, affecting ride height and load support [3]. Regenerative shock absorbers that capture energy are still in development and are not yet common in production vehicles [2].",
+  "support": 0.38,
+  "key_claims": [
+   "A shock absorber controls spring movement and helps keep tires in contact with the road.",
+   "It converts bump energy into heat inside a hydraulic damper rather than letting the car bounce freely.",
+   "Worn or leaking shock absorbers can cause a bouncy ride, poor handling, and uneven tire wear."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Friction_disk_shock_absorber",
+    "host": "en.wikipedia.org"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Regenerative_shock_absorber",
+    "host": "en.wikipedia.org"
+   },
+   {
+    "url": "https://archive.org/download/tm-9-8000-principles-of-automotive-vehicles-1985/TM9-8000_Principles_of_automotive_vehicles_1985_djvu.txt",
+    "host": "archive.org"
+   }
+  ],
+  "ok": false
+ }
+]

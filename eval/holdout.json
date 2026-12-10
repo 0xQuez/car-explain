@@ -1,0 +1,22 @@
+[
+ "abs-failure",
+ "alternator-function",
+ "anti-roll-bar-failure",
+ "brake-booster-failure",
+ "brake-disc-role",
+ "brakes-overview",
+ "camshaft-failure",
+ "cv-joint-role",
+ "engine-overview",
+ "fuel-tank-role",
+ "injectors-function",
+ "master-cylinder-role",
+ "muffler-failure",
+ "o2-sensor-failure",
+ "oil-filter-function",
+ "spark-plug-role",
+ "torque-converter-function",
+ "torque-converter-role",
+ "turbo-function",
+ "wheel-rim-function"
+]

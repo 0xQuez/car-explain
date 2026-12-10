@@ -1,0 +1,1010 @@
+{
+  "version": "0.1.0",
+  "vehicle": {
+    "name": "Generic front-engine, front-wheel-drive internal-combustion sedan (2020 Toyota Corolla class)",
+    "why": "Most-produced layout worldwide. Every system exists on it in a conventional form. Abstract labels stay generic so the KB also answers for other ICE cars.",
+    "excluded": [
+      "hybrid/electric drivetrains",
+      "diesel-specific aftertreatment",
+      "manual-transmission variants beyond one reference article"
+    ]
+  },
+  "systems": [
+    {
+      "id": "engine",
+      "name": "Engine",
+      "summary": "Converts fuel chemical energy into rotational torque. Includes the short block, cylinder head, valvetrain, and the four-stroke cycle.",
+      "queries": [
+        "internal combustion engine",
+        "four-stroke engine",
+        "engine block",
+        "cylinder head",
+        "valvetrain",
+        "poppet valve",
+        "overhead camshaft",
+        "crankshaft",
+        "piston",
+        "connecting rod",
+        "flywheel",
+        "engine knocking",
+        "compression ratio",
+        "camshaft"
+      ],
+      "components": [
+        {
+          "id": "engine-block",
+          "name": "Engine block",
+          "aliases": [
+            "cylinder block",
+            "short block"
+          ]
+        },
+        {
+          "id": "cylinder-head",
+          "name": "Cylinder head",
+          "aliases": [
+            "head gasket"
+          ]
+        },
+        {
+          "id": "piston",
+          "name": "Piston",
+          "aliases": [
+            "piston ring",
+            "piston crown"
+          ],
+          "symptoms": [
+            "piston slap",
+            "oil consumption",
+            "blow-by",
+            "ring wear",
+            "scuffed piston"
+          ]
+        },
+        {
+          "id": "connecting-rod",
+          "name": "Connecting rod",
+          "aliases": [
+            "conrod",
+            "wrist pin"
+          ],
+          "symptoms": [
+            "rod knock",
+            "bent rod",
+            "rod bearing"
+          ]
+        },
+        {
+          "id": "crankshaft",
+          "name": "Crankshaft",
+          "aliases": [
+            "main bearing",
+            "counterweight"
+          ],
+          "symptoms": [
+            "main bearing knock",
+            "rod knock",
+            "crankshaft play"
+          ]
+        },
+        {
+          "id": "camshaft",
+          "name": "Camshaft",
+          "aliases": [
+            "overhead cam",
+            "DOHC",
+            "SOHC"
+          ],
+          "symptoms": [
+            "worn lobes",
+            "cam lobe",
+            "lifter noise",
+            "camshaft sensor"
+          ]
+        },
+        {
+          "id": "valves",
+          "name": "Valves and valvetrain",
+          "aliases": [
+            "poppet valve",
+            "rocker arm",
+            "valve spring",
+            "valve lifter"
+          ],
+          "symptoms": [
+            "valve noise",
+            "burnt valve",
+            "valve seat",
+            "lifter tick",
+            "valve float"
+          ]
+        },
+        {
+          "id": "flywheel",
+          "name": "Flywheel",
+          "aliases": [
+            "flexplate",
+            "dual-mass flywheel"
+          ]
+        },
+        {
+          "id": "engine-mount",
+          "name": "Engine mount",
+          "aliases": [
+            "motor mount"
+          ]
+        }
+      ],
+      "group": "powertrain",
+      "overview": {
+        "id": "engine-overview",
+        "name": "Engine overview",
+        "summary": "Converts fuel chemical energy into rotational torque. Includes the short block, cylinder head, valvetrain, and the four-stroke cycle."
+      }
+    },
+    {
+      "id": "fuel-system",
+      "name": "Fuel and Air Delivery",
+      "summary": "Stores fuel, meters it, and mixes it with air at the correct ratio for combustion.",
+      "queries": [
+        "fuel injection",
+        "fuel pump",
+        "fuel tank",
+        "carburetor",
+        "air filter",
+        "throttle",
+        "mass flow sensor",
+        "air-fuel ratio",
+        "fuel rail",
+        "gasoline direct injection",
+        "intake manifold",
+        "turbocharger",
+        "supercharger",
+        "intercooler"
+      ],
+      "components": [
+        {
+          "id": "fuel-tank",
+          "name": "Fuel tank",
+          "aliases": [
+            "gas tank",
+            "evaporative emission"
+          ]
+        },
+        {
+          "id": "fuel-pump",
+          "name": "Fuel pump",
+          "aliases": [
+            "in-tank pump",
+            "high-pressure pump"
+          ],
+          "symptoms": [
+            "no start",
+            "low fuel pressure",
+            "whining pump",
+            "fuel starvation"
+          ]
+        },
+        {
+          "id": "injectors",
+          "name": "Fuel injectors",
+          "aliases": [
+            "injector",
+            "direct injection",
+            "port injection"
+          ],
+          "symptoms": [
+            "misfire",
+            "rough idle",
+            "injector clog",
+            "fuel smell"
+          ]
+        },
+        {
+          "id": "throttle-body",
+          "name": "Throttle body",
+          "aliases": [
+            "butterfly valve",
+            "drive-by-wire"
+          ]
+        },
+        {
+          "id": "intake-manifold",
+          "name": "Intake manifold",
+          "aliases": [
+            "plenum",
+            "runner"
+          ]
+        },
+        {
+          "id": "air-filter",
+          "name": "Air filter",
+          "aliases": [
+            "airbox"
+          ]
+        },
+        {
+          "id": "maf-sensor",
+          "name": "Mass airflow sensor",
+          "aliases": [
+            "MAF",
+            "mass flow sensor"
+          ]
+        },
+        {
+          "id": "turbo",
+          "name": "Turbocharger",
+          "aliases": [
+            "wastegate",
+            "boost pressure",
+            "supercharger"
+          ]
+        }
+      ],
+      "group": "powertrain",
+      "overview": {
+        "id": "fuel-system-overview",
+        "name": "Fuel and Air Delivery overview",
+        "summary": "Stores fuel, meters it, and mixes it with air at the correct ratio for combustion."
+      }
+    },
+    {
+      "id": "ignition",
+      "name": "Ignition",
+      "summary": "Creates the high-voltage spark that starts combustion at the right instant.",
+      "queries": [
+        "ignition system",
+        "spark plug",
+        "ignition coil",
+        "distributor",
+        "ignition timing",
+        "engine control unit",
+        "knock sensor",
+        "crankshaft position sensor"
+      ],
+      "components": [
+        {
+          "id": "spark-plug",
+          "name": "Spark plug",
+          "aliases": [
+            "electrode gap",
+            "heat range"
+          ],
+          "symptoms": [
+            "fouled plug",
+            "misfire",
+            "plug gap",
+            "spark knock"
+          ]
+        },
+        {
+          "id": "ignition-coil",
+          "name": "Ignition coil",
+          "aliases": [
+            "coil-on-plug",
+            "coil pack"
+          ]
+        },
+        {
+          "id": "distributor",
+          "name": "Distributor",
+          "aliases": [
+            "rotor",
+            "ignition lead"
+          ]
+        },
+        {
+          "id": "ecu",
+          "name": "Engine control unit",
+          "aliases": [
+            "ECU",
+            "ECM",
+            "PCM",
+            "engine control module"
+          ]
+        }
+      ],
+      "group": "powertrain",
+      "overview": {
+        "id": "ignition-overview",
+        "name": "Ignition overview",
+        "summary": "Creates the high-voltage spark that starts combustion at the right instant."
+      }
+    },
+    {
+      "id": "cooling",
+      "name": "Cooling and Lubrication",
+      "summary": "Removes combustion heat and keeps moving surfaces separated by an oil film.",
+      "queries": [
+        "internal combustion engine cooling",
+        "radiator",
+        "thermostat",
+        "water pump",
+        "coolant",
+        "motor oil",
+        "oil pump",
+        "oil filter",
+        "dry sump",
+        "head gasket"
+      ],
+      "components": [
+        {
+          "id": "radiator",
+          "name": "Radiator",
+          "aliases": [
+            "cooling fan",
+            "expansion tank"
+          ],
+          "symptoms": [
+            "clogged radiator",
+            "coolant leak",
+            "overheating"
+          ]
+        },
+        {
+          "id": "water-pump",
+          "name": "Water pump",
+          "aliases": [
+            "coolant pump"
+          ],
+          "symptoms": [
+            "weep hole",
+            "coolant leak",
+            "pump bearing",
+            "water pump noise"
+          ]
+        },
+        {
+          "id": "thermostat",
+          "name": "Thermostat",
+          "aliases": [
+            "coolant temperature"
+          ],
+          "symptoms": [
+            "stuck open",
+            "stuck closed",
+            "overheating",
+            "no heat"
+          ]
+        },
+        {
+          "id": "oil-pump",
+          "name": "Oil pump",
+          "aliases": [
+            "sump",
+            "oil pan"
+          ]
+        },
+        {
+          "id": "oil-filter",
+          "name": "Oil filter",
+          "aliases": [
+            "oil change",
+            "bypass valve"
+          ]
+        }
+      ],
+      "group": "powertrain",
+      "overview": {
+        "id": "cooling-overview",
+        "name": "Cooling and Lubrication overview",
+        "summary": "Removes combustion heat and keeps moving surfaces separated by an oil film."
+      }
+    },
+    {
+      "id": "exhaust",
+      "name": "Exhaust and Emissions",
+      "summary": "Carries burned gas away, silences it, and converts regulated pollutants.",
+      "queries": [
+        "exhaust system",
+        "catalytic converter",
+        "muffler",
+        "oxygen sensor",
+        "exhaust gas recirculation",
+        "particulate matter",
+        "nitrogen oxide",
+        "evaporative emissions control",
+        "diesel particulate filter"
+      ],
+      "components": [
+        {
+          "id": "exhaust-manifold",
+          "name": "Exhaust manifold",
+          "aliases": [
+            "header",
+            "downpipe"
+          ]
+        },
+        {
+          "id": "catalytic-converter",
+          "name": "Catalytic converter",
+          "aliases": [
+            "three-way catalyst",
+            "cat"
+          ]
+        },
+        {
+          "id": "muffler",
+          "name": "Muffler",
+          "aliases": [
+            "silencer",
+            "resonator"
+          ]
+        },
+        {
+          "id": "o2-sensor",
+          "name": "Oxygen sensor",
+          "aliases": [
+            "lambda sensor",
+            "O2 sensor"
+          ]
+        },
+        {
+          "id": "egr",
+          "name": "Exhaust gas recirculation",
+          "aliases": [
+            "EGR valve"
+          ]
+        }
+      ],
+      "group": "powertrain",
+      "overview": {
+        "id": "exhaust-overview",
+        "name": "Exhaust and Emissions overview",
+        "summary": "Carries burned gas away, silences it, and converts regulated pollutants."
+      }
+    },
+    {
+      "id": "transmission",
+      "name": "Transmission and Clutch",
+      "summary": "Matches engine speed to road speed through selectable gear ratios.",
+      "queries": [
+        "transmission (mechanical device)",
+        "automatic transmission",
+        "manual transmission",
+        "continuously variable transmission",
+        "clutch",
+        "torque converter",
+        "gear train",
+        "epicyclic gearing",
+        "dual-clutch transmission",
+        "transmission fluid"
+      ],
+      "components": [
+        {
+          "id": "clutch",
+          "name": "Clutch",
+          "aliases": [
+            "pressure plate",
+            "friction disc",
+            "release bearing"
+          ],
+          "symptoms": [
+            "clutch slip",
+            "clutch judder",
+            "slipping clutch"
+          ]
+        },
+        {
+          "id": "torque-converter",
+          "name": "Torque converter",
+          "aliases": [
+            "stator",
+            "lock-up clutch"
+          ],
+          "symptoms": [
+            "converter shudder",
+            "stall speed",
+            "shudder at low speed"
+          ]
+        },
+        {
+          "id": "gearbox",
+          "name": "Gearbox",
+          "aliases": [
+            "gear ratio",
+            "synchro",
+            "planetary gearset"
+          ],
+          "symptoms": [
+            "gear whine",
+            "hard shifting",
+            "slipping transmission",
+            "transmission slip"
+          ]
+        },
+        {
+          "id": "cvt",
+          "name": "Continuously variable transmission",
+          "aliases": [
+            "CVT",
+            "variator",
+            "belt and pulley"
+          ]
+        },
+        {
+          "id": "differential",
+          "name": "Differential",
+          "aliases": [
+            "final drive",
+            "ring and pinion"
+          ],
+          "symptoms": [
+            "differential whine",
+            "diff whine",
+            "differential leak"
+          ]
+        }
+      ],
+      "group": "powertrain",
+      "overview": {
+        "id": "transmission-overview",
+        "name": "Transmission and Clutch overview",
+        "summary": "Matches engine speed to road speed through selectable gear ratios."
+      }
+    },
+    {
+      "id": "drivetrain",
+      "name": "Drivetrain and Axles",
+      "summary": "Delivers torque from the transmission to the wheels while allowing suspension travel and steering.",
+      "queries": [
+        "drivetrain",
+        "driveshaft",
+        "constant-velocity joint",
+        "axle",
+        "half shaft",
+        "limited-slip differential",
+        "four-wheel drive",
+        "all-wheel drive",
+        "universal joint"
+      ],
+      "components": [
+        {
+          "id": "driveshaft",
+          "name": "Driveshaft",
+          "aliases": [
+            "prop shaft",
+            "propshaft"
+          ]
+        },
+        {
+          "id": "cv-joint",
+          "name": "Constant-velocity joint",
+          "aliases": [
+            "CV joint",
+            "boot"
+          ]
+        },
+        {
+          "id": "half-shaft",
+          "name": "Half shaft",
+          "aliases": [
+            "axle shaft"
+          ],
+          "symptoms": [
+            "clicking on turns",
+            "torn boot",
+            "cv click",
+            "axle click"
+          ]
+        },
+        {
+          "id": "lsd",
+          "name": "Limited-slip differential",
+          "aliases": [
+            "LSD",
+            "open differential",
+            "locking differential"
+          ]
+        }
+      ],
+      "group": "powertrain",
+      "overview": {
+        "id": "drivetrain-overview",
+        "name": "Drivetrain and Axles overview",
+        "summary": "Delivers torque from the transmission to the wheels while allowing suspension travel and steering."
+      }
+    },
+    {
+      "id": "suspension",
+      "name": "Suspension and Steering",
+      "summary": "Carries the body, absorbs road input, and keeps the tires in contact with the road while pointing them.",
+      "queries": [
+        "car suspension",
+        "MacPherson strut",
+        "double wishbone suspension",
+        "coil spring",
+        "shock absorber",
+        "anti-roll bar",
+        "control arm",
+        "wheel alignment",
+        "steering",
+        "rack and pinion",
+        "power steering",
+        "caster angle",
+        "unsprung mass"
+      ],
+      "components": [
+        {
+          "id": "spring",
+          "name": "Coil spring",
+          "aliases": [
+            "leaf spring",
+            "spring rate"
+          ]
+        },
+        {
+          "id": "damper",
+          "name": "Shock absorber",
+          "aliases": [
+            "damper",
+            "strut",
+            "gas charge"
+          ]
+        },
+        {
+          "id": "control-arm",
+          "name": "Control arm",
+          "aliases": [
+            "A-arm",
+            "wishbone",
+            "ball joint",
+            "bushing"
+          ]
+        },
+        {
+          "id": "anti-roll-bar",
+          "name": "Anti-roll bar",
+          "aliases": [
+            "sway bar",
+            "stabilizer bar"
+          ]
+        },
+        {
+          "id": "steering-rack",
+          "name": "Steering rack",
+          "aliases": [
+            "rack and pinion",
+            "tie rod"
+          ]
+        },
+        {
+          "id": "steering-column",
+          "name": "Steering column",
+          "aliases": [
+            "steering wheel",
+            "electric power steering"
+          ]
+        }
+      ],
+      "group": "chassis",
+      "overview": {
+        "id": "suspension-overview",
+        "name": "Suspension and Steering overview",
+        "summary": "Carries the body, absorbs road input, and keeps the tires in contact with the road while pointing them."
+      }
+    },
+    {
+      "id": "brakes",
+      "name": "Brakes",
+      "summary": "Converts kinetic energy to heat to slow the car, with hydraulic force multiplication and anti-lock control.",
+      "queries": [
+        "brake",
+        "disc brake",
+        "drum brake",
+        "anti-lock braking system",
+        "hydraulic brake",
+        "brake pad",
+        "brake fluid",
+        "vacuum servo",
+        "electronic stability control",
+        "regenerative brake",
+        "brake fade"
+      ],
+      "components": [
+        {
+          "id": "brake-disc",
+          "name": "Brake disc",
+          "aliases": [
+            "rotor",
+            "vented disc",
+            "caliper"
+          ],
+          "symptoms": [
+            "warped rotor",
+            "brake pulsation",
+            "rotor scoring",
+            "judder"
+          ]
+        },
+        {
+          "id": "brake-pad",
+          "name": "Brake pad",
+          "aliases": [
+            "friction material",
+            "brake shoe"
+          ],
+          "symptoms": [
+            "brake squeal",
+            "brake grinding",
+            "pad wear",
+            "brake noise"
+          ]
+        },
+        {
+          "id": "master-cylinder",
+          "name": "Master cylinder",
+          "aliases": [
+            "brake fluid reservoir",
+            "proportioning valve"
+          ]
+        },
+        {
+          "id": "brake-booster",
+          "name": "Brake booster",
+          "aliases": [
+            "vacuum servo",
+            "servo"
+          ]
+        },
+        {
+          "id": "abs",
+          "name": "Anti-lock braking system",
+          "aliases": [
+            "ABS",
+            "wheel speed sensor",
+            "hydraulic modulator"
+          ]
+        }
+      ],
+      "group": "chassis",
+      "overview": {
+        "id": "brakes-overview",
+        "name": "Brakes overview",
+        "summary": "Converts kinetic energy to heat to slow the car, with hydraulic force multiplication and anti-lock control."
+      }
+    },
+    {
+      "id": "electrical",
+      "name": "Electrical System",
+      "summary": "Stores, generates, and distributes electrical power, and carries the control network between modules.",
+      "queries": [
+        "automotive battery",
+        "lead–acid battery",
+        "alternator",
+        "starter motor",
+        "car electrical system",
+        "CAN bus",
+        "fuse",
+        "automotive electronics",
+        "voltage regulator",
+        "wire harness"
+      ],
+      "components": [
+        {
+          "id": "battery",
+          "name": "12 V battery",
+          "aliases": [
+            "lead-acid",
+            "AGM",
+            "cold cranking"
+          ],
+          "symptoms": [
+            "dead battery",
+            "will not start",
+            "battery drain",
+            "won't start"
+          ]
+        },
+        {
+          "id": "alternator",
+          "name": "Alternator",
+          "aliases": [
+            "generator",
+            "rectifier",
+            "voltage regulator"
+          ],
+          "symptoms": [
+            "battery light",
+            "charging system",
+            "not charging",
+            "alternator whine"
+          ]
+        },
+        {
+          "id": "starter",
+          "name": "Starter motor",
+          "aliases": [
+            "solenoid",
+            "starter ring gear"
+          ],
+          "symptoms": [
+            "click no crank",
+            "slow crank",
+            "starter solenoid",
+            "no crank"
+          ]
+        },
+        {
+          "id": "can-bus",
+          "name": "CAN bus",
+          "aliases": [
+            "CAN",
+            "LIN bus",
+            "serial bus"
+          ]
+        },
+        {
+          "id": "fuse-box",
+          "name": "Fuse box",
+          "aliases": [
+            "fuse",
+            "relay"
+          ]
+        }
+      ],
+      "group": "electrical",
+      "overview": {
+        "id": "electrical-overview",
+        "name": "Electrical System overview",
+        "summary": "Stores, generates, and distributes electrical power, and carries the control network between modules."
+      }
+    },
+    {
+      "id": "body-safety",
+      "name": "Body, Structure and Safety",
+      "summary": "Carries all loads, protects occupants in a crash, and manages climate and visibility.",
+      "queries": [
+        "vehicle frame",
+        "unibody",
+        "crumple zone",
+        "seat belt",
+        "airbag",
+        "car safety",
+        "automotive lighting",
+        "automotive air conditioning",
+        "windshield",
+        "crash test"
+      ],
+      "components": [
+        {
+          "id": "unibody",
+          "name": "Unibody structure",
+          "aliases": [
+            "monocoque",
+            "chassis",
+            "subframe"
+          ]
+        },
+        {
+          "id": "crumple-zone",
+          "name": "Crumple zone",
+          "aliases": [
+            "impact structure",
+            "crash box"
+          ]
+        },
+        {
+          "id": "seatbelt",
+          "name": "Seat belt",
+          "aliases": [
+            "pretensioner",
+            "load limiter"
+          ]
+        },
+        {
+          "id": "airbag",
+          "name": "Airbag",
+          "aliases": [
+            "SRS",
+            "supplemental restraint"
+          ]
+        },
+        {
+          "id": "hvac",
+          "name": "HVAC system",
+          "aliases": [
+            "air conditioning",
+            "compressor",
+            "evaporator",
+            "cabin filter"
+          ]
+        }
+      ],
+      "group": "body",
+      "overview": {
+        "id": "body-safety-overview",
+        "name": "Body, Structure and Safety overview",
+        "summary": "Carries all loads, protects occupants in a crash, and manages climate and visibility."
+      }
+    },
+    {
+      "id": "wheels-tires",
+      "name": "Wheels and Tires",
+      "summary": "The only contact patch with the road. Generates grip, carries load, and damps small inputs.",
+      "queries": [
+        "tire",
+        "wheel",
+        "tire code",
+        "tire tread",
+        "rolling resistance",
+        "wheel alignment",
+        "tire-pressure monitoring system",
+        "contact patch"
+      ],
+      "components": [
+        {
+          "id": "tire",
+          "name": "Tire",
+          "aliases": [
+            "tread",
+            "sidewall",
+            "carcass",
+            "radial"
+          ]
+        },
+        {
+          "id": "wheel-rim",
+          "name": "Wheel rim",
+          "aliases": [
+            "alloy wheel",
+            "steel wheel",
+            "offset"
+          ]
+        },
+        {
+          "id": "tpms",
+          "name": "Tire-pressure monitoring",
+          "aliases": [
+            "TPMS",
+            "valve stem sensor"
+          ]
+        }
+      ],
+      "group": "chassis",
+      "overview": {
+        "id": "wheels-tires-overview",
+        "name": "Wheels and Tires overview",
+        "summary": "The only contact patch with the road. Generates grip, carries load, and damps small inputs."
+      }
+    }
+  ],
+  "groups": [
+    {
+      "id": "powertrain",
+      "name": "Powertrain",
+      "systems": [
+        "engine",
+        "fuel-system",
+        "ignition",
+        "cooling",
+        "exhaust",
+        "transmission",
+        "drivetrain"
+      ]
+    },
+    {
+      "id": "chassis",
+      "name": "Chassis",
+      "systems": [
+        "suspension",
+        "brakes",
+        "wheels-tires"
+      ]
+    },
+    {
+      "id": "electrical",
+      "name": "Electrical",
+      "systems": [
+        "electrical"
+      ]
+    },
+    {
+      "id": "body",
+      "name": "Body",
+      "systems": [
+        "body-safety"
+      ]
+    }
+  ]
+}

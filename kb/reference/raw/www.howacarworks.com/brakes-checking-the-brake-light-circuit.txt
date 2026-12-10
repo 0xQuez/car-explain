@@ -1,0 +1,164 @@
+Close
+
+Basics
+
+Bodywork
+
+Brakes
+
+Electrical systems
+
+Cooling systems
+
+Accessories
+
+Engine
+
+Fuel systems
+
+Ignition System
+
+Steering
+
+Suspension
+
+Transmission
+
+Wheels and Tyres
+
+Technology
+
+Modifications
+
+Advanced Driving
+
+Enjoy a richer experience on our 
+free app!
+
+iOS
+
+Android
+
+Checking the brake light circuit
+
+in 
+Brakes
+
+A typical brake light circuit
+
+ The most common brake light switch is the simple mechanical type mounted close to the brake pedal arm. 
+
+When the pedal is depressed, the switch automatically closes to turn on the brake lights. The other type of switch works hydraulically and is operated by the pressure of fluid in the pipes when the brake is applied.
+
+As well as being a legal requirement, it is also an essential safety measure that your brake lights work correctly. Any faults in the brake lights are usually easily traced. The 
+
+circuit
+
+ itself is a simple one, controlled by a 
+
+switch
+
+ operated either directly by the brake pedal or hydraulically by the increase in 
+
+pressure
+
+ in the brake pipes.
+
+ Simple checks
+
+ Start by making a visual check on the lights. Get a helper to operate the brake pedal (with the 
+
+ignition
+
+ on). If only one light comes on, the fault is probably a blown bulb since any failure in the brake light circuit would affect .both bulbs.
+
+ Check this by taking out the bulb from the light that works and fitting it to the non-working light. Now see if the light comes on. If it doesn't, the fault lies in the light unit (see below).
+
+ The other simple check you can carry out is on the 
+
+fuse
+
+. If both lights fail to come on, the fuse may have blown. Try a new one, though a blown fuse usually means that some other circuit has also failed, which you would probably have noticed.
+
+ Test lamp check
+
+If after carrying out the above tests the lights still fail to work, you will have to check the circuit with a test lamp. But before you do this, check all the wiring connections to the brake lights, making sure the connectors are clean, free of corrosion and tight.
+
+ Attach the crocodile clip to a nearby earth and probe the bulbholder. If the lamp does not light, the problem lies further back in the circuit.
+
+ Probe the bulbholder input. If the lamp now lights the problem lies in the bulbholder; no light means you have to check further back.
+
+ Probe the switch input and output terminals. If the input terminal lights, but not the output, the switch is faulty.
+
+ Find which fuse governs the brake light circuit and check that the fuse is passing current. If it isn't, fit a new fuse.
+
+Next check the bulbholder. Remove the bulb and connect the clip of the test lamp to a good earth point. Turn on the ignition and get your helper to hold the brake pedal down.
+
+ Touch the centre contact of the bulbholder with the test lamp probe. If the test lamp lights, 
+
+current
+
+ is reaching the bulb and the fault lies with the earthing. Check and clean up the earth side of the circuit.
+
+ If the test lamp fails to light, next check if current is reaching the fuse by probing each fuse 
+terminal
+ in turn with the test lamp. If the lamp lights on the 
+
+battery
+
+ side of the fuse, the fault is in the fuse itself. But if it does not light, the fault is in the feed from the battery to the fusebox — get an auto-electrician to check and replace the wiring.
+
+ Replacing the switch
+
+ Switch check
+
+ If current is reaching the output side of the fuse, suspect a fault with the wiring to the brake switch or switch itself.
+
+ Attach the test lamp to a suitable earth and again hold the brake pedal down with the ignition on. Touch the probe of the 
+
+test light
+
+ to each of the switch terminals in turn.
+
+ If the light only illuminates on one terminal, the switch is faulty and should be adjusted or replaced. To check this, disconnect the wires to the switch and join them together. The brake lights should now come on.
+
+ If both terminals cause the lamp to light, the fault lies in the wiring between the switch and the brake lights. This should be checked along its length for any breaks or chafing where it could 
+
+short circuit
+
+.
+
+Read more
+
+Fitting new flexible brake hoses
+
+The fluid in the car's braking system runs from the 
+master cylinder
+ to the
+brakes themselves ma...
+
+Fitting new metal brake pipes
+
+Checking the condition of your car's brake pipes is a job that is all too
+easy to forget because ...
+
+Adjusting the brakes
+
+A typical 
+braking system
+ uses 
+disc brakes
+ at the front of the car and 
+drum brakes
+ at the rear.
+
+How ABS works
+
+One of the most unnerving things that can happen in motoring is that you
+brake and one or more of...
+
+We're making the ultimate video course.
+
+Start watching →
+
+You can preview the video course here

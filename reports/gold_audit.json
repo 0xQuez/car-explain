@@ -1,0 +1,4694 @@
+[
+ {
+  "id": "abs-failure",
+  "points": [
+   {
+    "text": "Base hydraulic braking remains functional after an ABS failure.",
+    "kind": "supported",
+    "overlap": 0.62,
+    "chunk": "wiki-59587#01713"
+   },
+   {
+    "text": "The ABS warning light illuminates on the dashboard.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "ref-www-aa1car-com-library-abs-bendix10-htm#03907"
+   },
+   {
+    "text": "Wheel lockup can occur during hard braking without ABS modulation.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "ref-www-aa1car-com-library-abs1-htm#04617"
+   }
+  ]
+ },
+ {
+  "id": "abs-function",
+  "points": [
+   {
+    "text": "ABS uses wheel speed sensors to detect impending wheel lockup.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "wiki-59587#01702"
+   },
+   {
+    "text": "The controller modulates brake pressure via solenoid valves.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "ref-www-aa1car-com-library-abs98-htm#03888"
+   },
+   {
+    "text": "Pressure is cycled to keep tires near peak slip and maintain steering control.",
+    "kind": "supported",
+    "overlap": 0.7,
+    "chunk": "ref-www-aa1car-com-library-abs1-htm#04616"
+   }
+  ]
+ },
+ {
+  "id": "abs-role",
+  "points": [
+   {
+    "text": "ABS prevents wheel lockup during hard braking.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-59587#01710"
+   },
+   {
+    "text": "ABS modulates brake pressure rapidly at individual wheels.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "wiki-59587#01705"
+   },
+   {
+    "text": "ABS allows the driver to steer while braking hard.",
+    "kind": "supported",
+    "overlap": 0.71,
+    "chunk": "ref-www-aa1car-com-library-abs1-htm#04628"
+   }
+  ]
+ },
+ {
+  "id": "air-filter-failure",
+  "points": [
+   {
+    "text": "Unfiltered air carries dirt and abrasive particles into the engine.",
+    "kind": "supported",
+    "overlap": 0.71,
+    "chunk": "wiki-1680877#00474"
+   },
+   {
+    "text": "Abrasive particles accelerate wear on cylinder walls, piston rings, and valves.",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#02689"
+   },
+   {
+    "text": "A clogged or failed filter can cause poor performance and reduced fuel economy.",
+    "kind": "supported",
+    "overlap": 0.78,
+    "chunk": "ref-www-aa1car-com-library-poor-fuel-economy-htm#04034"
+   }
+  ]
+ },
+ {
+  "id": "air-filter-function",
+  "points": [
+   {
+    "text": "The air filter removes dust and dirt particles from intake air.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "wiki-1680877#00459"
+   },
+   {
+    "text": "Filtered air is supplied to the engine for combustion.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "wiki-28140707#00746"
+   },
+   {
+    "text": "Contaminants are trapped in the filter media until service.",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "wiki-1680877#00474"
+   }
+  ]
+ },
+ {
+  "id": "air-filter-role",
+  "points": [
+   {
+    "text": "The air filter removes dust, dirt, and particles from the air entering the engine.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#03550"
+   },
+   {
+    "text": "Clean intake air reduces engine wear.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-1605024#00382"
+   },
+   {
+    "text": "The air filter supports proper engine operation.",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "ref-aa1car-library-cold-air-intake-htm#04773"
+   }
+  ]
+ },
+ {
+  "id": "airbag-failure",
+  "points": [
+   {
+    "text": "A failed airbag may not deploy in a crash, removing supplemental protection.",
+    "kind": "partial",
+    "overlap": 0.57,
+    "chunk": "wiki-60023#02086"
+   },
+   {
+    "text": "An airbag can deploy unexpectedly when the system has a fault.",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "ref-aa1car-library-airbag-recalls-htm#04709"
+   },
+   {
+    "text": "An airbag fault usually illuminates the airbag warning light on the dashboard.",
+    "kind": "partial",
+    "overlap": 0.57,
+    "chunk": "ref-aa1car-library-airbag-recalls-htm#04709"
+   }
+  ]
+ },
+ {
+  "id": "airbag-function",
+  "points": [
+   {
+    "text": "A crash sensor detects rapid deceleration and sends an electrical signal to the airbag module.",
+    "kind": "supported",
+    "overlap": 0.7,
+    "chunk": "wiki-60023#02098"
+   },
+   {
+    "text": "An inflator ignites a gas-generating propellant that fills the bag with nitrogen in milliseconds.",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "wiki-60023#02100"
+   },
+   {
+    "text": "Vent holes release the gas after deployment so the bag deflates and absorbs energy.",
+    "kind": "partial",
+    "overlap": 0.5,
+    "chunk": "wiki-60023#02102"
+   }
+  ]
+ },
+ {
+  "id": "airbag-role",
+  "points": [
+   {
+    "text": "The airbag inflates rapidly in a moderate-to-severe crash.",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "wiki-60023#02101"
+   },
+   {
+    "text": "The airbag cushions occupants to reduce injury from interior impacts.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "wiki-51474#02028"
+   },
+   {
+    "text": "The airbag is supplemental and works with the seat belt as the primary restraint.",
+    "kind": "supported",
+    "overlap": 0.71,
+    "chunk": "wiki-60023#02079"
+   }
+  ]
+ },
+ {
+  "id": "alternator-failure",
+  "points": [
+   {
+    "text": "A failed alternator stops charging the battery while the engine runs.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "ref-www-aa1car-com-library-battery-runs-down-htm#04201"
+   },
+   {
+    "text": "The vehicle operates on battery power alone until the battery is drained.",
+    "kind": "partial",
+    "overlap": 0.57,
+    "chunk": "ref-www-aa1car-com-library-battery-runs-down-htm#04196"
+   },
+   {
+    "text": "The battery/charge warning light usually comes on when charging stops.",
+    "kind": "supported",
+    "overlap": 0.88,
+    "chunk": "ref-www-aa1car-com-library-charging-checks-htm#04235"
+   }
+  ]
+ },
+ {
+  "id": "alternator-function",
+  "points": [
+   {
+    "text": "The rotor's spinning magnetic field induces AC voltage in the stator windings.",
+    "kind": "supported",
+    "overlap": 0.89,
+    "chunk": "wiki-223352#01899"
+   },
+   {
+    "text": "A diode rectifier converts the stator's three-phase AC output into DC.",
+    "kind": "supported",
+    "overlap": 0.89,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#03028"
+   },
+   {
+    "text": "The voltage regulator adjusts field current to keep charging voltage near 14 volts.",
+    "kind": "supported",
+    "overlap": 0.6,
+    "chunk": "ref-www-aa1car-com-library-charging-checks-htm#04230"
+   }
+  ]
+ },
+ {
+  "id": "alternator-role",
+  "points": [
+   {
+    "text": "The alternator converts engine mechanical energy into electrical energy.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-223352#01896"
+   },
+   {
+    "text": "It charges the battery while the engine runs.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "ref-www-aa1car-com-library-battery-safety-htm#04181"
+   },
+   {
+    "text": "It powers the vehicle's electrical loads during operation.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "ref-dana-spicer-axsm-0020-service-manual.pdf#07937"
+   }
+  ]
+ },
+ {
+  "id": "anti-roll-bar-failure",
+  "points": [
+   {
+    "text": "A broken anti-roll bar eliminates the torsional connection between the two sides of the axle.",
+    "kind": "supported",
+    "overlap": 0.6,
+    "chunk": "wiki-1433442#01489"
+   },
+   {
+    "text": "Body roll increases because roll stiffness at that axle is reduced.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "wiki-1433442#01491"
+   },
+   {
+    "text": "The car's cornering balance shifts, typically increasing understeer or oversteer depending on the axle affected.",
+    "kind": "partial",
+    "overlap": 0.55,
+    "chunk": "wiki-1433442#01491"
+   }
+  ]
+ },
+ {
+  "id": "anti-roll-bar-function",
+  "points": [
+   {
+    "text": "An anti-roll bar is a torsion spring linking the left and right sides of one axle.",
+    "kind": "supported",
+    "overlap": 0.82,
+    "chunk": "wiki-1433442#01489"
+   },
+   {
+    "text": "Body roll twists the bar, and its torsional resistance adds roll stiffness.",
+    "kind": "supported",
+    "overlap": 0.62,
+    "chunk": "wiki-1433442#01489"
+   },
+   {
+    "text": "The bar couples the two wheels, so a one-wheel bump affects the opposite wheel.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "wiki-426955#01407"
+   }
+  ]
+ },
+ {
+  "id": "anti-roll-bar-role",
+  "points": [
+   {
+    "text": "The anti-roll bar resists body roll in corners.",
+    "kind": "supported",
+    "overlap": 0.83,
+    "chunk": "wiki-1433442#01489"
+   },
+   {
+    "text": "It links the left and right suspension sides through a torsion spring.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-1433442#01489"
+   },
+   {
+    "text": "It transfers load between the two wheels on the same axle.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-1433442#01491"
+   }
+  ]
+ },
+ {
+  "id": "battery-failure",
+  "points": [
+   {
+    "text": "A failed 12 V battery cannot deliver enough current to crank the engine.",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "ref-www-aa1car-com-library-electrical-amp-loads-htm#04139"
+   },
+   {
+    "text": "A failed battery may not hold charge, causing no-start conditions after the vehicle sits.",
+    "kind": "partial",
+    "overlap": 0.5,
+    "chunk": "ref-NEETS%20MOD%201%20NAVEDTRA%2014173A.pdf#06158"
+   },
+   {
+    "text": "Electrical accessories and electronics can malfunction when battery voltage is insufficient.",
+    "kind": "supported",
+    "overlap": 0.71,
+    "chunk": "ref-www-aa1car-com-library-battery-runs-down-htm#04202"
+   }
+  ]
+ },
+ {
+  "id": "battery-function",
+  "points": [
+   {
+    "text": "The 12 V battery supplies DC power for engine cranking and electrical accessories.",
+    "kind": "supported",
+    "overlap": 0.78,
+    "chunk": "wiki-41228673#00023"
+   },
+   {
+    "text": "The alternator recharges the 12 V battery while the engine is running.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "ref-www-aa1car-com-library-electrical-amp-loads-htm#04139"
+   },
+   {
+    "text": "The battery stabilizes voltage for the vehicle's electrical system.",
+    "kind": "supported",
+    "overlap": 0.83,
+    "chunk": "ref-www-aa1car-com-library-battery-safety-htm#04177"
+   }
+  ]
+ },
+ {
+  "id": "battery-role",
+  "points": [
+   {
+    "text": "The 12 V battery provides the high current needed to crank the engine.",
+    "kind": "supported",
+    "overlap": 0.88,
+    "chunk": "wiki-298814#01885"
+   },
+   {
+    "text": "It powers electrical accessories when the engine is off.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "ref-www-aa1car-com-library-ignition-switch-htm#04037"
+   },
+   {
+    "text": "It stabilizes system voltage while the alternator is running.",
+    "kind": "supported",
+    "overlap": 0.83,
+    "chunk": "ref-aa1car-library-alternator-highoutput-htm#04703"
+   }
+  ]
+ },
+ {
+  "id": "body-safety-overview",
+  "points": [
+   {
+    "text": "Most cars use a unibody: panels welded into one stiff shell that carries all the loads, which is lighter than a separate chassis frame.",
+    "kind": "supported",
+    "overlap": 0.71,
+    "chunk": "wiki-11699678#01983"
+   },
+   {
+    "text": "Some vehicles use other layouts, such as a backbone chassis with a strong central tube that carries the powertrain and connects the front and rear suspension [1], or a body-on-frame design.",
+    "kind": "supported",
+    "overlap": 0.76,
+    "chunk": "wiki-11699678#01977"
+   },
+   {
+    "text": "The same shell holds the heating, ventilation and air conditioning that keep the cabin comfortable.",
+    "kind": "partial",
+    "overlap": 0.56,
+    "chunk": "extra-heater-core#02597"
+   }
+  ]
+ },
+ {
+  "id": "brake-booster-failure",
+  "points": [
+   {
+    "text": "Repair usually means replacing the booster or fixing the vacuum leak that feeds it.",
+    "kind": "absent",
+    "overlap": 0.0,
+    "chunk": ""
+   },
+   {
+    "text": "It can fail when the vacuum source leaks, when the diaphragm inside tears, or when the valve that lets air in sticks.",
+    "kind": "partial",
+    "overlap": 0.55,
+    "chunk": "ref-www-aa1car-com-library-pwrsteer-htm#03869"
+   },
+   {
+    "text": "The pedal alone cannot produce enough force to stop a car quickly, so most cars use a brake booster [1].",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "wiki-28977632#01832"
+   }
+  ]
+ },
+ {
+  "id": "brake-booster-function",
+  "points": [
+   {
+    "text": "The pressure difference across the diaphragm pushes it forward, and that push adds to your foot [1].",
+    "kind": "partial",
+    "overlap": 0.56,
+    "chunk": "wiki-2925093#01776"
+   },
+   {
+    "text": "The pedal alone cannot produce enough force to stop a car quickly, so most cars use a brake booster [1].",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "wiki-28977632#01832"
+   },
+   {
+    "text": "It is a round canister between the pedal and the master cylinder.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "ref-hcw-brakes-replacing-a-master-cylinder-and-servo-unit#05208"
+   }
+  ]
+ },
+ {
+  "id": "brake-booster-role",
+  "points": [
+   {
+    "text": "The pressure difference across the diaphragm pushes it forward, and that push adds to your foot [1].",
+    "kind": "partial",
+    "overlap": 0.56,
+    "chunk": "wiki-2925093#01776"
+   },
+   {
+    "text": "The pedal alone cannot produce enough force to stop a car quickly, so most cars use a brake booster [1].",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "wiki-28977632#01832"
+   },
+   {
+    "text": "It is a round canister between the pedal and the master cylinder.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "ref-hcw-brakes-replacing-a-master-cylinder-and-servo-unit#05208"
+   }
+  ]
+ },
+ {
+  "id": "brake-disc-failure",
+  "points": [
+   {
+    "text": "A failed disc can crack, warp, or fracture, reducing braking force at that wheel.",
+    "kind": "partial",
+    "overlap": 0.56,
+    "chunk": "ref-the-truth-about-warped-brake-rotors#08004"
+   },
+   {
+    "text": "Disc failure can cause vibration, pulling, or loss of directional control.",
+    "kind": "partial",
+    "overlap": 0.5,
+    "chunk": "ref-www-aa1car-com-library-abs1-htm#04616"
+   },
+   {
+    "text": "A cracked or deeply scored disc must be replaced, not resurfaced.",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "ref-www-aa1car-com-library-disc-brake-repair-htm#03775"
+   }
+  ]
+ },
+ {
+  "id": "brake-disc-function",
+  "points": [
+   {
+    "text": "Brake pads clamp the rotating disc to create friction.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "wiki-59597#01655"
+   },
+   {
+    "text": "Friction converts kinetic energy into heat that the disc dissipates.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-59722#01752"
+   },
+   {
+    "text": "The disc is mounted to the wheel hub and rotates with the wheel.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "wiki-827791#01605"
+   }
+  ]
+ },
+ {
+  "id": "brake-disc-role",
+  "points": [
+   {
+    "text": "The brake disc is the rotating friction surface that brake pads clamp on.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "wiki-65423#01641"
+   },
+   {
+    "text": "Friction between pads and disc converts kinetic energy into heat to slow the car.",
+    "kind": "supported",
+    "overlap": 0.89,
+    "chunk": "wiki-6866037#01724"
+   },
+   {
+    "text": "The disc dissipates that heat to the surrounding air.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-59722#01752"
+   }
+  ]
+ },
+ {
+  "id": "brake-pad-failure",
+  "points": [
+   {
+    "text": "A failed pad loses friction material or separates from its backing plate.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "ref-www-aa1car-com-library-disc-brake-repair-htm#03773"
+   },
+   {
+    "text": "Braking force at the affected wheel is reduced, increasing stopping distance.",
+    "kind": "supported",
+    "overlap": 0.62,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#03440"
+   },
+   {
+    "text": "Metal-on-metal contact can damage the rotor and lead to brake failure.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "ref-is-it-just-a-brake-pad-imprint-or-a-crac#08024"
+   }
+  ]
+ },
+ {
+  "id": "brake-pad-function",
+  "points": [
+   {
+    "text": "Hydraulic pressure pushes the caliper piston to clamp the pad against the disc.",
+    "kind": "supported",
+    "overlap": 0.89,
+    "chunk": "ref-www-aa1car-com-library-disc-brakes-htm#03764"
+   },
+   {
+    "text": "Friction converts kinetic energy into heat to slow the wheel.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-6866037#01724"
+   },
+   {
+    "text": "The friction material wears gradually and the backing plate carries the load.",
+    "kind": "supported",
+    "overlap": 0.62,
+    "chunk": "ref-www-aa1car-com-library-disc-brakes-htm#03762"
+   }
+  ]
+ },
+ {
+  "id": "brake-pad-role",
+  "points": [
+   {
+    "text": "Brake pads press against the brake disc or drum to create friction.",
+    "kind": "supported",
+    "overlap": 0.88,
+    "chunk": "wiki-65423#01641"
+   },
+   {
+    "text": "Friction from the pads converts kinetic energy into heat to slow the car.",
+    "kind": "supported",
+    "overlap": 0.88,
+    "chunk": "wiki-6866037#01724"
+   },
+   {
+    "text": "Brake pads wear over time and must be replaced when the friction material is worn.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-59597#01681"
+   }
+  ]
+ },
+ {
+  "id": "brakes-overview",
+  "points": [
+   {
+    "text": "Their job is to turn the car's movement into heat and get rid of that energy quickly.",
+    "kind": "absent",
+    "overlap": 0.0,
+    "chunk": ""
+   },
+   {
+    "text": "Fluid cannot compress, so the pressure arrives at every wheel almost instantly.",
+    "kind": "partial",
+    "overlap": 0.56,
+    "chunk": "wiki-2925093#01778"
+   },
+   {
+    "text": "At each wheel the pressure squeezes a pair of pads against a spinning metal disc, or pushes shoes out against a drum.",
+    "kind": "supported",
+    "overlap": 0.69,
+    "chunk": "ref-www-aa1car-com-library-2003-bf40358-htm#03877"
+   }
+  ]
+ },
+ {
+  "id": "camshaft-failure",
+  "points": [
+   {
+    "text": "A failed camshaft cannot open its valves at the correct time.",
+    "kind": "supported",
+    "overlap": 0.71,
+    "chunk": "wiki-739914#00334"
+   },
+   {
+    "text": "Affected cylinders lose compression and the engine misfires or stalls.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "ref-aa1car-library-valve-spring-diagnosis-htm#04950"
+   },
+   {
+    "text": "In interference engines, valve-to-piston contact can cause severe damage.",
+    "kind": "supported",
+    "overlap": 0.88,
+    "chunk": "ref-aa1car-library-valve-spring-diagnosis-htm#04949"
+   }
+  ]
+ },
+ {
+  "id": "camshaft-function",
+  "points": [
+   {
+    "text": "The camshaft has eccentric lobes that actuate the valves.",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "ref-aa1car-library-camshafts-htm#04783"
+   },
+   {
+    "text": "The camshaft rotates at half the speed of the crankshaft.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-4277344#00149"
+   },
+   {
+    "text": "The cam profile determines valve lift, duration, and timing.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "ref-aa1car-library-camshafts-htm#04783"
+   }
+  ]
+ },
+ {
+  "id": "camshaft-role",
+  "points": [
+   {
+    "text": "The camshaft opens and closes the engine valves.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "ref-hcw-basics-the-engine-how-the-valves-open-and-close#05037"
+   },
+   {
+    "text": "Camshaft lobes actuate lifters or followers that move the valves.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "ref-aa1car-library-camshafts-htm#04781"
+   },
+   {
+    "text": "The camshaft turns at half crankshaft speed in a four-stroke engine.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "ref-aa1car-library-camshafts-htm#04776"
+   }
+  ]
+ },
+ {
+  "id": "can-bus-failure",
+  "points": [
+   {
+    "text": "Diagnosis starts with the wiring, and repair usually means finding and fixing the bad connection or damaged wire.",
+    "kind": "partial",
+    "overlap": 0.58,
+    "chunk": "ref-www-aa1car-com-library-fuel-gauge-diagnosis-htm#04441"
+   },
+   {
+    "text": "Modern cars have dozens of computers, and wiring every one to every other one would need a huge amount of copper.",
+    "kind": "partial",
+    "overlap": 0.5,
+    "chunk": "ref-drivetrain-how-a-differential-works#05377"
+   },
+   {
+    "text": "The controller area network, or CAN bus, replaces that with two wires.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "ref-CAN_bus#08054"
+   }
+  ]
+ },
+ {
+  "id": "can-bus-function",
+  "points": [
+   {
+    "text": "Each message carries an identifier that says what it is about, not who sent it, and every computer decides for itself whether to listen.",
+    "kind": "absent",
+    "overlap": 0.27,
+    "chunk": "ref-NEETS%20MOD%2022%20NAVEDTRA%2014194A.pdf#05943"
+   },
+   {
+    "text": "Modern cars have dozens of computers, and wiring every one to every other one would need a huge amount of copper.",
+    "kind": "partial",
+    "overlap": 0.5,
+    "chunk": "ref-drivetrain-how-a-differential-works#05377"
+   },
+   {
+    "text": "The controller area network, or CAN bus, replaces that with two wires.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "ref-CAN_bus#08054"
+   }
+  ]
+ },
+ {
+  "id": "can-bus-role",
+  "points": [
+   {
+    "text": "Each message carries an identifier that says what it is about, not who sent it, and every computer decides for itself whether to listen.",
+    "kind": "absent",
+    "overlap": 0.27,
+    "chunk": "ref-NEETS%20MOD%2022%20NAVEDTRA%2014194A.pdf#05943"
+   },
+   {
+    "text": "Modern cars have dozens of computers, and wiring every one to every other one would need a huge amount of copper.",
+    "kind": "partial",
+    "overlap": 0.5,
+    "chunk": "ref-drivetrain-how-a-differential-works#05377"
+   },
+   {
+    "text": "The controller area network, or CAN bus, replaces that with two wires.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "ref-CAN_bus#08054"
+   }
+  ]
+ },
+ {
+  "id": "catalytic-converter-failure",
+  "points": [
+   {
+    "text": "A failed converter no longer converts CO, HC, and NOx, so tailpipe emissions increase.",
+    "kind": "supported",
+    "overlap": 0.7,
+    "chunk": "ref-aa1car-library-converter-htm#04799"
+   },
+   {
+    "text": "A catalyst efficiency diagnostic trouble code commonly sets and turns on the check-engine light.",
+    "kind": "supported",
+    "overlap": 0.82,
+    "chunk": "ref-aa1car-library-converter-htm#04810"
+   },
+   {
+    "text": "A broken substrate can cause rattling and exhaust restriction that reduces power.",
+    "kind": "supported",
+    "overlap": 0.62,
+    "chunk": "ref-www-aa1car-com-library-exhaust-backpressure-htm#04385"
+   }
+  ]
+ },
+ {
+  "id": "catalytic-converter-function",
+  "points": [
+   {
+    "text": "The catalyst uses platinum, palladium, and rhodium on a honeycomb substrate.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "wiki-286802#00546"
+   },
+   {
+    "text": "Carbon monoxide and hydrocarbons are oxidized into carbon dioxide and water.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#02867"
+   },
+   {
+    "text": "Nitrogen oxides are reduced into nitrogen and oxygen.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#02861"
+   }
+  ]
+ },
+ {
+  "id": "catalytic-converter-role",
+  "points": [
+   {
+    "text": "The catalytic converter converts carbon monoxide, hydrocarbons, and nitrogen oxides into less harmful gases.",
+    "kind": "supported",
+    "overlap": 0.82,
+    "chunk": "wiki-286802#00545"
+   },
+   {
+    "text": "It uses a catalyst material to promote chemical reactions in the exhaust stream.",
+    "kind": "partial",
+    "overlap": 0.5,
+    "chunk": "wiki-286802#00558"
+   },
+   {
+    "text": "It reduces harmful tailpipe emissions from the engine.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "ref-aa1car-library-converter-htm#04799"
+   }
+  ]
+ },
+ {
+  "id": "clutch-failure",
+  "points": [
+   {
+    "text": "A worn or failed clutch slips and cannot transmit full engine torque.",
+    "kind": "partial",
+    "overlap": 0.56,
+    "chunk": "ref-www-aa1car-com-library-cooling-fan-relay-problems-htm#04021"
+   },
+   {
+    "text": "Symptoms include shuddering, a burning smell, and a high engagement point.",
+    "kind": "absent",
+    "overlap": 0.38,
+    "chunk": "ref-drivetrain-how-a-cv-axle-works#05405"
+   },
+   {
+    "text": "A severely failed clutch can prevent the vehicle from moving or shifting properly.",
+    "kind": "supported",
+    "overlap": 0.62,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#03306"
+   }
+  ]
+ },
+ {
+  "id": "clutch-function",
+  "points": [
+   {
+    "text": "The clutch transmits torque by friction between a disc and the flywheel.",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "wiki-6517#01142"
+   },
+   {
+    "text": "Pressing the pedal releases clamping force so the disc slips and power is interrupted.",
+    "kind": "partial",
+    "overlap": 0.56,
+    "chunk": "ref-hcw-basics-how-a-car-clutch-works#04956"
+   },
+   {
+    "text": "Releasing the pedal re-clamps the disc to resume power flow.",
+    "kind": "partial",
+    "overlap": 0.5,
+    "chunk": "ref-hcw-basics-how-a-car-clutch-works#04956"
+   }
+  ]
+ },
+ {
+  "id": "clutch-role",
+  "points": [
+   {
+    "text": "The clutch connects and disconnects engine power to the transmission.",
+    "kind": "supported",
+    "overlap": 0.83,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#03208"
+   },
+   {
+    "text": "It lets the driver change gears and pull away from a stop.",
+    "kind": "absent",
+    "overlap": 0.0,
+    "chunk": ""
+   },
+   {
+    "text": "It allows the engine to run while the vehicle is stationary.",
+    "kind": "supported",
+    "overlap": 0.83,
+    "chunk": "wiki-6517#01141"
+   }
+  ]
+ },
+ {
+  "id": "connecting-rod-failure",
+  "points": [
+   {
+    "text": "A failed connecting rod causes sudden loss of engine power and loud knocking or impact noise.",
+    "kind": "partial",
+    "overlap": 0.5,
+    "chunk": "ref-www-aa1car-com-library-engine-noise-htm#04641"
+   },
+   {
+    "text": "The broken rod can strike the cylinder wall, block, or crankshaft and cause severe engine damage.",
+    "kind": "supported",
+    "overlap": 0.64,
+    "chunk": "ref-www-aa1car-com-library-engine-failure-gm-62-htm#04266"
+   },
+   {
+    "text": "Connecting rod failure can lock the engine or punch a hole through the engine block.",
+    "kind": "supported",
+    "overlap": 0.89,
+    "chunk": "ref-www-aa1car-com-library-engine-failure-gm-62-htm#04264"
+   }
+  ]
+ },
+ {
+  "id": "connecting-rod-function",
+  "points": [
+   {
+    "text": "The connecting rod connects the piston to the crankshaft.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "extra-connecting-rod#02510"
+   },
+   {
+    "text": "It converts reciprocating piston motion into rotating crankshaft motion.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-7249#00215"
+   },
+   {
+    "text": "The small end attaches to the piston pin and the large end to the crankshaft journal.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "ref-www-aa1car-com-library-engine-balance-htm#04319"
+   }
+  ]
+ },
+ {
+  "id": "connecting-rod-role",
+  "points": [
+   {
+    "text": "The connecting rod connects the piston to the crankshaft.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "extra-connecting-rod#02510"
+   },
+   {
+    "text": "It converts the piston's reciprocating motion into crankshaft rotation.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "extra-connecting-rod#02510"
+   },
+   {
+    "text": "It transmits combustion force from the piston to the crankshaft.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "extra-connecting-rod#02510"
+   }
+  ]
+ },
+ {
+  "id": "control-arm-failure",
+  "points": [
+   {
+    "text": "A failed control arm lets the wheel move out of its designed position.",
+    "kind": "partial",
+    "overlap": 0.56,
+    "chunk": "wiki-2793268#01504"
+   },
+   {
+    "text": "Loss of wheel location changes camber, caster, and toe.",
+    "kind": "supported",
+    "overlap": 0.71,
+    "chunk": "ref-www-aa1car-com-library-steerpul-htm#03660"
+   },
+   {
+    "text": "The vehicle can become unstable or undriveable and should not be driven.",
+    "kind": "partial",
+    "overlap": 0.4,
+    "chunk": "wiki-82916#01217"
+   }
+  ]
+ },
+ {
+  "id": "control-arm-function",
+  "points": [
+   {
+    "text": "A control arm connects the chassis to the wheel hub or knuckle.",
+    "kind": "supported",
+    "overlap": 0.71,
+    "chunk": "wiki-1108499#01498"
+   },
+   {
+    "text": "It pivots on bushings at the chassis side.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "wiki-2793268#01504"
+   },
+   {
+    "text": "It attaches to the knuckle through a ball joint.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "ref-www-aa1car-com-library-strut-suspensions-htm#03651"
+   }
+  ]
+ },
+ {
+  "id": "control-arm-role",
+  "points": [
+   {
+    "text": "The control arm links the wheel hub or knuckle to the vehicle frame.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#03431"
+   },
+   {
+    "text": "It pivots on bushings at the frame side and a ball joint at the knuckle.",
+    "kind": "supported",
+    "overlap": 0.71,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#03431"
+   },
+   {
+    "text": "It locates suspension geometry and keeps the wheel positioned during suspension travel.",
+    "kind": "supported",
+    "overlap": 0.71,
+    "chunk": "wiki-2793268#01504"
+   }
+  ]
+ },
+ {
+  "id": "cooling-overview",
+  "points": [
+   {
+    "text": "Oil does a second job: it separates moving metal surfaces, carries heat away from bearings, and holds dirt in suspension until the filter removes it.",
+    "kind": "partial",
+    "overlap": 0.41,
+    "chunk": "ref-www-aa1car-com-library-engine2t-htm#04303"
+   },
+   {
+    "text": "The coolant takes heat away and carries it to the radiator, where air passing through the fins removes it.",
+    "kind": "supported",
+    "overlap": 0.73,
+    "chunk": "wiki-21600868#00780"
+   },
+   {
+    "text": "A thermostat stays shut while the engine warms up, then opens to let coolant reach the radiator.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "extra-wax-thermostatic-element#02505"
+   }
+  ]
+ },
+ {
+  "id": "crankshaft-failure",
+  "points": [
+   {
+    "text": "A broken crankshaft stops the engine from running because the pistons can no longer drive it.",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "ref-www-aa1car-com-library-engine2-htm#04331"
+   },
+   {
+    "text": "Crankshaft failure can cause severe damage to the engine block, connecting rods, and bearings.",
+    "kind": "supported",
+    "overlap": 0.9,
+    "chunk": "ref-www-aa1car-com-library-engine-failure-gm-62-htm#04266"
+   },
+   {
+    "text": "Heavy knocking, vibration, and low oil pressure are common signs of an impending crankshaft failure.",
+    "kind": "supported",
+    "overlap": 0.64,
+    "chunk": "ref-www-aa1car-com-library-problem-engine-oil-htm#04356"
+   }
+  ]
+ },
+ {
+  "id": "crankshaft-function",
+  "points": [
+   {
+    "text": "The crankshaft converts piston reciprocating motion into rotation.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "extra-connecting-rod#02510"
+   },
+   {
+    "text": "Connecting rods link the pistons to the crank throws.",
+    "kind": "supported",
+    "overlap": 0.83,
+    "chunk": "ref-www-aa1car-com-library-engine-displacement-htm#04336"
+   },
+   {
+    "text": "Counterweights balance rotating and reciprocating forces.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "ref-www-aa1car-com-library-engine-balance-htm#04316"
+   }
+  ]
+ },
+ {
+  "id": "crankshaft-role",
+  "points": [
+   {
+    "text": "The crankshaft converts piston reciprocating motion into rotation.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "extra-connecting-rod#02510"
+   },
+   {
+    "text": "It transmits engine power to the flywheel and drivetrain.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "wiki-41228673#00060"
+   },
+   {
+    "text": "It coordinates the firing order of the cylinders.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "ref-www-aa1car-com-library-what-is-fuel-trim-htm#04100"
+   }
+  ]
+ },
+ {
+  "id": "crumple-zone-failure",
+  "points": [
+   {
+    "text": "A failed crumple zone cannot absorb crash energy through controlled deformation.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "wiki-236721#02001"
+   },
+   {
+    "text": "More crash energy is transferred to the passenger compartment and occupants.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-236721#02003"
+   },
+   {
+    "text": "Occupant deceleration forces and structural intrusion can increase.",
+    "kind": "supported",
+    "overlap": 0.83,
+    "chunk": "wiki-236721#02001"
+   }
+  ]
+ },
+ {
+  "id": "crumple-zone-function",
+  "points": [
+   {
+    "text": "Crumple zones absorb crash energy by deforming plastically.",
+    "kind": "supported",
+    "overlap": 0.71,
+    "chunk": "wiki-236721#01999"
+   },
+   {
+    "text": "Deformation increases deceleration distance and time, reducing peak forces on occupants.",
+    "kind": "supported",
+    "overlap": 0.78,
+    "chunk": "wiki-236721#02001"
+   },
+   {
+    "text": "The passenger compartment is designed as a rigid safety cell that resists deformation.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "wiki-236721#02000"
+   }
+  ]
+ },
+ {
+  "id": "crumple-zone-role",
+  "points": [
+   {
+    "text": "Crumple zones absorb kinetic energy through controlled deformation.",
+    "kind": "supported",
+    "overlap": 0.88,
+    "chunk": "wiki-236721#02001"
+   },
+   {
+    "text": "They reduce the forces transferred to the passenger compartment.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-236721#02003"
+   },
+   {
+    "text": "They extend deceleration time and distance to lower peak occupant loads.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "wiki-51474#02044"
+   }
+  ]
+ },
+ {
+  "id": "cv-joint-failure",
+  "points": [
+   {
+    "text": "A failing CV joint often makes clicking or popping noises, especially during turns.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "ref-drivetrain-how-a-cv-axle-works#05404"
+   },
+   {
+    "text": "A torn CV boot causes grease loss and contaminant entry, accelerating joint wear.",
+    "kind": "supported",
+    "overlap": 0.73,
+    "chunk": "ref-drivetrain-how-a-cv-axle-works#05406"
+   },
+   {
+    "text": "Severe CV joint failure can cause loss of drive to the wheel or joint seizure.",
+    "kind": "supported",
+    "overlap": 0.78,
+    "chunk": "ref-drivetrain-cv-joints-construction-and-failure#05338"
+   }
+  ]
+ },
+ {
+  "id": "cv-joint-function",
+  "points": [
+   {
+    "text": "A CV joint keeps the driven shaft's speed equal to the driving shaft's speed at any joint angle.",
+    "kind": "supported",
+    "overlap": 0.78,
+    "chunk": "ref-drivetrain-cv-joints-construction-and-failure#05338"
+   },
+   {
+    "text": "Balls in the Rzeppa design run in grooves in both the inner and outer races.",
+    "kind": "supported",
+    "overlap": 0.78,
+    "chunk": "ref-an-in-depth-look-at-cv-axles#07976"
+   },
+   {
+    "text": "The cage holds the balls in the plane bisecting the angle between the two shafts.",
+    "kind": "supported",
+    "overlap": 0.88,
+    "chunk": "wiki-934672#01297"
+   }
+  ]
+ },
+ {
+  "id": "cv-joint-role",
+  "points": [
+   {
+    "text": "A CV joint transmits torque through a variable angle.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "ref-what-is-a-cv-joint-and-how-does-it-work#07986"
+   },
+   {
+    "text": "It keeps output speed constant as the shaft angle changes.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "ref-drivetrain-how-power-reaches-wheels-that-move-and-steer#05351"
+   },
+   {
+    "text": "It is used on front-wheel-drive halfshafts and independent suspension driveshafts.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-1154676#01329"
+   }
+  ]
+ },
+ {
+  "id": "cvt-failure",
+  "points": [
+   {
+    "text": "A failed CVT usually causes slipping, shuddering, or loss of drive.",
+    "kind": "absent",
+    "overlap": 0.38,
+    "chunk": "wiki-609614#01140"
+   },
+   {
+    "text": "Belt or chain slip and pulley wear are common CVT failure modes.",
+    "kind": "partial",
+    "overlap": 0.56,
+    "chunk": "wiki-609614#01121"
+   },
+   {
+    "text": "CVT failures often trigger limp mode or a warning light before complete failure.",
+    "kind": "absent",
+    "overlap": 0.3,
+    "chunk": "wiki-1364923#00653"
+   }
+  ]
+ },
+ {
+  "id": "cvt-function",
+  "points": [
+   {
+    "text": "A CVT uses two variable-diameter pulleys connected by a belt or chain.",
+    "kind": "supported",
+    "overlap": 0.89,
+    "chunk": "wiki-609614#01120"
+   },
+   {
+    "text": "Changing pulley effective diameter changes the ratio continuously without fixed steps.",
+    "kind": "supported",
+    "overlap": 0.7,
+    "chunk": "wiki-609614#01140"
+   },
+   {
+    "text": "Hydraulic pressure moves the pulley sheaves to vary the ratio.",
+    "kind": "partial",
+    "overlap": 0.57,
+    "chunk": "wiki-609614#01120"
+   }
+  ]
+ },
+ {
+  "id": "cvt-role",
+  "points": [
+   {
+    "text": "A CVT transmits engine torque to the driven wheels.",
+    "kind": "supported",
+    "overlap": 0.83,
+    "chunk": "wiki-609614#01125"
+   },
+   {
+    "text": "A CVT provides a continuous, stepless range of gear ratios.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "wiki-609147#00980"
+   },
+   {
+    "text": "It lets the engine operate near an optimal speed for efficiency or power.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "wiki-609147#00971"
+   }
+  ]
+ },
+ {
+  "id": "cylinder-head-failure",
+  "points": [
+   {
+    "text": "Cylinder head failure can cause loss of compression in one or more cylinders.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "ref-aa1car-library-cylinder-head-components-htm#04791"
+   },
+   {
+    "text": "Coolant or oil leaks can occur at the failed head or gasket.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "ref-aa1car-library-coolant-leaks-htm#04649"
+   },
+   {
+    "text": "Symptoms include overheating, white exhaust smoke, and misfiring.",
+    "kind": "partial",
+    "overlap": 0.43,
+    "chunk": "ref-www-aa1car-com-library-problem-engine-smoke-htm#04368"
+   }
+  ]
+ },
+ {
+  "id": "cylinder-head-function",
+  "points": [
+   {
+    "text": "The cylinder head seals the top of the cylinders and forms the combustion chambers.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "ref-aa1car-library-cylinder-head-components-htm#04790"
+   },
+   {
+    "text": "It holds the valves, spark plugs or injectors, and often the camshaft.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#02674"
+   },
+   {
+    "text": "It controls intake and exhaust gas flow through the valves.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#02872"
+   }
+  ]
+ },
+ {
+  "id": "cylinder-head-role",
+  "points": [
+   {
+    "text": "The cylinder head seals the top of the cylinders and forms the combustion chambers.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "ref-aa1car-library-cylinder-head-components-htm#04790"
+   },
+   {
+    "text": "It holds the valves, spark plugs or injectors, and the intake and exhaust ports.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-41228673#00009"
+   },
+   {
+    "text": "It is bolted to the engine block and sealed with a head gasket.",
+    "kind": "supported",
+    "overlap": 0.83,
+    "chunk": "wiki-4510496#00141"
+   }
+  ]
+ },
+ {
+  "id": "damper-failure",
+  "points": [
+   {
+    "text": "A failed shock absorber allows the wheel to bounce repeatedly after a bump.",
+    "kind": "supported",
+    "overlap": 0.78,
+    "chunk": "ref-www-aa1car-com-library-strut-suspensions-htm#03652"
+   },
+   {
+    "text": "Loss of damping reduces tire road contact and increases stopping distance.",
+    "kind": "supported",
+    "overlap": 0.78,
+    "chunk": "ref-www-aa1car-com-library-abs1-htm#04615"
+   },
+   {
+    "text": "Excessive body pitch and roll occur during braking, acceleration, and cornering.",
+    "kind": "supported",
+    "overlap": 0.62,
+    "chunk": "wiki-426955#01381"
+   }
+  ]
+ },
+ {
+  "id": "damper-function",
+  "points": [
+   {
+    "text": "The shock absorber damps suspension motion by pushing hydraulic fluid through restrictive orifices.",
+    "kind": "partial",
+    "overlap": 0.55,
+    "chunk": "wiki-426955#01387"
+   },
+   {
+    "text": "Kinetic energy of suspension movement is converted into heat in the fluid.",
+    "kind": "supported",
+    "overlap": 0.71,
+    "chunk": "wiki-65423#01639"
+   },
+   {
+    "text": "Damping is applied in both compression and rebound strokes.",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#03379"
+   }
+  ]
+ },
+ {
+  "id": "damper-role",
+  "points": [
+   {
+    "text": "The shock absorber damps suspension spring oscillation.",
+    "kind": "supported",
+    "overlap": 0.83,
+    "chunk": "wiki-33726920#01515"
+   },
+   {
+    "text": "It converts kinetic energy into heat.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-65423#01639"
+   },
+   {
+    "text": "It helps keep the tires in contact with the road.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "ref-aa1car-library-tire-flat-htm#04846"
+   }
+  ]
+ },
+ {
+  "id": "differential-failure",
+  "points": [
+   {
+    "text": "A failed differential can cause loss of drive to one or both wheels.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "ref-dana-spicer-axsm-0020-service-manual.pdf#07950"
+   },
+   {
+    "text": "Differential failure often produces whining, clunking, or grinding noises that vary with vehicle speed.",
+    "kind": "partial",
+    "overlap": 0.45,
+    "chunk": "wiki-1022803#01276"
+   },
+   {
+    "text": "A severe differential failure can lock the axle or break components, leaving the vehicle unable to move.",
+    "kind": "partial",
+    "overlap": 0.55,
+    "chunk": "ref-dana-spicer-axsm-0020-service-manual.pdf#07940"
+   }
+  ]
+ },
+ {
+  "id": "differential-function",
+  "points": [
+   {
+    "text": "A differential allows the two driven wheels to rotate at different speeds.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "ref-drivetrain-differentials-explained#05372"
+   },
+   {
+    "text": "The ring gear drives a carrier that holds the pinion gears.",
+    "kind": "supported",
+    "overlap": 0.83,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#03285"
+   },
+   {
+    "text": "Pinion gears mesh with side gears attached to the axle shafts.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "ref-Dana-Differentials-Manual.pdf#07918"
+   }
+  ]
+ },
+ {
+  "id": "differential-role",
+  "points": [
+   {
+    "text": "The differential allows the two driven wheels to rotate at different speeds during turns.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "ref-drivetrain-differentials-explained#05372"
+   },
+   {
+    "text": "It transmits engine torque to the wheels while permitting this speed difference.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "ref-drivetrain-transfer-case-4-high-and-4-low#05388"
+   },
+   {
+    "text": "In many rear-wheel-drive cars it also changes the direction of drive by 90 degrees through the ring and pinion.",
+    "kind": "supported",
+    "overlap": 0.83,
+    "chunk": "ref-drivetrain-differential-diagram-and-function#05379"
+   }
+  ]
+ },
+ {
+  "id": "distributor-failure",
+  "points": [
+   {
+    "text": "A failed distributor stops delivering spark to the spark plugs at the correct time.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "ref-www-aa1car-com-library-no-spark-htm#04493"
+   },
+   {
+    "text": "Symptoms include misfiring, rough running, stalling, and a no-start condition.",
+    "kind": "supported",
+    "overlap": 0.62,
+    "chunk": "ref-www-aa1car-com-library-fuel-pump-diagnose-htm#04410"
+   },
+   {
+    "text": "The distributor is mechanically driven by the camshaft or oil pump shaft, so its failure can affect those components.",
+    "kind": "supported",
+    "overlap": 0.7,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#02711"
+   }
+  ]
+ },
+ {
+  "id": "distributor-function",
+  "points": [
+   {
+    "text": "The rotor rotates in sync with the engine and routes high voltage from the coil to each spark plug terminal in firing order.",
+    "kind": "supported",
+    "overlap": 0.85,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#03070"
+   },
+   {
+    "text": "Centrifugal and vacuum advance mechanisms adjust spark timing for engine speed and load.",
+    "kind": "supported",
+    "overlap": 0.9,
+    "chunk": "ref-aa1car-library-distributor-htm#04894"
+   },
+   {
+    "text": "Contact points or an electronic pickup signal the ignition coil to fire.",
+    "kind": "supported",
+    "overlap": 0.88,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#03081"
+   }
+  ]
+ },
+ {
+  "id": "distributor-role",
+  "points": [
+   {
+    "text": "The distributor sends high-voltage current to the spark plugs in the correct firing order.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "wiki-7072506#00718"
+   },
+   {
+    "text": "It contains the switching mechanism that triggers the ignition coil.",
+    "kind": "supported",
+    "overlap": 0.83,
+    "chunk": "ref-hcw-basics-how-engine-timing-works#05003"
+   },
+   {
+    "text": "Centrifugal and vacuum advance mechanisms in the distributor adjust ignition timing for speed and load.",
+    "kind": "supported",
+    "overlap": 0.9,
+    "chunk": "ref-aa1car-library-distributor-htm#04894"
+   }
+  ]
+ },
+ {
+  "id": "driveshaft-failure",
+  "points": [
+   {
+    "text": "A failed driveshaft no longer transmits torque, so the vehicle loses drive to the wheels.",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "ref-www-aa1car-com-library-steerpul-htm#03669"
+   },
+   {
+    "text": "A broken shaft or joint can swing and damage the floorpan, exhaust, or brake lines.",
+    "kind": "partial",
+    "overlap": 0.56,
+    "chunk": "ref-what-is-a-cv-joint-and-how-does-it-work#07988"
+   },
+   {
+    "text": "Vehicle may coast or stall when the driveshaft fails under load.",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "ref-www-aa1car-com-library-fuel-pump-htm#04407"
+   }
+  ]
+ },
+ {
+  "id": "driveshaft-function",
+  "points": [
+   {
+    "text": "The driveshaft carries torque from the transmission or transfer case to the differential.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "ref-drivetrain-transfer-case-4-high-and-4-low#05387"
+   },
+   {
+    "text": "Universal joints or CV joints at the ends accommodate suspension movement and driveline angle changes.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "ref-drivetrain-how-a-cv-axle-works#05404"
+   },
+   {
+    "text": "The driveshaft is balanced to avoid vibration at high speed.",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "ref-www-aa1car-com-library-engine-balance-htm#04313"
+   }
+  ]
+ },
+ {
+  "id": "driveshaft-role",
+  "points": [
+   {
+    "text": "The driveshaft carries torque from the transmission or transfer case to the differential.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "ref-drivetrain-transfer-case-4-high-and-4-low#05387"
+   },
+   {
+    "text": "The driveshaft allows for changes in angle and length as the suspension moves.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "ref-drivetrain-how-power-reaches-wheels-that-move-and-steer#05352"
+   },
+   {
+    "text": "The driveshaft rotates at high speed and must be balanced to avoid vibration.",
+    "kind": "partial",
+    "overlap": 0.57,
+    "chunk": "ref-drivetrain-cv-joints-construction-and-failure#05338"
+   }
+  ]
+ },
+ {
+  "id": "drivetrain-overview",
+  "points": [
+   {
+    "text": "The drivetrain is every part that turns the engine's power into movement of the car, apart from the engine itself: the transmission, driveshafts, differential and axles [3].",
+    "kind": "supported",
+    "overlap": 0.64,
+    "chunk": "ref-drivetrain-transfer-case-4-high-and-4-low#05387"
+   },
+   {
+    "text": "Its job is to carry turning force from the gearbox to the wheels.",
+    "kind": "absent",
+    "overlap": 0.0,
+    "chunk": ""
+   },
+   {
+    "text": "Each shaft needs joints that keep turning smoothly while the wheel steers and the suspension moves, so constant-velocity joints sit at both ends [2].",
+    "kind": "supported",
+    "overlap": 0.88,
+    "chunk": "ref-drivetrain-how-a-cv-axle-works#05408"
+   }
+  ]
+ },
+ {
+  "id": "ecu-failure",
+  "points": [
+   {
+    "text": "A failed ECU commonly causes a no-start or stall condition.",
+    "kind": "partial",
+    "overlap": 0.57,
+    "chunk": "ref-aa1car-library-torque-converters-htm#04820"
+   },
+   {
+    "text": "The check engine light typically illuminates when the ECU fails.",
+    "kind": "supported",
+    "overlap": 0.71,
+    "chunk": "ref-www-aa1car-com-library-abs-bendix10-htm#03906"
+   },
+   {
+    "text": "Diagnosis involves scanning fault codes and checking ECU power, ground, and communication circuits.",
+    "kind": "partial",
+    "overlap": 0.45,
+    "chunk": "ref-www-aa1car-com-library-transmission-ford-ax4s-htm#04575"
+   }
+  ]
+ },
+ {
+  "id": "ecu-function",
+  "points": [
+   {
+    "text": "The ECU reads sensor inputs including airflow, throttle position, oxygen, and crankshaft position.",
+    "kind": "supported",
+    "overlap": 0.6,
+    "chunk": "wiki-4707019#00482"
+   },
+   {
+    "text": "The ECU commands fuel injection quantity and ignition timing based on its calculations.",
+    "kind": "partial",
+    "overlap": 0.56,
+    "chunk": "wiki-4135552#00774"
+   },
+   {
+    "text": "Closed-loop fuel control uses oxygen sensor feedback to hold the air-fuel ratio near stoichiometric.",
+    "kind": "supported",
+    "overlap": 0.85,
+    "chunk": "wiki-1063521#00523"
+   }
+  ]
+ },
+ {
+  "id": "ecu-role",
+  "points": [
+   {
+    "text": "The ECU reads sensor inputs such as airflow, throttle position, and oxygen content.",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "wiki-4707019#00482"
+   },
+   {
+    "text": "The ECU controls fuel injection quantity and ignition timing.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "wiki-4135552#00774"
+   },
+   {
+    "text": "The ECU adjusts engine operation to meet emissions and performance targets.",
+    "kind": "supported",
+    "overlap": 0.62,
+    "chunk": "wiki-1063521#00530"
+   }
+  ]
+ },
+ {
+  "id": "egr-failure",
+  "points": [
+   {
+    "text": "EGR failure can cause rough idle, misfires, and engine knock.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "ref-aa1car-library-misfire-htm#04901"
+   },
+   {
+    "text": "A stuck-open EGR valve can cause poor running or stalling.",
+    "kind": "supported",
+    "overlap": 0.62,
+    "chunk": "ref-aa1car-library-coolant-sensors-htm#04669"
+   },
+   {
+    "text": "A stuck-closed EGR valve raises combustion temperatures and NOx emissions.",
+    "kind": "supported",
+    "overlap": 0.78,
+    "chunk": "ref-aa1car-library-egr-htm#04920"
+   }
+  ]
+ },
+ {
+  "id": "egr-function",
+  "points": [
+   {
+    "text": "EGR recirculates a portion of exhaust gas into the intake.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-158740#00943"
+   },
+   {
+    "text": "EGR lowers peak combustion temperature.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-158740#00942"
+   },
+   {
+    "text": "Lower combustion temperature reduces NOx formation.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-158740#00942"
+   }
+  ]
+ },
+ {
+  "id": "egr-role",
+  "points": [
+   {
+    "text": "EGR recirculates a portion of exhaust gas into the intake.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-158740#00943"
+   },
+   {
+    "text": "EGR lowers peak combustion temperature.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-158740#00942"
+   },
+   {
+    "text": "EGR reduces nitrogen oxide (NOx) emissions.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-158740#00940"
+   }
+  ]
+ },
+ {
+  "id": "electrical-overview",
+  "points": [
+   {
+    "text": "Turning the key closes a circuit to a starter motor, which cranks the engine at several hundred amps.",
+    "kind": "supported",
+    "overlap": 0.73,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#03068"
+   },
+   {
+    "text": "Sensors measure temperature, position, pressure and airflow, and send that information as small voltages to the engine computer.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "ref-www-aa1car-com-library-fuel-injection-basics-htm#04085"
+   },
+   {
+    "text": "Thin wires resist current more than thick ones, and the energy lost to that resistance turns into heat [3].",
+    "kind": "supported",
+    "overlap": 0.82,
+    "chunk": "ref-hcw-basics-how-car-electrical-systems-work#04985"
+   }
+  ]
+ },
+ {
+  "id": "engine-block-failure",
+  "points": [
+   {
+    "text": "A failed block can cause loss of compression, coolant leaks, or oil leaks.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "wiki-4510496#00143"
+   },
+   {
+    "text": "Coolant and oil may mix when the block cracks or warps.",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "ref-www-aa1car-com-library-radiator-repair-htm#04004"
+   },
+   {
+    "text": "A severely failed block usually requires engine replacement or rebuild.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "ref-www-aa1car-com-library-engine2-htm#04327"
+   }
+  ]
+ },
+ {
+  "id": "engine-block-function",
+  "points": [
+   {
+    "text": "The engine block houses the cylinders and supports the crankshaft.",
+    "kind": "supported",
+    "overlap": 0.83,
+    "chunk": "ref-hcw-basics-the-engine#05027"
+   },
+   {
+    "text": "It provides the structural framework that contains combustion forces.",
+    "kind": "partial",
+    "overlap": 0.5,
+    "chunk": "wiki-11699678#01988"
+   },
+   {
+    "text": "It contains coolant and oil passages for cooling and lubrication.",
+    "kind": "supported",
+    "overlap": 0.83,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#02673"
+   }
+  ]
+ },
+ {
+  "id": "engine-block-role",
+  "points": [
+   {
+    "text": "The engine block houses the cylinders and supports the crankshaft and pistons.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "ref-hcw-basics-the-engine#05027"
+   },
+   {
+    "text": "It provides the rigid structural framework that keeps internal components aligned.",
+    "kind": "absent",
+    "overlap": 0.38,
+    "chunk": "wiki-160573#01311"
+   },
+   {
+    "text": "It contains cooling passages and oil galleries for engine operation.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "wiki-41228673#00008"
+   }
+  ]
+ },
+ {
+  "id": "engine-mount-failure",
+  "points": [
+   {
+    "text": "The repair usually means replacing the mount.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "ref-www-aa1car-com-library-steerpul-htm#03669"
+   },
+   {
+    "text": "An engine mount is a block of rubber bonded between two metal plates, and one plate bolts to the engine while the other bolts to the body.",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "ref-hcw-suspension-checking-damper-units#05213"
+   },
+   {
+    "text": "An engine is heavy and it twists, and every time you press the accelerator the engine tries to rotate in the opposite direction to its spinning parts.",
+    "kind": "partial",
+    "overlap": 0.54,
+    "chunk": "ref-drivetrain-differential-diagram-and-function#05379"
+   }
+  ]
+ },
+ {
+  "id": "engine-mount-function",
+  "points": [
+   {
+    "text": "The mount holds the engine in place and absorbs that movement.",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "ref-hcw-suspension-checking-engine-dampers#05224"
+   },
+   {
+    "text": "The rubber takes the vibration that would otherwise reach the cabin, and it allows a small amount of movement so the engine does not fight the chassis.",
+    "kind": "absent",
+    "overlap": 0.38,
+    "chunk": "wiki-1153821#01485"
+   },
+   {
+    "text": "When a mount splits, the engine moves further than it should.",
+    "kind": "supported",
+    "overlap": 0.6,
+    "chunk": "ref-hcw-basics-how-a-diesel-engine-works#04964"
+   }
+  ]
+ },
+ {
+  "id": "engine-mount-role",
+  "points": [
+   {
+    "text": "The mount holds the engine in place and absorbs that movement.",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "ref-hcw-suspension-checking-engine-dampers#05224"
+   },
+   {
+    "text": "The rubber takes the vibration that would otherwise reach the cabin, and it allows a small amount of movement so the engine does not fight the chassis.",
+    "kind": "absent",
+    "overlap": 0.38,
+    "chunk": "wiki-1153821#01485"
+   },
+   {
+    "text": "When a mount splits, the engine moves further than it should.",
+    "kind": "supported",
+    "overlap": 0.6,
+    "chunk": "ref-hcw-basics-how-a-diesel-engine-works#04964"
+   }
+  ]
+ },
+ {
+  "id": "engine-overview",
+  "points": [
+   {
+    "text": "That push turns a crankshaft, and the crankshaft turns the gearbox, the driveshafts and finally the wheels.",
+    "kind": "supported",
+    "overlap": 0.71,
+    "chunk": "wiki-622145#01104"
+   },
+   {
+    "text": "The engine is the machine that turns fuel into movement.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#02818"
+   },
+   {
+    "text": "Its job is to make the turning force that the rest of the powertrain delivers to the wheels.",
+    "kind": "absent",
+    "overlap": 0.38,
+    "chunk": "wiki-14083381#01264"
+   }
+  ]
+ },
+ {
+  "id": "exhaust-manifold-failure",
+  "points": [
+   {
+    "text": "A failed exhaust manifold leaks exhaust gases, producing a ticking or tapping noise.",
+    "kind": "partial",
+    "overlap": 0.44,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#02857"
+   },
+   {
+    "text": "The leak can reduce engine performance and fuel economy and set diagnostic trouble codes.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "ref-www-aa1car-com-library-intake-valve-deposits-gdi-engines-htm#04450"
+   },
+   {
+    "text": "Hot exhaust gases escaping into the engine bay can damage nearby components.",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "wiki-7493486#00635"
+   }
+  ]
+ },
+ {
+  "id": "exhaust-manifold-function",
+  "points": [
+   {
+    "text": "The exhaust manifold collects exhaust gases from all engine cylinders.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-41228673#00011"
+   },
+   {
+    "text": "It channels the collected gases into a single outlet pipe.",
+    "kind": "partial",
+    "overlap": 0.5,
+    "chunk": "ref-hcw-bodywork-fitting-a-new-windscreen-washer-motor#05074"
+   },
+   {
+    "text": "It has one runner per cylinder and bolts to the cylinder head.",
+    "kind": "supported",
+    "overlap": 0.71,
+    "chunk": "wiki-1183175#00573"
+   }
+  ]
+ },
+ {
+  "id": "exhaust-manifold-role",
+  "points": [
+   {
+    "text": "The exhaust manifold gathers exhaust gases from all cylinders into one outlet.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "wiki-1688648#00919"
+   },
+   {
+    "text": "It bolts to the cylinder head and must seal against exhaust leaks.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "ref-aa1car-library-coolant-leaks-htm#04657"
+   },
+   {
+    "text": "It must withstand high exhaust temperatures.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "wiki-16997450#00960"
+   }
+  ]
+ },
+ {
+  "id": "exhaust-overview",
+  "points": [
+   {
+    "text": "A catalytic converter then changes the harmful parts: it turns hydrocarbons, carbon monoxide and unburnt fuel into water and carbon dioxide, and it reduces nitrogen oxides [1].",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "wiki-286802#00549"
+   },
+   {
+    "text": "The exhaust system carries burnt gas away from the engine, and it must do so quietly and cleanly.",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "wiki-1688648#00912"
+   },
+   {
+    "text": "A muffler uses chambers and absorbing material to quiet the pressure pulses.",
+    "kind": "partial",
+    "overlap": 0.5,
+    "chunk": "wiki-618731#00957"
+   }
+  ]
+ },
+ {
+  "id": "flywheel-failure",
+  "points": [
+   {
+    "text": "A failed flywheel can crack or break apart, interrupting torque transfer to the transmission.",
+    "kind": "partial",
+    "overlap": 0.44,
+    "chunk": "wiki-30859670#01251"
+   },
+   {
+    "text": "A bursting flywheel can penetrate the bellhousing and damage surrounding drivetrain components.",
+    "kind": "absent",
+    "overlap": 0.38,
+    "chunk": "wiki-6517#01150"
+   },
+   {
+    "text": "Flywheel failure typically produces abnormal noise and vibration.",
+    "kind": "partial",
+    "overlap": 0.43,
+    "chunk": "ref-www-aa1car-com-library-engine-noise-htm#04641"
+   }
+  ]
+ },
+ {
+  "id": "flywheel-function",
+  "points": [
+   {
+    "text": "The flywheel stores rotational kinetic energy.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-89480#00282"
+   },
+   {
+    "text": "It smooths torque fluctuations between power strokes.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "wiki-28140707#00745"
+   },
+   {
+    "text": "Its inertia helps the engine idle smoothly and resist stalling.",
+    "kind": "partial",
+    "overlap": 0.57,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#02773"
+   }
+  ]
+ },
+ {
+  "id": "flywheel-role",
+  "points": [
+   {
+    "text": "The flywheel stores rotational energy.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-89480#00282"
+   },
+   {
+    "text": "The flywheel smooths engine power pulses to reduce vibration.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "wiki-7249#00216"
+   },
+   {
+    "text": "The flywheel provides a friction surface for the clutch.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#03215"
+   }
+  ]
+ },
+ {
+  "id": "fuel-pump-failure",
+  "points": [
+   {
+    "text": "A failed fuel pump causes low or no fuel pressure at the injectors.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "ref-www-aa1car-com-library-fuel-pump-mechanical-htm#04396"
+   },
+   {
+    "text": "The engine will stall, sputter, or fail to start.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "ref-www-aa1car-com-library-fuel-pump-htm#04407"
+   },
+   {
+    "text": "The vehicle cannot be driven normally until the pump is replaced.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "ref-www-aa1car-com-library-problem-engine-oil-htm#04357"
+   }
+  ]
+ },
+ {
+  "id": "fuel-pump-function",
+  "points": [
+   {
+    "text": "The fuel pump moves fuel from the tank to the engine under pressure.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "ref-www-aa1car-com-library-fuel-pump-mechanical-htm#04396"
+   },
+   {
+    "text": "Electric fuel pumps are driven by an electric motor; mechanical pumps are driven by the engine camshaft.",
+    "kind": "supported",
+    "overlap": 0.88,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#02778"
+   },
+   {
+    "text": "A pressure regulator controls fuel delivery pressure and returns excess fuel to the tank.",
+    "kind": "supported",
+    "overlap": 0.88,
+    "chunk": "ref-www-aa1car-com-library-fuel-injection-toyota-htm#04112"
+   }
+  ]
+ },
+ {
+  "id": "fuel-pump-role",
+  "points": [
+   {
+    "text": "The fuel pump transfers fuel from the fuel tank to the engine.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-390319#00406"
+   },
+   {
+    "text": "It supplies fuel at the pressure and flow rate required by the fuel system.",
+    "kind": "supported",
+    "overlap": 0.71,
+    "chunk": "wiki-37161#00368"
+   },
+   {
+    "text": "Modern cars commonly use an electric fuel pump mounted in or near the tank.",
+    "kind": "supported",
+    "overlap": 0.7,
+    "chunk": "wiki-390319#00406"
+   }
+  ]
+ },
+ {
+  "id": "fuel-system-overview",
+  "points": [
+   {
+    "text": "Air enters through a filter, passes a throttle that opens as you press the pedal, and flows into a chamber shared by all cylinders.",
+    "kind": "supported",
+    "overlap": 0.69,
+    "chunk": "wiki-49209#00430"
+   },
+   {
+    "text": "Fuel is sprayed in by injectors, one per cylinder, timed to the moment the intake valve opens.",
+    "kind": "supported",
+    "overlap": 0.73,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#02778"
+   },
+   {
+    "text": "A fuel pump sends petrol from the tank to the engine bay under pressure [5].",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "ref-hcw-basics-how-a-fuel-injection-system-works#04966"
+   }
+  ]
+ },
+ {
+  "id": "fuel-tank-failure",
+  "points": [
+   {
+    "text": "A failed fuel tank can leak flammable fuel.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "wiki-1071636#00421"
+   },
+   {
+    "text": "Fuel loss can cause stalling or a no-start condition.",
+    "kind": "supported",
+    "overlap": 0.83,
+    "chunk": "ref-www-aa1car-com-library-fuel-pump-diagnose-htm#04410"
+   },
+   {
+    "text": "A leaking tank creates a fire or explosion hazard.",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "wiki-1071636#00421"
+   }
+  ]
+ },
+ {
+  "id": "fuel-tank-function",
+  "points": [
+   {
+    "text": "The fuel tank stores fuel for the engine.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "ref-aa1car-library-muffler-how-to-replace-htm#04939"
+   },
+   {
+    "text": "The fuel pump delivers fuel from the tank to the engine.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "ref-www-aa1car-com-library-fuel-pump-diagnose-htm#04417"
+   },
+   {
+    "text": "The fuel gauge sender measures the fuel level in the tank.",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "ref-hcw-basics-how-car-electrical-systems-work#04987"
+   }
+  ]
+ },
+ {
+  "id": "fuel-tank-role",
+  "points": [
+   {
+    "text": "The fuel tank stores fuel for the engine.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "ref-aa1car-library-muffler-how-to-replace-htm#04939"
+   },
+   {
+    "text": "It supplies fuel to the fuel pump and injectors.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "ref-www-aa1car-com-library-fuel-injection-basics-htm#04090"
+   },
+   {
+    "text": "It is sealed to prevent leaks and fuel evaporation.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "wiki-1071636#00414"
+   }
+  ]
+ },
+ {
+  "id": "fuse-box-failure",
+  "points": [
+   {
+    "text": "A fuse can fail by blowing from a short circuit or overload, by a loose connection causing intermittent contact, or by being replaced with the wrong rating [1][2][5].",
+    "kind": "partial",
+    "overlap": 0.57,
+    "chunk": "ref-www-aa1car-com-library-automotive-electrical-circuits-htm#04249"
+   },
+   {
+    "text": "Replacing a blown fuse with a larger one removes the protection and may damage the wiring instead.",
+    "kind": "supported",
+    "overlap": 0.6,
+    "chunk": "ref-www-aa1car-com-library-automotive-electrical-circuits-htm#04247"
+   },
+   {
+    "text": "A fuse is a deliberate weak point in a circuit.",
+    "kind": "supported",
+    "overlap": 0.6,
+    "chunk": "ref-NEETS%20MOD%203%20NAVEDTRA%2014175A.pdf#06876"
+   }
+  ]
+ },
+ {
+  "id": "fuse-box-function",
+  "points": [
+   {
+    "text": "The fuse box holds these fuses together, usually with relays beside them.",
+    "kind": "absent",
+    "overlap": 0.38,
+    "chunk": "ref-Fuse_(electrical)#08072"
+   },
+   {
+    "text": "A fuse is a deliberate weak point in a circuit.",
+    "kind": "supported",
+    "overlap": 0.6,
+    "chunk": "ref-NEETS%20MOD%203%20NAVEDTRA%2014175A.pdf#06876"
+   },
+   {
+    "text": "Current passes through a thin metal strip, and if too much current flows, the strip melts and breaks the circuit.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "ref-Fuse_(electrical)#08062"
+   }
+  ]
+ },
+ {
+  "id": "fuse-box-role",
+  "points": [
+   {
+    "text": "The fuse box holds these fuses together, usually with relays beside them.",
+    "kind": "absent",
+    "overlap": 0.38,
+    "chunk": "ref-Fuse_(electrical)#08072"
+   },
+   {
+    "text": "A fuse is a deliberate weak point in a circuit.",
+    "kind": "supported",
+    "overlap": 0.6,
+    "chunk": "ref-NEETS%20MOD%203%20NAVEDTRA%2014175A.pdf#06876"
+   },
+   {
+    "text": "Current passes through a thin metal strip, and if too much current flows, the strip melts and breaks the circuit.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "ref-Fuse_(electrical)#08062"
+   }
+  ]
+ },
+ {
+  "id": "gearbox-failure",
+  "points": [
+   {
+    "text": "A failed gearbox usually causes loss of drive or inability to select gears.",
+    "kind": "partial",
+    "overlap": 0.44,
+    "chunk": "ref-hcw-basics-how-the-transmission-works#05024"
+   },
+   {
+    "text": "Gearbox failure often produces abnormal noise, vibration, or grinding.",
+    "kind": "absent",
+    "overlap": 0.38,
+    "chunk": "wiki-1022803#01276"
+   },
+   {
+    "text": "Internal failures can cause fluid leaks, overheating, or limp mode.",
+    "kind": "partial",
+    "overlap": 0.5,
+    "chunk": "ref-www-aa1car-com-library-transmission-chrysler-45rfe-htm#04563"
+   }
+  ]
+ },
+ {
+  "id": "gearbox-function",
+  "points": [
+   {
+    "text": "A gearbox provides multiple gear ratios between the engine and the wheels.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "wiki-609147#00971"
+   },
+   {
+    "text": "Manual gearboxes use a clutch and driver-operated shift mechanism to select gears.",
+    "kind": "supported",
+    "overlap": 0.9,
+    "chunk": "wiki-7473574#01114"
+   },
+   {
+    "text": "Automatic gearboxes use planetary gearsets and hydraulically controlled clutches to shift ratios.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "wiki-334940#01021"
+   }
+  ]
+ },
+ {
+  "id": "gearbox-role",
+  "points": [
+   {
+    "text": "The gearbox changes gear ratios between the engine and the wheels.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-41620681#01258"
+   },
+   {
+    "text": "Different ratios let the engine deliver suitable torque at low speed and suitable speed at high speed.",
+    "kind": "supported",
+    "overlap": 0.7,
+    "chunk": "ref-drivetrain-transfer-case-4-high-and-4-low#05387"
+   },
+   {
+    "text": "The gearbox provides neutral and reverse gears.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "wiki-334940#01027"
+   }
+  ]
+ },
+ {
+  "id": "half-shaft-failure",
+  "points": [
+   {
+    "text": "The joint can also wear and shudder under acceleration, or clunk when load changes [3].",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "ref-drivetrain-how-a-cv-axle-works#05405"
+   },
+   {
+    "text": "The repair usually means replacing the shaft or joint and fitting a new boot.",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "ref-drivetrain-how-a-cv-axle-works#05405"
+   },
+   {
+    "text": "If ignored, the joint wears out quickly and the axle can fail [3].",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "ref-drivetrain-how-a-cv-axle-works#05405"
+   }
+  ]
+ },
+ {
+  "id": "half-shaft-function",
+  "points": [
+   {
+    "text": "The shaft carries engine torque from the transaxle to the wheel while the wheel steers and the suspension moves up and down [1].",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "ref-drivetrain-how-a-cv-axle-works#05400"
+   },
+   {
+    "text": "A tripod joint at the gearbox end lets the length change as the suspension moves [1][2].",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "ref-drivetrain-cv-joints-construction-and-failure#05337"
+   },
+   {
+    "text": "A split boot lets dirt reach the joint, and it fails soon after, usually clicking on turns [3].",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "ref-drivetrain-cv-axles-function-and-failure#05411"
+   }
+  ]
+ },
+ {
+  "id": "half-shaft-role",
+  "points": [
+   {
+    "text": "The shaft carries engine torque from the transaxle to the wheel while the wheel steers and the suspension moves up and down [1].",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "ref-drivetrain-how-a-cv-axle-works#05400"
+   },
+   {
+    "text": "A tripod joint at the gearbox end lets the length change as the suspension moves [1][2].",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "ref-drivetrain-cv-joints-construction-and-failure#05337"
+   },
+   {
+    "text": "A split boot lets dirt reach the joint, and it fails soon after, usually clicking on turns [3].",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "ref-drivetrain-cv-axles-function-and-failure#05411"
+   }
+  ]
+ },
+ {
+  "id": "hvac-failure",
+  "points": [
+   {
+    "text": "The system can fail when the heater core leaks, when the compressor stops working, or when the blend door sticks.",
+    "kind": "supported",
+    "overlap": 0.82,
+    "chunk": "extra-heater-core#02595"
+   },
+   {
+    "text": "Repair usually means replacing the faulty part, and ignoring a leaking heater core can lead to overheating.",
+    "kind": "absent",
+    "overlap": 0.0,
+    "chunk": ""
+   },
+   {
+    "text": "The heater and the air conditioner are two separate systems that share one box under the dashboard.",
+    "kind": "supported",
+    "overlap": 0.6,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#03148"
+   }
+  ]
+ },
+ {
+  "id": "hvac-function",
+  "points": [
+   {
+    "text": "The heater and the air conditioner are two separate systems that share one box under the dashboard.",
+    "kind": "supported",
+    "overlap": 0.6,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#03148"
+   },
+   {
+    "text": "The heater takes hot coolant from the engine and passes it through a small radiator called a heater core.",
+    "kind": "supported",
+    "overlap": 0.73,
+    "chunk": "extra-heater-core#02592"
+   },
+   {
+    "text": "A fan blows air over it, and the warmed air enters the cabin.",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "ref-hcw-basics-how-car-heating-and-ventilation-systems-work#04991"
+   }
+  ]
+ },
+ {
+  "id": "hvac-role",
+  "points": [
+   {
+    "text": "The heater and the air conditioner are two separate systems that share one box under the dashboard.",
+    "kind": "supported",
+    "overlap": 0.6,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#03148"
+   },
+   {
+    "text": "The heater takes hot coolant from the engine and passes it through a small radiator called a heater core.",
+    "kind": "supported",
+    "overlap": 0.73,
+    "chunk": "extra-heater-core#02592"
+   },
+   {
+    "text": "A fan blows air over it, and the warmed air enters the cabin.",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "ref-hcw-basics-how-car-heating-and-ventilation-systems-work#04991"
+   }
+  ]
+ },
+ {
+  "id": "ignition-coil-failure",
+  "points": [
+   {
+    "text": "A failed coil produces no spark for its cylinder.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "ref-www-aa1car-com-library-diagnose-buick-3800-engine-htm#04262"
+   },
+   {
+    "text": "The affected cylinder misfires or does not fire.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "ref-www-aa1car-com-library-diagnose-buick-3800-engine-htm#04262"
+   },
+   {
+    "text": "Unburned fuel can overheat and damage the catalytic converter.",
+    "kind": "supported",
+    "overlap": 0.83,
+    "chunk": "ref-aa1car-library-converter-htm#04803"
+   }
+  ]
+ },
+ {
+  "id": "ignition-coil-function",
+  "points": [
+   {
+    "text": "The ignition coil is a step-up transformer with primary and secondary windings on an iron core.",
+    "kind": "supported",
+    "overlap": 0.9,
+    "chunk": "ref-NEETS%20MOD%202%20NAVEDTRA%2014174A.pdf#06611"
+   },
+   {
+    "text": "Interrupting primary current collapses the magnetic field and induces high voltage in the secondary winding.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#03091"
+   },
+   {
+    "text": "The secondary high voltage is delivered to the spark plug to create the ignition spark.",
+    "kind": "supported",
+    "overlap": 0.88,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#03075"
+   }
+  ]
+ },
+ {
+  "id": "ignition-coil-role",
+  "points": [
+   {
+    "text": "The ignition coil steps up 12V battery voltage to high voltage for the spark plug.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "ref-www-aa1car-com-library-ignition-coils-htm#04126"
+   },
+   {
+    "text": "It is a transformer with primary and secondary windings.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "ref-NEETS%20MOD%202%20NAVEDTRA%2014174A.pdf#06612"
+   },
+   {
+    "text": "It stores energy in the primary winding and releases it through the secondary winding to create the spark.",
+    "kind": "supported",
+    "overlap": 0.78,
+    "chunk": "ref-www-aa1car-com-library-ignition-coils-htm#04127"
+   }
+  ]
+ },
+ {
+  "id": "ignition-overview",
+  "points": [
+   {
+    "text": "The coil is an electromagnetic device that converts low-tension current from the battery to high-tension current [1].",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "ref-hcw-basics-how-the-ignition-system-works#05015"
+   },
+   {
+    "text": "The ignition system generates a very high voltage from the car's 12-volt battery and sends it to each spark plug in turn, igniting the fuel-air mixture in the combustion chambers [1].",
+    "kind": "supported",
+    "overlap": 0.89,
+    "chunk": "ref-hcw-basics-how-the-ignition-system-works#05015"
+   },
+   {
+    "text": "A spark plug sits in each cylinder, and a high voltage jumps across its tip to light the mixture.",
+    "kind": "supported",
+    "overlap": 0.82,
+    "chunk": "wiki-362222#00666"
+   }
+  ]
+ },
+ {
+  "id": "injectors-failure",
+  "points": [
+   {
+    "text": "A failed injector causes a misfire in the affected cylinder.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "ref-aa1car-library-valve-spring-diagnosis-htm#04950"
+   },
+   {
+    "text": "A stuck-open injector runs rich and can overheat or damage the catalytic converter.",
+    "kind": "supported",
+    "overlap": 0.78,
+    "chunk": "wiki-1063521#00524"
+   },
+   {
+    "text": "A clogged or stuck-closed injector runs that cylinder lean and causes rough running and power loss.",
+    "kind": "partial",
+    "overlap": 0.5,
+    "chunk": "ref-aa1car-library-misfire-htm#04900"
+   }
+  ]
+ },
+ {
+  "id": "injectors-function",
+  "points": [
+   {
+    "text": "The injector is an electrically operated valve.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "wiki-37161#00357"
+   },
+   {
+    "text": "The ECU controls injector opening duration to meter fuel.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "wiki-4707019#00483"
+   },
+   {
+    "text": "Fuel is sprayed as a fine mist for good mixing.",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "ref-hcw-basics-how-a-fuel-injection-system-works#04966"
+   }
+  ]
+ },
+ {
+  "id": "injectors-role",
+  "points": [
+   {
+    "text": "Fuel injectors deliver a metered amount of fuel to the engine.",
+    "kind": "supported",
+    "overlap": 0.83,
+    "chunk": "wiki-37161#00354"
+   },
+   {
+    "text": "They atomize fuel into a fine mist for mixing with air.",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "wiki-229694#00645"
+   },
+   {
+    "text": "The engine computer controls injector pulse width to set fuel quantity.",
+    "kind": "supported",
+    "overlap": 0.78,
+    "chunk": "ref-www-aa1car-com-library-fuel-injection-basics-htm#04083"
+   }
+  ]
+ },
+ {
+  "id": "intake-manifold-failure",
+  "points": [
+   {
+    "text": "Intake manifold leaks admit unmetered air and cause a lean fuel mixture.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "ref-www-aa1car-com-library-fuel-injection-toyota-htm#04111"
+   },
+   {
+    "text": "Symptoms include rough or unstable idle, misfires, and lean-condition diagnostic codes.",
+    "kind": "supported",
+    "overlap": 0.6,
+    "chunk": "ref-aa1car-library-carburetor-htm#04749"
+   },
+   {
+    "text": "Manifolds that carry coolant can leak coolant externally or internally when they fail.",
+    "kind": "partial",
+    "overlap": 0.57,
+    "chunk": "ref-aa1car-library-coolant-leaks-htm#04648"
+   }
+  ]
+ },
+ {
+  "id": "intake-manifold-function",
+  "points": [
+   {
+    "text": "The intake manifold routes air from the throttle body to the intake ports of each cylinder.",
+    "kind": "supported",
+    "overlap": 0.88,
+    "chunk": "wiki-4707019#00484"
+   },
+   {
+    "text": "Runner length and plenum volume are tuned to balance airflow and shape the torque curve.",
+    "kind": "supported",
+    "overlap": 0.6,
+    "chunk": "wiki-1183175#00577"
+   },
+   {
+    "text": "On port fuel injection engines, the manifold holds the fuel injectors.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "ref-hcw-basics-how-a-fuel-injection-system-works#04966"
+   }
+  ]
+ },
+ {
+  "id": "intake-manifold-role",
+  "points": [
+   {
+    "text": "It routes air from the throttle body to the engine's intake ports.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "wiki-4707019#00484"
+   },
+   {
+    "text": "It distributes the charge evenly to all cylinders.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#03385"
+   },
+   {
+    "text": "On port fuel injection engines it holds the fuel injectors.",
+    "kind": "supported",
+    "overlap": 0.83,
+    "chunk": "ref-hcw-basics-how-a-fuel-injection-system-works#04966"
+   }
+  ]
+ },
+ {
+  "id": "lsd-failure",
+  "points": [
+   {
+    "text": "A failed limited-slip differential usually acts like an open differential.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "ref-drivetrain-differential-diagram-and-function#05382"
+   },
+   {
+    "text": "Traction is reduced because torque is not transferred to the wheel with grip.",
+    "kind": "supported",
+    "overlap": 0.71,
+    "chunk": "ref-how-brake-based-traction-control-helps-a#08030"
+   },
+   {
+    "text": "Symptoms can include clunking or whining noises from the differential.",
+    "kind": "partial",
+    "overlap": 0.5,
+    "chunk": "wiki-1022803#01276"
+   }
+  ]
+ },
+ {
+  "id": "lsd-function",
+  "points": [
+   {
+    "text": "A limited-slip differential limits the speed difference between the two driven wheels.",
+    "kind": "supported",
+    "overlap": 0.89,
+    "chunk": "wiki-727020#01342"
+   },
+   {
+    "text": "It transfers torque to the wheel with more traction when one wheel slips.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "ref-how-brake-based-traction-control-helps-a#08029"
+   },
+   {
+    "text": "It still permits some wheel speed difference during normal cornering.",
+    "kind": "supported",
+    "overlap": 0.71,
+    "chunk": "ref-drivetrain-differentials-explained#05372"
+   }
+  ]
+ },
+ {
+  "id": "lsd-role",
+  "points": [
+   {
+    "text": "A limited-slip differential permits different wheel speeds while limiting the speed difference between driven wheels.",
+    "kind": "supported",
+    "overlap": 0.82,
+    "chunk": "wiki-727020#01347"
+   },
+   {
+    "text": "It redirects torque toward the wheel with more traction when a wheel slips.",
+    "kind": "supported",
+    "overlap": 0.83,
+    "chunk": "ref-aa1car-library-torque-converters-htm#04816"
+   },
+   {
+    "text": "An open differential sends torque to the wheel with less resistance, unlike a limited-slip unit.",
+    "kind": "supported",
+    "overlap": 0.82,
+    "chunk": "ref-how-brake-based-traction-control-helps-a#08029"
+   }
+  ]
+ },
+ {
+  "id": "maf-sensor-failure",
+  "points": [
+   {
+    "text": "A failed MAF sensor causes the ECU to lose its intake air mass measurement.",
+    "kind": "supported",
+    "overlap": 0.7,
+    "chunk": "ref-aa1car-library-air-temp-sensors-htm#04690"
+   },
+   {
+    "text": "The ECU substitutes a default or calculated airflow value from throttle position and engine speed.",
+    "kind": "partial",
+    "overlap": 0.5,
+    "chunk": "wiki-4707019#00482"
+   },
+   {
+    "text": "Symptoms include rough idle, hesitation, poor acceleration, and incorrect fuel mixture.",
+    "kind": "supported",
+    "overlap": 0.7,
+    "chunk": "ref-aa1car-library-carburetor-honda-keihin-htm#04761"
+   }
+  ]
+ },
+ {
+  "id": "maf-sensor-function",
+  "points": [
+   {
+    "text": "The MAF sensor measures the mass of air entering the engine.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "extra-mass-flow-sensor#02527"
+   },
+   {
+    "text": "Hot-wire and hot-film MAF sensors use the cooling effect of airflow on a heated element.",
+    "kind": "supported",
+    "overlap": 0.73,
+    "chunk": "extra-mass-flow-sensor#02530"
+   },
+   {
+    "text": "The sensor sends a signal proportional to air mass flow to the engine control unit.",
+    "kind": "supported",
+    "overlap": 0.9,
+    "chunk": "extra-mass-flow-sensor#02527"
+   }
+  ]
+ },
+ {
+  "id": "maf-sensor-role",
+  "points": [
+   {
+    "text": "The mass airflow sensor measures the mass of air entering the engine.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "ref-www-aa1car-com-library-how-fuel-injection-affects-emissions-htm#03978"
+   },
+   {
+    "text": "Its signal is used by the engine control unit to calculate fuel delivery.",
+    "kind": "supported",
+    "overlap": 0.88,
+    "chunk": "wiki-65639408#00398"
+   },
+   {
+    "text": "It helps maintain the correct air-fuel ratio for combustion.",
+    "kind": "supported",
+    "overlap": 0.71,
+    "chunk": "ref-www-aa1car-com-library-air-fuel-ratios-htm#04067"
+   }
+  ]
+ },
+ {
+  "id": "master-cylinder-failure",
+  "points": [
+   {
+    "text": "A failed master cylinder cannot build normal hydraulic pressure.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "ref-www-aa1car-com-library-trailer-brakes-htm#04498"
+   },
+   {
+    "text": "The brake pedal may feel spongy or sink to the floor.",
+    "kind": "supported",
+    "overlap": 0.83,
+    "chunk": "ref-www-aa1car-com-library-abs-kelseyhayes-htm#03956"
+   },
+   {
+    "text": "Split or dual-circuit brake systems can retain partial braking after a master cylinder failure.",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "wiki-2925093#01774"
+   }
+  ]
+ },
+ {
+  "id": "master-cylinder-function",
+  "points": [
+   {
+    "text": "The master cylinder converts mechanical pedal force into hydraulic pressure.",
+    "kind": "supported",
+    "overlap": 0.88,
+    "chunk": "wiki-8835696#01787"
+   },
+   {
+    "text": "A piston displaces brake fluid from the reservoir into the brake lines.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "ref-www-aa1car-com-library-2004-ic30444-htm#03817"
+   },
+   {
+    "text": "Tandem master cylinders use two separate circuits for redundancy.",
+    "kind": "supported",
+    "overlap": 0.88,
+    "chunk": "wiki-2925093#01774"
+   }
+  ]
+ },
+ {
+  "id": "master-cylinder-role",
+  "points": [
+   {
+    "text": "The master cylinder converts pedal force into hydraulic pressure.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-8835696#01787"
+   },
+   {
+    "text": "It pressurizes the brake fluid in the braking system.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-1338292#01807"
+   },
+   {
+    "text": "The pressure is sent through brake lines to the wheel brakes.",
+    "kind": "supported",
+    "overlap": 0.83,
+    "chunk": "wiki-2925093#01777"
+   }
+  ]
+ },
+ {
+  "id": "muffler-failure",
+  "points": [
+   {
+    "text": "A failed muffler often produces noticeably louder exhaust noise.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "ref-aa1car-library-performance-mufflers-htm#04943"
+   },
+   {
+    "text": "Internal baffles can break loose and cause rattling or buzzing.",
+    "kind": "partial",
+    "overlap": 0.43,
+    "chunk": "ref-www-aa1car-com-library-charging-checks-htm#04238"
+   },
+   {
+    "text": "A blocked or restricted muffler can reduce engine power and raise backpressure.",
+    "kind": "supported",
+    "overlap": 0.62,
+    "chunk": "ref-aa1car-library-performance-mufflers-htm#04943"
+   }
+  ]
+ },
+ {
+  "id": "muffler-function",
+  "points": [
+   {
+    "text": "The muffler reduces exhaust noise by dissipating and canceling pressure waves.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "wiki-1688648#00923"
+   },
+   {
+    "text": "Internal chambers and perforated tubes direct exhaust flow and attenuate sound.",
+    "kind": "partial",
+    "overlap": 0.56,
+    "chunk": "wiki-1688648#00923"
+   },
+   {
+    "text": "Sound-absorbing material inside the muffler helps dampen high-frequency noise.",
+    "kind": "supported",
+    "overlap": 0.7,
+    "chunk": "ref-aa1car-library-performance-mufflers-htm#04943"
+   }
+  ]
+ },
+ {
+  "id": "muffler-role",
+  "points": [
+   {
+    "text": "The muffler reduces engine exhaust noise.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-618731#00958"
+   },
+   {
+    "text": "It uses chambers, baffles, and perforated tubes to cancel and absorb sound.",
+    "kind": "supported",
+    "overlap": 0.62,
+    "chunk": "wiki-1688648#00923"
+   },
+   {
+    "text": "It routes exhaust gases away from the vehicle.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#02633"
+   }
+  ]
+ },
+ {
+  "id": "o2-sensor-failure",
+  "points": [
+   {
+    "text": "The engine computer loses accurate air-fuel ratio feedback.",
+    "kind": "supported",
+    "overlap": 0.88,
+    "chunk": "ref-www-aa1car-com-library-what-is-fuel-trim-htm#04098"
+   },
+   {
+    "text": "Fuel control reverts to open-loop operation using default values.",
+    "kind": "partial",
+    "overlap": 0.56,
+    "chunk": "wiki-286802#00552"
+   },
+   {
+    "text": "Symptoms include poor fuel economy, rough running, and higher emissions.",
+    "kind": "absent",
+    "overlap": 0.0,
+    "chunk": ""
+   }
+  ]
+ },
+ {
+  "id": "o2-sensor-function",
+  "points": [
+   {
+    "text": "The sensor generates a voltage by comparing exhaust oxygen to ambient air oxygen.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "wiki-1063521#00531"
+   },
+   {
+    "text": "The engine control unit uses the sensor signal to adjust fuel delivery.",
+    "kind": "supported",
+    "overlap": 0.89,
+    "chunk": "ref-www-aa1car-com-library-fuel-injection-basics-htm#04083"
+   },
+   {
+    "text": "A switching oxygen sensor output toggles between about 0.1 V and 0.9 V.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "wiki-286802#00569"
+   }
+  ]
+ },
+ {
+  "id": "o2-sensor-role",
+  "points": [
+   {
+    "text": "The oxygen sensor measures oxygen in the exhaust gas.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-1063521#00520"
+   },
+   {
+    "text": "It sends a voltage signal to the engine control unit.",
+    "kind": "supported",
+    "overlap": 0.83,
+    "chunk": "wiki-65639408#00398"
+   },
+   {
+    "text": "The ECU uses the signal to adjust the air-fuel mixture.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-1063521#00523"
+   }
+  ]
+ },
+ {
+  "id": "oil-filter-failure",
+  "points": [
+   {
+    "text": "A failed filter can bypass unfiltered oil through its relief valve.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#02850"
+   },
+   {
+    "text": "Contaminated oil circulating through the engine accelerates wear on bearings and moving parts.",
+    "kind": "supported",
+    "overlap": 0.9,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#02878"
+   },
+   {
+    "text": "External leakage or bypass can cause oil pressure loss and severe engine damage.",
+    "kind": "supported",
+    "overlap": 0.7,
+    "chunk": "wiki-4510496#00142"
+   }
+  ]
+ },
+ {
+  "id": "oil-filter-function",
+  "points": [
+   {
+    "text": "The oil filter traps contaminants like metal particles, dirt, and sludge from the engine oil.",
+    "kind": "supported",
+    "overlap": 0.7,
+    "chunk": "wiki-216189#00822"
+   },
+   {
+    "text": "Oil flows through the filter medium, which captures particles while clean oil passes to engine components.",
+    "kind": "partial",
+    "overlap": 0.58,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#02732"
+   },
+   {
+    "text": "A bypass valve opens when the filter is clogged or oil is too thick to maintain oil flow.",
+    "kind": "supported",
+    "overlap": 0.7,
+    "chunk": "ref-www-aa1car-com-library-engine-noise-htm#04637"
+   }
+  ]
+ },
+ {
+  "id": "oil-filter-role",
+  "points": [
+   {
+    "text": "The oil filter traps solid contaminants from the engine oil.",
+    "kind": "supported",
+    "overlap": 0.83,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#02879"
+   },
+   {
+    "text": "It protects engine components from abrasive wear.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#02849"
+   },
+   {
+    "text": "It keeps the oil clean between oil changes.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "ref-hcw-transmission-how-to-check-and-change-automatic-transmission-fluid#05313"
+   }
+  ]
+ },
+ {
+  "id": "oil-pump-failure",
+  "points": [
+   {
+    "text": "Oil pump failure causes a loss of engine oil pressure.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "ref-www-aa1car-com-library-engine-failure-gm-62-htm#04269"
+   },
+   {
+    "text": "Insufficient lubrication leads to metal-to-metal contact and rapid wear.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-28140707#00748"
+   },
+   {
+    "text": "Continued running can result in spun bearings or a seized engine.",
+    "kind": "supported",
+    "overlap": 0.71,
+    "chunk": "ref-www-aa1car-com-library-engine-failure-gm-62-htm#04266"
+   }
+  ]
+ },
+ {
+  "id": "oil-pump-function",
+  "points": [
+   {
+    "text": "The oil pump draws oil from the sump and pressurizes it.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "wiki-17152053#00882"
+   },
+   {
+    "text": "Common pump types are gear, rotor, and vane pumps.",
+    "kind": "supported",
+    "overlap": 0.83,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#03205"
+   },
+   {
+    "text": "A pressure relief valve limits maximum oil pressure.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-17152053#00877"
+   }
+  ]
+ },
+ {
+  "id": "oil-pump-role",
+  "points": [
+   {
+    "text": "The oil pump moves oil from the sump to the engine.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "wiki-17152053#00882"
+   },
+   {
+    "text": "It delivers oil under pressure to lubricate moving parts.",
+    "kind": "supported",
+    "overlap": 0.83,
+    "chunk": "wiki-216189#00823"
+   },
+   {
+    "text": "It helps carry heat away from engine components.",
+    "kind": "supported",
+    "overlap": 0.83,
+    "chunk": "wiki-21600868#00780"
+   }
+  ]
+ },
+ {
+  "id": "piston-failure",
+  "points": [
+   {
+    "text": "Piston failure causes loss of compression and misfire.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "ref-aa1car-library-valve-spring-diagnosis-htm#04950"
+   },
+   {
+    "text": "Oil burning from a failed piston produces blue exhaust smoke.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "ref-www-aa1car-com-library-problem-engine-smoke-htm#04369"
+   },
+   {
+    "text": "Severe piston failure can score the cylinder wall or seize the engine.",
+    "kind": "supported",
+    "overlap": 0.62,
+    "chunk": "wiki-2796031#00252"
+   }
+  ]
+ },
+ {
+  "id": "piston-function",
+  "points": [
+   {
+    "text": "The piston reciprocates in the cylinder and transfers force to the connecting rod.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "wiki-24776#00241"
+   },
+   {
+    "text": "Piston rings seal combustion gases and control oil on the cylinder wall.",
+    "kind": "supported",
+    "overlap": 0.89,
+    "chunk": "wiki-2796031#00252"
+   },
+   {
+    "text": "The connecting rod converts piston linear motion into crankshaft rotation.",
+    "kind": "supported",
+    "overlap": 0.88,
+    "chunk": "extra-connecting-rod#02510"
+   }
+  ]
+ },
+ {
+  "id": "piston-role",
+  "points": [
+   {
+    "text": "The piston reciprocates in the cylinder to compress the air-fuel mixture.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#02622"
+   },
+   {
+    "text": "Combustion pressure on the piston is converted into crankshaft rotation via the connecting rod.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-25995#00260"
+   },
+   {
+    "text": "The piston seals the combustion chamber with piston rings and transfers heat to the cylinder wall.",
+    "kind": "supported",
+    "overlap": 0.89,
+    "chunk": "wiki-2796031#00251"
+   }
+  ]
+ },
+ {
+  "id": "radiator-failure",
+  "points": [
+   {
+    "text": "A failed radiator commonly leaks coolant or cannot dissipate heat.",
+    "kind": "supported",
+    "overlap": 0.62,
+    "chunk": "wiki-21600868#00780"
+   },
+   {
+    "text": "Loss of cooling causes the engine to overheat.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-4510496#00143"
+   },
+   {
+    "text": "Overheating can cause head gasket failure and engine damage.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-21600868#00791"
+   }
+  ]
+ },
+ {
+  "id": "radiator-function",
+  "points": [
+   {
+    "text": "The radiator transfers heat from engine coolant to the outside air.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-158715#00805"
+   },
+   {
+    "text": "Coolant flows through tubes and heat is released through attached fins.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#02902"
+   },
+   {
+    "text": "The water pump circulates coolant and the thermostat regulates its flow.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#02907"
+   }
+  ]
+ },
+ {
+  "id": "radiator-role",
+  "points": [
+   {
+    "text": "The radiator removes heat from engine coolant and releases it to the air.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "wiki-158715#00805"
+   },
+   {
+    "text": "Coolant circulates from the engine through the radiator and back.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-158715#00805"
+   },
+   {
+    "text": "The radiator helps keep the engine at its correct operating temperature.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "wiki-21600868#00786"
+   }
+  ]
+ },
+ {
+  "id": "seatbelt-failure",
+  "points": [
+   {
+    "text": "A failed seat belt does not restrain the occupant during a crash.",
+    "kind": "supported",
+    "overlap": 0.83,
+    "chunk": "wiki-51474#02042"
+   },
+   {
+    "text": "Common failure modes include buckle release, webbing tearing, and retractor lock failure.",
+    "kind": "absent",
+    "overlap": 0.3,
+    "chunk": "wiki-51474#02042"
+   },
+   {
+    "text": "Seat belt failure increases the risk of ejection and serious injury or death.",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "wiki-51474#02029"
+   }
+  ]
+ },
+ {
+  "id": "seatbelt-function",
+  "points": [
+   {
+    "text": "The retractor locks on sudden deceleration or rapid belt pull-out.",
+    "kind": "supported",
+    "overlap": 0.88,
+    "chunk": "wiki-51474#02042"
+   },
+   {
+    "text": "The belt spreads crash forces across the pelvis and rib cage.",
+    "kind": "supported",
+    "overlap": 0.62,
+    "chunk": "wiki-60023#02091"
+   },
+   {
+    "text": "Pretensioners remove belt slack at impact.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "wiki-51474#02044"
+   }
+  ]
+ },
+ {
+  "id": "seatbelt-role",
+  "points": [
+   {
+    "text": "The seat belt holds occupants in their seats during a crash.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "wiki-51474#02046"
+   },
+   {
+    "text": "It prevents occupants from hitting the interior or being ejected.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "wiki-51474#02028"
+   },
+   {
+    "text": "It spreads crash forces over the pelvis and chest.",
+    "kind": "supported",
+    "overlap": 0.6,
+    "chunk": "wiki-51474#02038"
+   }
+  ]
+ },
+ {
+  "id": "spark-plug-failure",
+  "points": [
+   {
+    "text": "The affected cylinder stops producing power because the air-fuel mixture is not ignited.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "wiki-7072506#00715"
+   },
+   {
+    "text": "The engine runs rough, misfires, and loses power and fuel economy.",
+    "kind": "supported",
+    "overlap": 0.88,
+    "chunk": "ref-aa1car-library-misfire-htm#04901"
+   },
+   {
+    "text": "Unburned fuel in the exhaust can overheat and damage the catalytic converter.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "ref-aa1car-library-converter-htm#04803"
+   }
+  ]
+ },
+ {
+  "id": "spark-plug-function",
+  "points": [
+   {
+    "text": "The spark plug creates a spark across its electrode gap.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "ref-www-aa1car-com-library-spark-plug-fouling-htm#04142"
+   },
+   {
+    "text": "High voltage from the ignition coil is applied to the plug.",
+    "kind": "supported",
+    "overlap": 0.83,
+    "chunk": "wiki-23699646#00704"
+   },
+   {
+    "text": "The spark ignites the compressed air-fuel mixture in the cylinder.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#03085"
+   }
+  ]
+ },
+ {
+  "id": "spark-plug-role",
+  "points": [
+   {
+    "text": "The spark plug creates an electric spark across its electrode gap.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "ref-www-aa1car-com-library-spark-plug-fouling-htm#04142"
+   },
+   {
+    "text": "The spark ignites the compressed air-fuel mixture in the cylinder.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#03085"
+   },
+   {
+    "text": "Combustion of the mixture drives the piston and produces engine power.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "ref-www-aa1car-com-library-air-fuel-ratios-htm#04066"
+   }
+  ]
+ },
+ {
+  "id": "spring-failure",
+  "points": [
+   {
+    "text": "A broken coil spring causes the vehicle corner to sag and lose ride height.",
+    "kind": "supported",
+    "overlap": 0.6,
+    "chunk": "ref-hcw-suspension-cleaning-and-checking-leaf-springs#05232"
+   },
+   {
+    "text": "A failed spring degrades handling and can allow tire-to-body contact.",
+    "kind": "supported",
+    "overlap": 0.62,
+    "chunk": "wiki-426955#01369"
+   },
+   {
+    "text": "A broken spring can damage the tire, wheel, or nearby suspension parts.",
+    "kind": "supported",
+    "overlap": 0.62,
+    "chunk": "wiki-361933#01477"
+   }
+  ]
+ },
+ {
+  "id": "spring-function",
+  "points": [
+   {
+    "text": "A coil spring stores energy when compressed or extended and releases it to absorb impacts.",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "wiki-406959#01507"
+   },
+   {
+    "text": "Spring rate depends on wire diameter, coil diameter, and number of active coils.",
+    "kind": "supported",
+    "overlap": 0.62,
+    "chunk": "wiki-406959#01510"
+   },
+   {
+    "text": "The spring supports vehicle weight and isolates the body from road inputs.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "wiki-3145000#01632"
+   }
+  ]
+ },
+ {
+  "id": "spring-role",
+  "points": [
+   {
+    "text": "The coil spring supports the vehicle's weight.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#03386"
+   },
+   {
+    "text": "It compresses and extends to absorb road impacts.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "ref-hcw-basics-how-car-springs-and-dampers-work#04993"
+   },
+   {
+    "text": "It stores and releases energy in the suspension.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "ref-NEETS%20MOD%207%20NAVEDTRA%2014179A.pdf#07697"
+   }
+  ]
+ },
+ {
+  "id": "starter-failure",
+  "points": [
+   {
+    "text": "Repair usually means replacing the starter or its worn parts.",
+    "kind": "absent",
+    "overlap": 0.0,
+    "chunk": ""
+   },
+   {
+    "text": "The starter can fail in a few ways.",
+    "kind": "absent",
+    "overlap": 0.0,
+    "chunk": ""
+   },
+   {
+    "text": "The solenoid contacts can wear out.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "ref-NEETS%20MOD%203%20NAVEDTRA%2014175A.pdf#06927"
+   }
+  ]
+ },
+ {
+  "id": "starter-function",
+  "points": [
+   {
+    "text": "The small gear drives a much larger toothed ring, so the motor turns fast while the engine turns slowly with far more force.",
+    "kind": "partial",
+    "overlap": 0.53,
+    "chunk": "wiki-143500#01932"
+   },
+   {
+    "text": "The starter is a powerful electric motor that turns the engine until it fires.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "wiki-1164345#01842"
+   },
+   {
+    "text": "Only then does the motor spin.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-6517#01141"
+   }
+  ]
+ },
+ {
+  "id": "starter-role",
+  "points": [
+   {
+    "text": "The small gear drives a much larger toothed ring, so the motor turns fast while the engine turns slowly with far more force.",
+    "kind": "partial",
+    "overlap": 0.53,
+    "chunk": "wiki-143500#01932"
+   },
+   {
+    "text": "The starter is a powerful electric motor that turns the engine until it fires.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "wiki-1164345#01842"
+   },
+   {
+    "text": "Only then does the motor spin.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-6517#01141"
+   }
+  ]
+ },
+ {
+  "id": "steering-column-failure",
+  "points": [
+   {
+    "text": "A failed steering column breaks the link between the steering wheel and the steering gear.",
+    "kind": "supported",
+    "overlap": 0.71,
+    "chunk": "ref-www-aa1car-com-library-steerpul-htm#03667"
+   },
+   {
+    "text": "The driver cannot steer the vehicle when the column fails.",
+    "kind": "supported",
+    "overlap": 0.83,
+    "chunk": "wiki-1677488#01576"
+   },
+   {
+    "text": "Failure modes include a free-spinning wheel, binding, or column collapse.",
+    "kind": "partial",
+    "overlap": 0.44,
+    "chunk": "ref-www-aa1car-com-library-steerpul-htm#03664"
+   }
+  ]
+ },
+ {
+  "id": "steering-column-function",
+  "points": [
+   {
+    "text": "The steering column transmits steering wheel rotation to the steering gear.",
+    "kind": "supported",
+    "overlap": 0.83,
+    "chunk": "ref-www-aa1car-com-library-steering-power-electric-htm#04516"
+   },
+   {
+    "text": "Universal joints allow the column to route at an angle to the steering gear.",
+    "kind": "supported",
+    "overlap": 0.88,
+    "chunk": "ref-hcw-basics-how-the-steering-system-works#05019"
+   },
+   {
+    "text": "Collapsible or energy-absorbing sections reduce driver injury in a crash.",
+    "kind": "supported",
+    "overlap": 0.62,
+    "chunk": "wiki-12960401#01636"
+   }
+  ]
+ },
+ {
+  "id": "steering-column-role",
+  "points": [
+   {
+    "text": "The steering column transfers steering wheel rotation to the steering gear.",
+    "kind": "supported",
+    "overlap": 0.83,
+    "chunk": "ref-www-aa1car-com-library-steering-power-electric-htm#04516"
+   },
+   {
+    "text": "The column supports and mounts the steering wheel.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "ref-www-aa1car-com-library-steerpul-htm#03664"
+   },
+   {
+    "text": "The column includes a collapsible energy-absorbing section for crash safety.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "wiki-12960401#01636"
+   }
+  ]
+ },
+ {
+  "id": "steering-rack-failure",
+  "points": [
+   {
+    "text": "A failed steering rack causes loss of steering control.",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "ref-www-aa1car-com-library-power-steering-fluid-htm#04541"
+   },
+   {
+    "text": "Warning signs include excessive play, fluid leaks, and hard steering.",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "ref-www-aa1car-com-library-strut-suspensions-htm#03652"
+   },
+   {
+    "text": "A vehicle with a failed rack should be towed, not driven.",
+    "kind": "partial",
+    "overlap": 0.4,
+    "chunk": "ref-hcw-transmission-how-to-check-and-change-automatic-transmission-fluid#05317"
+   }
+  ]
+ },
+ {
+  "id": "steering-rack-function",
+  "points": [
+   {
+    "text": "The pinion gear meshes with the toothed rack.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "wiki-82916#01226"
+   },
+   {
+    "text": "Rotary input from the steering wheel becomes linear rack movement.",
+    "kind": "supported",
+    "overlap": 0.62,
+    "chunk": "wiki-4042270#01581"
+   },
+   {
+    "text": "The rack moves the tie rods to steer the wheels.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-264373#01550"
+   }
+  ]
+ },
+ {
+  "id": "steering-rack-role",
+  "points": [
+   {
+    "text": "The steering rack converts rotary steering wheel input into linear motion.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "wiki-82916#01226"
+   },
+   {
+    "text": "It moves the front wheels left and right to steer the car.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "ref-drivetrain-how-power-reaches-wheels-that-move-and-steer#05345"
+   },
+   {
+    "text": "It is the main component of a rack-and-pinion steering system.",
+    "kind": "supported",
+    "overlap": 0.83,
+    "chunk": "wiki-263745#01584"
+   }
+  ]
+ },
+ {
+  "id": "suspension-overview",
+  "points": [
+   {
+    "text": "Steering turns the front wheels through a rack, and most cars add assistance from an electric motor or hydraulic pressure.",
+    "kind": "supported",
+    "overlap": 0.69,
+    "chunk": "wiki-264373#01553"
+   },
+   {
+    "text": "The suspension is the system that holds the car body up and keeps the tyres on the road.",
+    "kind": "absent",
+    "overlap": 0.0,
+    "chunk": ""
+   },
+   {
+    "text": "Arms and links locate each wheel so it moves up and down without changing its angle too much, and rubber or plastic bushes take the harshness out of the joints [2].",
+    "kind": "partial",
+    "overlap": 0.58,
+    "chunk": "ref-drivetrain-how-power-reaches-wheels-that-move-and-steer#05355"
+   }
+  ]
+ },
+ {
+  "id": "thermostat-failure",
+  "points": [
+   {
+    "text": "A stuck-open thermostat prevents the engine from reaching normal operating temperature.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "ref-aa1car-library-coolant-sensors-htm#04674"
+   },
+   {
+    "text": "A stuck-closed thermostat stops coolant circulation through the radiator and causes overheating.",
+    "kind": "partial",
+    "overlap": 0.5,
+    "chunk": "ref-aa1car-library-coolant-sensors-htm#04674"
+   },
+   {
+    "text": "Overheating from a stuck-closed thermostat can damage the engine.",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "ref-www-aa1car-com-library-electric-cooling-fan-htm#04016"
+   }
+  ]
+ },
+ {
+  "id": "thermostat-function",
+  "points": [
+   {
+    "text": "The thermostat blocks coolant flow to the radiator when the engine is cold.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "ref-www-aa1car-com-library-poor-fuel-economy-htm#04030"
+   },
+   {
+    "text": "A wax pellet expands at the rated temperature to open the valve.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#02908"
+   },
+   {
+    "text": "Opening the valve lets coolant circulate through the radiator to control temperature.",
+    "kind": "supported",
+    "overlap": 0.78,
+    "chunk": "wiki-21600868#00785"
+   }
+  ]
+ },
+ {
+  "id": "thermostat-role",
+  "points": [
+   {
+    "text": "The thermostat controls coolant flow between the engine and the radiator.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-21600868#00785"
+   },
+   {
+    "text": "It remains closed during warm-up to help the engine reach operating temperature quickly.",
+    "kind": "supported",
+    "overlap": 0.9,
+    "chunk": "ref-www-aa1car-com-library-poor-fuel-economy-htm#04030"
+   },
+   {
+    "text": "It opens at a designed temperature to allow radiator cooling and prevent overheating.",
+    "kind": "supported",
+    "overlap": 0.88,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#02909"
+   }
+  ]
+ },
+ {
+  "id": "throttle-body-failure",
+  "points": [
+   {
+    "text": "A failed throttle body can cause rough idle, stalling, or limp mode.",
+    "kind": "partial",
+    "overlap": 0.56,
+    "chunk": "wiki-1364923#00654"
+   },
+   {
+    "text": "The ECU typically sets a check engine light and stores throttle-related fault codes.",
+    "kind": "supported",
+    "overlap": 0.73,
+    "chunk": "ref-aa1car-library-egr-htm#04929"
+   },
+   {
+    "text": "A stuck throttle plate can cause unintended acceleration or a no-start condition.",
+    "kind": "partial",
+    "overlap": 0.5,
+    "chunk": "wiki-1364923#00654"
+   }
+  ]
+ },
+ {
+  "id": "throttle-body-function",
+  "points": [
+   {
+    "text": "The throttle body regulates intake airflow into the engine.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-4707019#00482"
+   },
+   {
+    "text": "A butterfly plate opens and closes to vary airflow.",
+    "kind": "supported",
+    "overlap": 0.83,
+    "chunk": "wiki-1183175#00577"
+   },
+   {
+    "text": "The plate is actuated by a cable or an electric motor.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "ref-www-aa1car-com-library-electronic-parking-brake-htm#03881"
+   }
+  ]
+ },
+ {
+  "id": "throttle-body-role",
+  "points": [
+   {
+    "text": "The throttle body regulates intake airflow into the engine.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-4707019#00482"
+   },
+   {
+    "text": "A butterfly valve inside the throttle body opens and closes to vary airflow.",
+    "kind": "supported",
+    "overlap": 0.78,
+    "chunk": "wiki-4707019#00481"
+   },
+   {
+    "text": "Airflow set by the throttle body determines engine power and the fuel quantity injected.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "wiki-4707019#00481"
+   }
+  ]
+ },
+ {
+  "id": "tire-failure",
+  "points": [
+   {
+    "text": "A tire failure involves loss of inflation pressure or structural integrity.",
+    "kind": "supported",
+    "overlap": 0.62,
+    "chunk": "wiki-3684992#02445"
+   },
+   {
+    "text": "A blowout can cause loss of vehicle control and a pull toward the failed tire.",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "ref-www-aa1car-com-library-steerpul-htm#03662"
+   },
+   {
+    "text": "The driver should hold the wheel firmly, release the accelerator, and avoid hard braking.",
+    "kind": "supported",
+    "overlap": 0.78,
+    "chunk": "wiki-59587#01710"
+   }
+  ]
+ },
+ {
+  "id": "tire-function",
+  "points": [
+   {
+    "text": "The tire carries vehicle load through pressurized air inside the carcass.",
+    "kind": "partial",
+    "overlap": 0.56,
+    "chunk": "wiki-160573#01314"
+   },
+   {
+    "text": "Tread rubber generates grip through adhesion and hysteresis friction.",
+    "kind": "partial",
+    "overlap": 0.5,
+    "chunk": "wiki-9523363#02365"
+   },
+   {
+    "text": "The tire transmits traction, braking, and cornering forces to the road.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "wiki-65037#02300"
+   }
+  ]
+ },
+ {
+  "id": "tire-role",
+  "points": [
+   {
+    "text": "The tire supports the vehicle's weight and load.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-65037#02282"
+   },
+   {
+    "text": "The tire transmits acceleration, braking, and cornering forces to the road through friction.",
+    "kind": "supported",
+    "overlap": 0.78,
+    "chunk": "wiki-3526304#02383"
+   },
+   {
+    "text": "The tire cushions road irregularities and absorbs shocks.",
+    "kind": "supported",
+    "overlap": 0.83,
+    "chunk": "wiki-65037#02282"
+   }
+  ]
+ },
+ {
+  "id": "torque-converter-failure",
+  "points": [
+   {
+    "text": "A failed torque converter can cause slipping or shuddering during acceleration.",
+    "kind": "partial",
+    "overlap": 0.57,
+    "chunk": "ref-aa1car-library-torque-converters-htm#04820"
+   },
+   {
+    "text": "A worn stator one-way clutch is a common torque converter failure mode.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "ref-aa1car-library-torque-converters-htm#04819"
+   },
+   {
+    "text": "A failed lock-up clutch prevents proper engine-transmission coupling at cruise.",
+    "kind": "supported",
+    "overlap": 0.6,
+    "chunk": "ref-aa1car-library-torque-converters-htm#04819"
+   }
+  ]
+ },
+ {
+  "id": "torque-converter-function",
+  "points": [
+   {
+    "text": "The impeller is driven by the engine and the turbine drives the transmission input.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "ref-aa1car-library-torque-converters-htm#04816"
+   },
+   {
+    "text": "The stator redirects fluid to multiply torque at low speed and freewheels at coupling speed.",
+    "kind": "supported",
+    "overlap": 0.78,
+    "chunk": "ref-aa1car-library-torque-converters-htm#04819"
+   },
+   {
+    "text": "A lock-up clutch mechanically connects the impeller and turbine to reduce slip.",
+    "kind": "supported",
+    "overlap": 0.78,
+    "chunk": "wiki-543407#00987"
+   }
+  ]
+ },
+ {
+  "id": "torque-converter-role",
+  "points": [
+   {
+    "text": "It transmits engine torque to the transmission through fluid.",
+    "kind": "supported",
+    "overlap": 0.83,
+    "chunk": "ref-www-aa1car-com-library-transmission-slipping-htm#04554"
+   },
+   {
+    "text": "It allows the engine to idle while the car is stopped in gear.",
+    "kind": "supported",
+    "overlap": 0.71,
+    "chunk": "wiki-609147#00971"
+   },
+   {
+    "text": "It multiplies torque at low speed.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "ref-drivetrain-transfer-case-4-high-and-4-low#05387"
+   }
+  ]
+ },
+ {
+  "id": "tpms-failure",
+  "points": [
+   {
+    "text": "A TPMS failure usually triggers a warning light or message on the dashboard.",
+    "kind": "supported",
+    "overlap": 0.62,
+    "chunk": "ref-aa1car-library-tire-monitors-htm#04880"
+   },
+   {
+    "text": "The system stops automatically detecting and warning about low tire pressure.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "ref-www-aa1car-com-library-abs1-htm#04616"
+   },
+   {
+    "text": "The vehicle remains drivable but requires manual tire-pressure checks until repaired.",
+    "kind": "supported",
+    "overlap": 0.6,
+    "chunk": "ref-aa1car-library-tire-care-htm#04829"
+   }
+  ]
+ },
+ {
+  "id": "tpms-function",
+  "points": [
+   {
+    "text": "Indirect TPMS infers pressure from wheel speed differences via ABS/ESC sensors.",
+    "kind": "supported",
+    "overlap": 0.82,
+    "chunk": "wiki-3684992#02439"
+   },
+   {
+    "text": "Direct TPMS uses pressure sensors mounted in the wheel valve stems.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "ref-aa1car-library-tire-monitors-htm#04867"
+   },
+   {
+    "text": "Direct sensors transmit radio signals to a vehicle receiver.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-20094800#02473"
+   }
+  ]
+ },
+ {
+  "id": "tpms-role",
+  "points": [
+   {
+    "text": "The system measures inflation pressure in the tires.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "ref-aa1car-library-tire-monitors-htm#04864"
+   },
+   {
+    "text": "It alerts the driver when pressure drops below a set threshold.",
+    "kind": "supported",
+    "overlap": 0.71,
+    "chunk": "wiki-1723078#02456"
+   },
+   {
+    "text": "Underinflation warnings help prevent unsafe handling and tire damage.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "ref-drivetrain-how-a-cv-axle-works#05408"
+   }
+  ]
+ },
+ {
+  "id": "transmission-overview",
+  "points": [
+   {
+    "text": "In an automatic car a torque converter does that job with fluid, and a set of planetary gears chooses ratios without interrupting power.",
+    "kind": "supported",
+    "overlap": 0.71,
+    "chunk": "ref-hcw-basics-how-automatic-gearboxes-work#04979"
+   },
+   {
+    "text": "The transmission is the group of parts between the engine and the wheels that carries power to the road.",
+    "kind": "supported",
+    "overlap": 0.88,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#03594"
+   },
+   {
+    "text": "A final drive gear at the gearbox output reduces speed once more and multiplies force at the wheels.",
+    "kind": "supported",
+    "overlap": 0.64,
+    "chunk": "wiki-1956881#01172"
+   }
+  ]
+ },
+ {
+  "id": "turbo-failure",
+  "points": [
+   {
+    "text": "A failed turbocharger causes a loss of boost pressure and reduced engine power.",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "wiki-30886#00604"
+   },
+   {
+    "text": "Oil can leak into the intake or exhaust when the turbo seals fail.",
+    "kind": "partial",
+    "overlap": 0.57,
+    "chunk": "wiki-30886#00609"
+   },
+   {
+    "text": "Debris from a broken compressor or turbine wheel can damage the engine.",
+    "kind": "partial",
+    "overlap": 0.57,
+    "chunk": "wiki-30886#00596"
+   }
+  ]
+ },
+ {
+  "id": "turbo-function",
+  "points": [
+   {
+    "text": "Exhaust gas drives the turbine wheel.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "wiki-30886#00596"
+   },
+   {
+    "text": "The turbine and compressor are connected by a common shaft.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "wiki-41228673#00038"
+   },
+   {
+    "text": "The compressor increases intake air density and pressure.",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-41228673#00041"
+   }
+  ]
+ },
+ {
+  "id": "turbo-role",
+  "points": [
+   {
+    "text": "The turbine is driven by exhaust gas energy.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "wiki-30886#00596"
+   },
+   {
+    "text": "The compressor forces extra air into the engine.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "wiki-28140707#00735"
+   },
+   {
+    "text": "More air allows more fuel to be burned, increasing power and torque.",
+    "kind": "supported",
+    "overlap": 0.86,
+    "chunk": "ref-aa1car-library-cylinder-head-components-htm#04790"
+   }
+  ]
+ },
+ {
+  "id": "unibody-failure",
+  "points": [
+   {
+    "text": "Repair usually involves pulling the structure back to measured points and checking the seams for rust and prior damage.",
+    "kind": "partial",
+    "overlap": 0.46,
+    "chunk": "ref-hcw-suspension-checking-damper-units#05214"
+   },
+   {
+    "text": "The structure can fail in a few ways.",
+    "kind": "absent",
+    "overlap": 0.0,
+    "chunk": ""
+   },
+   {
+    "text": "Earlier accident damage can hide in those same seams.",
+    "kind": "supported",
+    "overlap": 0.6,
+    "chunk": "ref-www-aa1car-com-library-radiator-repair-htm#04005"
+   }
+  ]
+ },
+ {
+  "id": "unibody-function",
+  "points": [
+   {
+    "text": "A unibody is a car structure in which the body, floor pan, and chassis form a single unit rather than sitting on a separate frame.[2] That unit carries all the loads the vehicle experiences.[2] It is generally lighter and more rigid than a separate body and frame.[2] Because the structure is the body, it is shaped to do two opposite jobs.",
+    "kind": "supported",
+    "overlap": 0.69,
+    "chunk": "wiki-11699678#01983"
+   },
+   {
+    "text": "A driver would notice poor alignment, uneven tire wear, or a car that does not track straight.",
+    "kind": "supported",
+    "overlap": 0.6,
+    "chunk": "wiki-10689228#02488"
+   },
+   {
+    "text": "In a crash, the front and rear sections fold to absorb energy, while the passenger cell stays rigid.",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "wiki-236721#02000"
+   }
+  ]
+ },
+ {
+  "id": "unibody-role",
+  "points": [
+   {
+    "text": "A unibody is a car structure in which the body, floor pan, and chassis form a single unit rather than sitting on a separate frame.[2] That unit carries all the loads the vehicle experiences.[2] It is generally lighter and more rigid than a separate body and frame.[2] Because the structure is the body, it is shaped to do two opposite jobs.",
+    "kind": "supported",
+    "overlap": 0.69,
+    "chunk": "wiki-11699678#01983"
+   },
+   {
+    "text": "A driver would notice poor alignment, uneven tire wear, or a car that does not track straight.",
+    "kind": "supported",
+    "overlap": 0.6,
+    "chunk": "wiki-10689228#02488"
+   },
+   {
+    "text": "In a crash, the front and rear sections fold to absorb energy, while the passenger cell stays rigid.",
+    "kind": "supported",
+    "overlap": 0.67,
+    "chunk": "wiki-236721#02000"
+   }
+  ]
+ },
+ {
+  "id": "valves-failure",
+  "points": [
+   {
+    "text": "The valvetrain can fail when the belt or chain that links the camshaft to the crankshaft slips, and then a piston can hit a valve.",
+    "kind": "partial",
+    "overlap": 0.55,
+    "chunk": "ref-www-aa1car-com-library-engine2-htm#04331"
+   },
+   {
+    "text": "It can also fail when a valve spring cannot control the valvetrain at high engine speeds, a condition called valve float [1].",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "wiki-4277344#00152"
+   },
+   {
+    "text": "The repair usually involves replacing the damaged valves and the belt or chain, and if it is ignored the engine can be destroyed.",
+    "kind": "absent",
+    "overlap": 0.0,
+    "chunk": ""
+   }
+  ]
+ },
+ {
+  "id": "valves-function",
+  "points": [
+   {
+    "text": "The intake valve opens to let air and fuel in, and the exhaust valve opens to let burnt gas out [2].",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#02615"
+   },
+   {
+    "text": "The valvetrain is the mechanical system that controls the intake and exhaust valves in an engine [2].",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-4277344#00146"
+   },
+   {
+    "text": "Every cylinder needs a way in and a way out, and two valves do that job.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "ref-www-aa1car-com-library-abs-kelseyhayes-rwal-htm#04587"
+   }
+  ]
+ },
+ {
+  "id": "valves-role",
+  "points": [
+   {
+    "text": "The intake valve opens to let air and fuel in, and the exhaust valve opens to let burnt gas out [2].",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#02615"
+   },
+   {
+    "text": "The valvetrain is the mechanical system that controls the intake and exhaust valves in an engine [2].",
+    "kind": "supported",
+    "overlap": 1.0,
+    "chunk": "wiki-4277344#00146"
+   },
+   {
+    "text": "Every cylinder needs a way in and a way out, and two valves do that job.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "ref-www-aa1car-com-library-abs-kelseyhayes-rwal-htm#04587"
+   }
+  ]
+ },
+ {
+  "id": "water-pump-failure",
+  "points": [
+   {
+    "text": "A worn bearing usually makes a whining or grinding noise before it lets go.",
+    "kind": "absent",
+    "overlap": 0.0,
+    "chunk": ""
+   },
+   {
+    "text": "A driver would notice a coolant leak under the car, a whining or grinding noise, or the engine overheating.",
+    "kind": "absent",
+    "overlap": 0.0,
+    "chunk": ""
+   },
+   {
+    "text": "When the seal starts to fail, coolant drips from a small weep hole underneath, which is a warning rather than a fault in itself.",
+    "kind": "absent",
+    "overlap": 0.0,
+    "chunk": ""
+   }
+  ]
+ },
+ {
+  "id": "water-pump-function",
+  "points": [
+   {
+    "text": "Coolant enters at the centre of a spinning impeller and is thrown outward, so the pump pushes a steady flow rather than building high pressure.",
+    "kind": "partial",
+    "overlap": 0.47,
+    "chunk": "ref-Water_pump#08087"
+   },
+   {
+    "text": "The water pump is a small centrifugal pump that moves coolant around the engine.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#02903"
+   },
+   {
+    "text": "It is usually driven by the same belt that turns the alternator.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "ref-www-aa1car-com-library-charging-checks-htm#04229"
+   }
+  ]
+ },
+ {
+  "id": "water-pump-role",
+  "points": [
+   {
+    "text": "Coolant enters at the centre of a spinning impeller and is thrown outward, so the pump pushes a steady flow rather than building high pressure.",
+    "kind": "partial",
+    "overlap": 0.47,
+    "chunk": "ref-Water_pump#08087"
+   },
+   {
+    "text": "The water pump is a small centrifugal pump that moves coolant around the engine.",
+    "kind": "supported",
+    "overlap": 0.75,
+    "chunk": "extra-tm-9-8000-principles-of-automotive-vehicles-u-s-army-1985#02903"
+   },
+   {
+    "text": "It is usually driven by the same belt that turns the alternator.",
+    "kind": "supported",
+    "overlap": 0.8,
+    "chunk": "ref-www-aa1car-com-library-charging-checks-htm#04229"
+   }
+  ]
+ },
+ {
+  "id": "wheel-rim-failure",
+  "points": [
+   {
+    "text": "Repair usually means replacing the rim if it is damaged, since on a bicycle the rim can be bought separately and replaced [1].",
+    "kind": "partial",
+    "overlap": 0.55,
+    "chunk": "wiki-3357529#02486"
+   },
+   {
+    "text": "The rim is the metal hoop that the tyre sits on.",
+    "kind": "supported",
+    "overlap": 0.6,
+    "chunk": "wiki-33555#02357"
+   },
+   {
+    "text": "It makes up the outer circular edge of the wheel, and the inside edge of the tyre mounts on it [2].",
+    "kind": "supported",
+    "overlap": 0.78,
+    "chunk": "wiki-33555#02353"
+   }
+  ]
+ },
+ {
+  "id": "wheel-rim-function",
+  "points": [
+   {
+    "text": "Its job is to hold the tyre's beads against its edges so the tyre stays inflated and does not walk off the wheel in a corner.",
+    "kind": "partial",
+    "overlap": 0.58,
+    "chunk": "wiki-3357529#02482"
+   },
+   {
+    "text": "It fails when a very wide tyre on a narrow rim overstresses the rim and damages the tyre sidewalls, or when a very narrow tyre on a wide rim gives a hard ride and can blow off at high pressure [5].",
+    "kind": "supported",
+    "overlap": 0.73,
+    "chunk": "wiki-3357529#02484"
+   },
+   {
+    "text": "A driver would notice a hard ride, damaged sidewalls, or a tyre that loses pressure or comes off the wheel.",
+    "kind": "absent",
+    "overlap": 0.0,
+    "chunk": ""
+   }
+  ]
+ },
+ {
+  "id": "wheel-rim-role",
+  "points": [
+   {
+    "text": "Its job is to hold the tyre's beads against its edges so the tyre stays inflated and does not walk off the wheel in a corner.",
+    "kind": "partial",
+    "overlap": 0.58,
+    "chunk": "wiki-3357529#02482"
+   },
+   {
+    "text": "It fails when a very wide tyre on a narrow rim overstresses the rim and damages the tyre sidewalls, or when a very narrow tyre on a wide rim gives a hard ride and can blow off at high pressure [5].",
+    "kind": "supported",
+    "overlap": 0.73,
+    "chunk": "wiki-3357529#02484"
+   },
+   {
+    "text": "A driver would notice a hard ride, damaged sidewalls, or a tyre that loses pressure or comes off the wheel.",
+    "kind": "absent",
+    "overlap": 0.0,
+    "chunk": ""
+   }
+  ]
+ },
+ {
+  "id": "wheels-tires-overview",
+  "points": [
+   {
+    "text": "A tyre can fail when the sidewall flexes and overheats from low pressure, when the centre of the tread wears from high pressure, or when the tread can no longer channel water away.",
+    "kind": "partial",
+    "overlap": 0.4,
+    "chunk": "ref-aa1car-library-tire-monitors-htm#04861"
+   },
+   {
+    "text": "It protects the rim and gives the vehicle a flexible cushion that absorbs shock while keeping the wheel in close contact with the ground [3].",
+    "kind": "supported",
+    "overlap": 0.93,
+    "chunk": "wiki-33555#02357"
+   },
+   {
+    "text": "Pressure matters more than most drivers expect: too low and the sidewall flexes and overheats, too high and the centre wears and grip shrinks.",
+    "kind": "absent",
+    "overlap": 0.36,
+    "chunk": "ref-aa1car-library-tire-monitors-htm#04861"
+   }
+  ]
+ }
+]

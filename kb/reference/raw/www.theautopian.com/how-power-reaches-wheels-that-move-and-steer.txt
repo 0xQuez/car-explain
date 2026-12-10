@@ -1,0 +1,397 @@
+Skip to content
+
+Youtube
+
+Facebook-f
+
+Twitter
+
+Instagram
+
+Rss
+
+Night Panel
+
+Disable Night Panel
+
+Menu
+
+Home
+ » 
+The Simple Driveshaft Isn’t Nearly As Simple As You Think, As Explained By An Engineer
+
+The Simple Driveshaft Isn’t Nearly As Simple As You Think, As Explained By An Engineer
+
+By
+
+ Huibert Mees 
+
+ November 23, 2026 
+
+ 3:23 pm 
+
+ 59 Comments 
+
+A long time ago in a land before time, cars were all rear-wheel drive and had solid axles as their rear suspensions. Getting drive torque from their stationary transmissions to the wheels that moved up and down was a pretty easy affair. The output of the transmission was connected to a simple driveshaft through a universal joint known as a cardan joint. The driveshaft was usually just a steel tube made of fairly thin material, although some more sophisticated cars used an aluminum tube for lighter weight. The other end of this tube was connected to the solid axle through another cardan joint. The solid axle contained the differential, and the left and right outputs of the differential were connected to their respective wheels with solid shafts that had a flange on their ends where the brakes and wheels bolted on.
+
+The Driveshaft
+
+Let’s take a closer look at the driveshaft, because it is the key to getting engine torque from the transmission to the rear axle.
+
+This model shows a typical 4-link solid rear axle suspension with a driveshaft connecting the output of the transmission to the differential:
+
+via GIPHY
+
+Notice that as the axle moves up and down, the back end of the driveshaft moves with the axle while the front end stays level with the transmission. Notice also that the distance between the differential and the transmission is changing as the axle moves up and down. Since the length of the driveshaft is fixed, something has to accommodate this change in distance. Here you can see a closer look at what is happening at the transmission:
+
+via GIPHY
+
+To account for the driveshaft moving towards and away from the transmission as the axle moves, automakers use what’s called a “slip yoke” where the driveshaft connects to the transmission.
+
+Image: 
+Allstar Performance
+
+This allows the driveshaft to slide in and out of the transmission slightly, as you can in the video above. Here’s how it looks in-vehicle (in this case, in David Tracy’s 1992 Jeep Comanche):
+
+Image: David Tracy
+
+Now, let’s talk about the joints you see at the front and rear ends of the driveshaft.
+
+The Cardan Joint
+
+As you can see from the video above, as the axle moves up and down, the angle of the connections between the driveshaft and the transmission and the driveshaft and the differential need to change to allow the axle to move while the transmission stays fixed. This is done using a special joint called a Cardan joint. Also known as a Hooke’s joint (or universal joint), the Cardan joint gets its name from a 17th-century Italian mathematician named Gerolamo Cardano. If you’ve ever worked on old cars, you will know these joints simply as u-joints, and you will have probably bought a few since they do wear out and need periodic replacement.
+
+Image: David Tracy
+
+Cardan joints work extremely well and can handle a lot of torque, but they have one characteristic which can cause serious problems if not handled properly: Cardan joints do not always transmit the rotation of the input shaft evenly to the output shaft. If the output shaft is precisely aligned with the input shaft, all is well, and the output shaft will rotate exactly with the input shaft. However, if the output shaft is at some angle relative to the input shaft, then the rotation of the output shaft will vary in a sinusoidal manner relative to the input shaft. To be more precise, speed of the output shaft will increase and decrease twice with each revolution of the input shaft. The amount of increase and decrease in speed will depend on the angle and gets worse as the angle gets larger.
+
+[Ed Note: You read that right: If a shaft is at a steep angle, the output speeds up and slows down even if the input is spun at a constant speed. This is why u-joint front axles tend to be used only for part-time four-wheel drive systems. Nobody wants to turn their steering wheel and feel bucking as the wheels speed up and slow down in a tight parking lot. -DT]. 
+
+We can see this more clearly in a model:
+
+Image: Huibert Mees
+
+If we separate the parts, we see that it is made up of an input yoke, an output yoke and a spider connecting them.
+
+Each yoke is connected to the spider through pin joints that are at 90 degrees to each other. This way, the yokes can pivot relative to the spider, but they have to rotate with the spider:
+
+via GIPHY
+
+If the output and input shafts need to be at an angle to each other, the pivot joints allow this to happen:
+
+via GIPHY
+
+But this is where the problem comes in. Since the spider is connected to each yoke with a pivot joint, it has to align with each yoke as the shaft spins. This switching of alignment causes the spider to “wobble” as the shaft rotates. You can see that in the .gif above. To see this more clearly, we can attach a plane to the spider and watch it as the shaft rotates:
+
+via GIPHY
+
+You can clearly see that the plane of the spider is wobbling as the shaft rotates. This wobble is what causes the output shaft to increase and decrease in speed relative to the input shaft. Graphically, it looks like this:
+
+Image: The Autopian
+
+The larger the joint angle, the larger the speed error.
+
+If we were to use a single Cardan joint in our rear driveshaft design, this error would cause a vibration as it tries to slow down and speed up the rear axle and the rear wheels. It would be very annoying to the occupants and could cause eventual failure in the axle components.
+
+However, we don’t have a single joint in our driveshaft, we actually have two. And this is the key to making this system work. We can take the speed error created by the first joint and “undo” it in the second. This works only if the angles of the two joints are the same or very close and if the two joints are oriented correctly relative to each other. The correct orientation of the two joints depends on the orientation of the two things the driveshaft is connecting, i.e. the output of the transmission and the input of the differential. Since these two things are more or less parallel, the orientation of the two Cardan joints must be at 90 degrees to each other. This is what you see in all solid axle driveshafts with very few exceptions.
+
+A double cardan joint. Image: David Tracy
+
+For many years, this arrangement worked very well and satisfied even the most discerning owners. As time went on, though, customers started demanding better ride and handling in their cars. Solid axles suffered from shake and vibration issues, especially over rough roads or corners that weren’t perfectly smooth. Car engineers responded with more complex suspension designs where each rear wheel could move independently. These new designs were collectively known by the very clever name of “independent rear suspensions.”
+
+Independent Rear Suspensions
+
+In an independent rear suspension, there is still a driveshaft connecting the transmission to the differential, but because the differential is fixed to the body, there is much less relative movement. However, we now need to connect the outputs of the differential to the left and right knuckles. Suspension engineers call these shorter driveshafts “halfshafts.”
+
+Image: 
+Art Morrison Enterprises
+
+Unlike a solid axle, the distance between the knuckle and the differential changes as the suspension moves up and down, and the halfshaft needs to be able to accommodate this distance change. In the past, there have been a couple of different ways this problem was resolved. Jaguar, back in the 50s, did it by making the driveshaft an integral part of the suspension design:
+
+Image: 
+Wikipedia/David Lacey
+
+Notice that there is no upper arm or link in this design. The driveshaft IS the upper arm, and this is possible because a shaft with two Cardan joints has a fixed length. GM used this same concept in the C2 and C3 Corvettes. The idea works pretty well, but it does limit what you can do with the rest of the suspension design. GM abandoned the concept starting with the C4 Corvette, while Jaguar continued to use it through the 90s XK8. I don’t believe anyone is currently still using this design. Because of the limitations it places on the rest of the suspension, more modern designs use an upper arm or link. This, however, means that the length of the halfshaft needs to change to accommodate the varying distance between the knuckle and the differential as the suspension moves up and down.
+
+A different solution that was tried back in the late 60s by Triumph was a shaft that looked very similar to a solid axle driveshaft with Cardan joints at each end, but with an added feature that was a spline joint in the middle:
+
+Image via: 
+Spicer Driveshaft Part # 30206-23 817265-0208 For Sale | Opa Locka, FL | 30206 23 217265 0208 | MyLittleSalesman.com
+
+This worked fairly well except that the spline needed to be greased regularly and had a habit of locking up under heavy acceleration due to internal friction. The result was a suspension that couldn’t move up and down freely under acceleration.
+
+In addition, in order for the two Cardan joints to work together to cancel out the speed variation caused by the first joint, the input yoke of the first joint needs to be parallel to the output yoke of the second. But that is not always what we want in a suspension design. As the wheel moves up and down, we want the camber angle (the angle of the tire when viewed from the front or back) to change. This helps keep the tire as close to vertical in a turn as possible as the body rolls.
+
+This model represents a car in the middle of a left-hand turn as viewed from the rear. Photo: The Autopian
+
+Notice how the right rear tire camber angle has increased to partially compensate for the roll angle of the body. This helps keep the tire as close to vertical relative to the road as possible for optimal performance. However, it also means that the angle of the differential (white dotted line) and the knuckle (yellow) are no longer parallel.
+
+A halfshaft with two Cardan joints would not work in this case because the second joint would not be able to effectively cancel out the speed error caused by the first.
+
+The solution was to design a new type of halfshaft that could change length easily and accommodate different angles at both ends without causing any vibrations. What was needed was a true “constant velocity” joint where the speed of the output shaft was always the same as the input shaft no matter what angle the joint was placed in. On top of that, it couldn’t be subject to any friction issues like the Triumph TR6 shaft.
+
+Fortunately, a joint like this already existed. Invented back in 1926 by Alfred H. Rzeppa, the joint that to this day still carries his name uses an inner and outer carrier fitted with six grooves each. Riding in these grooves are six balls held by a cage that transfers the torque from one carrier to the other:
+
+Image: Nutzdatenbegleiter/Wikipedia
+
+In this design, the six balls are free to roll in their respective grooves, and because they are trapped by a cage, they are forced to stay in the same plane. This means that the plane of the six balls will always bisect the angle of the joint and cannot wobble like the spider in a Cardan joint does.
+
+via GIPHY
+
+Image via: 
+Constant-velocity joint – Wikipedia
+
+The result is perfect alignment between the speed of the input shaft and the speed of the output shaft. A true “constant velocity” joint. Another great feature of these joints is that they are able to accommodate angles as high as 50+ degrees.
+
+With this joint, engineers were able to solve the speed and vibration problem, but the Rzeppa joint still had one limitation: it could not plunge. In other words, simply replacing both Cardan joints with Rzeppa joints would still result in a shaft that had a fixed length. Another type of constant velocity joint was needed that would allow for the plunge movement that the slip yoke provided in the old-style driveshafts.
+
+The solution was the Tripod joint. Invented by Michel Orain in France, the tripod joint uses three roller bearings riding grooves. The bearings are attached to the shaft while the grooves are in a housing attached to the differential.
+
+via GIPHY
+
+If we make the housing transparent, we can better see what’s going on inside:
+
+via GIPHY
+
+Now, if we attach a plane to the three bearings, we can see how it moves:
+
+via GIPHY
+
+Notice that the plane does not wobble as it did with the Cardan joints. This is a true constant velocity joint. But, unlike the Rzeppa, this joint also allows plunge to happen:
+
+via GIPHY
+
+The amount of plunge was only limited by the length of the housing, and the maximum joint angle was limited by contact between the shaft and the inside of the housing opening while also stopping the bearing from coming out of the housing.
+
+Engineers finally had a halfshaft that could accommodate any camber angle, could allow for length change, and not introduce any vibrations into the system.
+
+Front Wheel Drive
+
+So far, we’ve only considered rear suspensions. With the advent of front wheel drive, however, engineers now had the extra complication of needing to steer the wheels as well as drive them. They needed to make sure that the halfshaft designs could accommodate the extra angles caused by steering the front wheels.
+
+Fortunately, the Rzeppa joints they were already using had the ability to accommodate angles up to 50+ degrees. This was more than enough for the steering angles these cars needed. The only remaining question was how much plunge did the tripod joint need to accomodate?
+
+To answer this question, engineers needed to build models and measure the angles and motion directly. These models could then be moved through the extremes of suspension travel and steering motion:
+
+via GIPHY
+
+Looking at the tripod joint in detail, we can see how much angle and travel will be required:
+
+via GIPHY
+
+We can do the same thing for the outer joint:
+
+via GIPHY
+
+What you may have noticed is that there is really not very much motion in the inner tripod joint during steering motions. This is because in this particular model, the center of the outer CV joint lies very close to the axis that the suspension steers around, called the kingpin axis:
+
+Image: Huibert Mees
+
+This means that as the suspension steers, the center of the outer CV joint makes only a small arc around the kingpin axis.
+
+But it is not always possible to place the outer CV joint so close to the kingpin axis. What if the package of our bearing and brakes meant that the outer CV joint had to move quite a ways inboard? What if the outer CV joint had to be located something like this:
+
+Image: Huibert Mees
+
+Now, as the suspension steers, the CV joint center will make a much larger arc around the kingpin axis, and this extra motion means there will be significantly more plunge movement in the inner joint:
+
+via GIPHY
+
+You can see why building these models is so valuable to suspension engineers. They are crucial to fully understanding how the halfshaft behaves and how much plunge and angle will be required from the inner CV joint design.
+
+For Durability, CV Joint Angles Should Be 1 To 6 Degrees In Normal Driving
+
+Image: David Tracy
+
+There is one last thing we need to worry about when designing halfshafts, and that is durability. We need to make sure the halfshafts will last a long time and won’t break prematurely. Of course, the components that make up the joint need to be made strong enough to withstand the torque of the engine but there are things we can do in the suspension design and differential placement that can help.
+
+There are numerous parts that make up the inner workings of CV joints. There are the 6 balls, there is a cage, and there are the inner and outer races the balls ride in. All of these parts live in a bath of grease that keeps them well lubricated. In order for all the parts to be continuously coated in grease, there needs to be some movement of the parts. Usually, this is not a problem because the suspension is often moving up and down slightly, and this causes the angle of the CV joints to change. When this happens, the parts inside the joints move relative to each other, and this causes the grease to move around as well.
+
+However, what if we designed the suspension and placed the differential in such a way that the angle of our CV joints was exactly zero degrees when there was one or two passengers in the car? If we drove this car down the highway for many hours, there would be almost no movement of the inner parts of the CV joints relative to each other, and there would be no movement of the grease either. It wouldn’t take long before all the grease would be pushed out of all the places where the metal of the balls rubbed against the metal of the cage and the inner and outer races, and soon you have metal-to-metal contact everywhere with no benefit of lubrication. That would not be a good thing. For this reason, engineers will always locate the differential in such a way that there is always some small angle in the inner and outer CV joints. That way, no matter what position the suspension is in, there will always be some movement of the CV joint parts relative to each other, which will ensure the grease is always moving to keep the parts well lubricated.
+
+We do need to make sure we don’t go overboard with this, though. Too much angle means there would be too much movement of the CV joint parts, and this could prematurely wear things out as well. The rule of thumb most engineers use in this case is to make sure that under the most likely loading condition, which for most cars is a drive and maybe one passenger, the angle of the CV joints is not less than 1 degree but also not more than 6 degrees. This way, we are always sure to have some movement of the grease inside the joint while not having too much movement causing a wear problem.
+
+Top graphic images: Warn; Art Morrison Enterprises
+
+car technology
+, 
+engineering
+, 
+Featured
+
+Follow us on:
+
+Google News
+
+MSN News
+
+Apple News+ 
+
+ Facebook 
+
+ WhatsApp 
+
+ Twitter 
+
+ LinkedIn 
+
+ Reddit 
+
+ Huibert Mees 
+
+ I have been an automotive engineer for all 31 years of my career, mostly leading chassis design work. Some fun suspension projects I led: The 2005 Ford GT and 2012 Tesla Model S. 
+
+ Read All My Posts » 
+
+Prev
+Older
+The Only GTA6 News That Matters: The Cars Have Working Turn Signals
+
+Newer
+The Ferrari 296 Challenge Stradale Makes 158 Fewer Horsepower Than The Normal One. Good
+Next
+
+Subscribe
+
+ Login
+
+Notify of 
+
+new follow-up comments
+
+new replies to my comments
+
+Please login to comment
+
+59
+ Comments 
+
+ Inline Feedbacks
+
+View all comments
+
+Member
+
+ Thomas The Tank Engine
+
+ 3 days ago
+
+Fascinating yet easy to understand, as always. Thanks.
+
+0
+
+Member
+
+ Shooting Brake
+
+ 4 days ago
+
+Thus why cv joints can wear out faster when people lift or lower a car, that regular angle is getting outside that 1-6 degree window. Fascinating stuff!
+
+2
+
+ ElkBelchSpeaks
+
+ 5 days ago
+
+Good article. Cleared a lot of things up for me.
+
+0
+
+Member
+
+ Really No Regrets
+
+ 5 days ago
+
+Thanks so much for the great article! 
+
+Happy you’ve got at least one more planned enough to share that it’s coming up.
+
+More, please!
+
+0
+
+ Dave Larkman
+
+ 5 days ago
+
+When I started at Lotus the driveshafts were the responsibility of the chassis department, not Powertrain. 
+
+However as calculating plunge is a pain they got forced on to Powertrain, and I got to be driveshaft boy. I managed to avoid cocking this up on quite a few production cars. It was never fun, because there is zero scope to get creative.
+
+3
+
+ Navarre
+
+ 5 days ago
+
+Suspensions are something I’ve swapped parts on, but never given much thought on beyond maintenance. Very interesting to actually learn a bit on the history and reasoning behind the components!
+
+1
+
+Member
+
+ Drs Cars
+
+ 5 days ago
+
+this was awesome. thanks for writing this up.
+
+2
+
+Member
+
+ TurboFarts
+
+ 5 days ago
+
+Great article!
+
+2
+
+« Previous
+
+1
+
+2
+
+Recent Posts
+
+ Do You Decorate Your Car For The Holidays? 
+
+ November 30, 2026 
+
+ 4 Comments 
+
+ Mercedes-Benz Is Trying To Solve The EV Excitement Problem With Fake Fire But I Figured This About Two Years Ago 
+
+ November 30, 2026 
+
+ 20 Comments 
+
+ Ford Is Reportedly Building A Monster 8.0-Liter Power Stroke V8 Diesel Pickup Truck Engine To Beat GM’s 8.3-Liter Duramax 
+
+ November 30, 2026 
+
+ 65 Comments 
+
+wpDiscuz
+59
+0
+Would love your thoughts, please comment.
+x
+(
+)
+x
+| 
+Reply
+Insert
+
+Search
+
+Notifications
+
+Load More 
+
+Delete all

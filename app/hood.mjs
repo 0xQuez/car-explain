@@ -1,0 +1,10 @@
+import { chromium } from 'playwright-core'
+const b = await chromium.launch({ channel: 'chrome', args: ['--enable-unsafe-swiftshader'] })
+const p = await b.newPage({ viewport: { width: 1280, height: 800 } })
+await p.goto('http://localhost:5173/', { waitUntil: 'networkidle', timeout: 60000 })
+await p.waitForTimeout(5000)
+console.log('parts:', JSON.stringify(await p.evaluate(() => window.__parts)))
+await p.getByRole('button', { name: 'Hood' }).click()
+await p.waitForTimeout(2500)
+await p.screenshot({ path: '/tmp/hood-open.png' })
+await b.close()

@@ -1,0 +1,1548 @@
+{
+  "summary": {
+    "claims": 91,
+    "claims_with_2plus_citing_hosts": 25,
+    "rate": 0.275,
+    "sources_not_in_corpus": [
+      "https://archive.org/details/neetsmodules_202003",
+      "https://en.wikipedia.org/wiki/Motor_mount",
+      "https://www.aa1car.com/library/ohc_head.htm",
+      "https://www.aa1car.com/library/pwrbrake.htm",
+      "https://www.aa1car.com/library/valve_springs.htm",
+      "https://www.howacarworks.com/basics/how-car-cooling-systems-work"
+    ]
+  },
+  "claims": [
+    {
+      "component": "valves",
+      "claim": "Every cylinder needs a way in and a way out.",
+      "verifiable": true,
+      "cited_sources": 3,
+      "citing_hosts": [
+        "www.howacarworks.com"
+      ],
+      "coverage": [
+        [
+          "www.howacarworks.com",
+          0.67
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "valves",
+      "claim": "The intake valve opens to let air and fuel in.",
+      "verifiable": true,
+      "cited_sources": 3,
+      "citing_hosts": [
+        "www.howacarworks.com"
+      ],
+      "coverage": [
+        [
+          "www.howacarworks.com",
+          0.5
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "valves",
+      "claim": "The exhaust valve opens to let burnt gas out.",
+      "verifiable": true,
+      "cited_sources": 3,
+      "citing_hosts": [
+        "www.howacarworks.com"
+      ],
+      "coverage": [
+        [
+          "www.howacarworks.com",
+          0.5
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "valves",
+      "claim": "A camshaft, a shaft with egg-shaped lobes, pushes each valve open as it turns.",
+      "verifiable": true,
+      "cited_sources": 3,
+      "citing_hosts": [
+        "www.howacarworks.com"
+      ],
+      "coverage": [
+        [
+          "www.howacarworks.com",
+          0.88
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "valves",
+      "claim": "A spring pulls the valve shut again.",
+      "verifiable": true,
+      "cited_sources": 3,
+      "citing_hosts": [
+        "www.howacarworks.com"
+      ],
+      "coverage": [
+        [
+          "www.howacarworks.com",
+          0.4
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "valves",
+      "claim": "Because the camshaft is geared to the crankshaft, the valves move in step with the pistons, and that relationship is engine timing.",
+      "verifiable": true,
+      "cited_sources": 3,
+      "citing_hosts": [
+        "www.howacarworks.com"
+      ],
+      "coverage": [
+        [
+          "www.howacarworks.com",
+          0.45
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "valves",
+      "claim": "If the belt or chain that links them slips, a piston can hit a valve.",
+      "verifiable": true,
+      "cited_sources": 3,
+      "citing_hosts": [
+        "www.howacarworks.com"
+      ],
+      "coverage": [
+        [
+          "www.howacarworks.com",
+          0.5
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "valves",
+      "claim": "Older engines used pushrods and rocker arms to pass the cam's push up to the valves.",
+      "verifiable": true,
+      "cited_sources": 3,
+      "citing_hosts": [
+        "www.howacarworks.com"
+      ],
+      "coverage": [
+        [
+          "www.howacarworks.com",
+          0.67
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "valves",
+      "claim": "Most modern engines put one or two camshafts directly above the valves.",
+      "verifiable": true,
+      "cited_sources": 3,
+      "citing_hosts": [
+        "www.howacarworks.com"
+      ],
+      "coverage": [
+        [
+          "www.howacarworks.com",
+          0.83
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "valves",
+      "claim": "That removes those parts and allows higher engine speeds.",
+      "verifiable": true,
+      "cited_sources": 3,
+      "citing_hosts": [
+        "www.howacarworks.com"
+      ],
+      "coverage": [
+        [
+          "www.howacarworks.com",
+          0.83
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "brake-booster",
+      "claim": "The pedal alone cannot produce enough force to stop a car quickly, so most cars use a brake booster.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org"
+      ],
+      "coverage": [
+        [
+          "en.wikipedia.org",
+          0.64
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "brake-booster",
+      "claim": "It is a round canister between the pedal and the master cylinder.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org"
+      ],
+      "coverage": [
+        [
+          "en.wikipedia.org",
+          0.6
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "brake-booster",
+      "claim": "Inside, a flexible diaphragm divides the canister into two chambers.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org"
+      ],
+      "coverage": [
+        [
+          "en.wikipedia.org",
+          0.5
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "brake-booster",
+      "claim": "The engine supplies vacuum to the front chamber.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org"
+      ],
+      "coverage": [
+        [
+          "en.wikipedia.org",
+          0.8
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "brake-booster",
+      "claim": "When you press the pedal, a valve lets air into the rear chamber.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org"
+      ],
+      "coverage": [
+        [
+          "en.wikipedia.org",
+          0.67
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "brake-booster",
+      "claim": "The pressure difference across the diaphragm pushes it forward, and that push adds to your foot.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org"
+      ],
+      "coverage": [
+        [
+          "en.wikipedia.org",
+          0.8
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "brake-booster",
+      "claim": "A light pedal force becomes a large force at the master cylinder.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org"
+      ],
+      "coverage": [
+        [
+          "en.wikipedia.org",
+          0.57
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "brake-booster",
+      "claim": "It only works while the engine runs and vacuum is present.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org"
+      ],
+      "coverage": [
+        [
+          "en.wikipedia.org",
+          0.6
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "brake-booster",
+      "claim": "If the engine stops, the pedal feels hard and the car takes longer to stop.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org"
+      ],
+      "coverage": [
+        [
+          "en.wikipedia.org",
+          0.38
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "half-shaft",
+      "claim": "In a front-wheel-drive car, each front wheel is driven by a shaft called a half shaft, or drive axle.",
+      "verifiable": true,
+      "cited_sources": 3,
+      "citing_hosts": [
+        "www.aa1car.com",
+        "www.howacarworks.com",
+        "www.theautopian.com"
+      ],
+      "coverage": [
+        [
+          "www.aa1car.com",
+          1.0
+        ],
+        [
+          "www.theautopian.com",
+          0.75
+        ],
+        [
+          "www.howacarworks.com",
+          1.0
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "component": "half-shaft",
+      "claim": "One end connects to the transaxle, the other to the wheel hub.",
+      "verifiable": true,
+      "cited_sources": 3,
+      "citing_hosts": [
+        "www.aa1car.com",
+        "www.theautopian.com"
+      ],
+      "coverage": [
+        [
+          "www.aa1car.com",
+          1.0
+        ],
+        [
+          "www.theautopian.com",
+          0.67
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "component": "half-shaft",
+      "claim": "The shaft must keep turning while the wheel steers and while the suspension moves up and down.",
+      "verifiable": true,
+      "cited_sources": 3,
+      "citing_hosts": [
+        "www.aa1car.com",
+        "www.howacarworks.com",
+        "www.theautopian.com"
+      ],
+      "coverage": [
+        [
+          "www.aa1car.com",
+          0.89
+        ],
+        [
+          "www.theautopian.com",
+          0.89
+        ],
+        [
+          "www.howacarworks.com",
+          0.56
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "component": "half-shaft",
+      "claim": "A simple hinge cannot do that smoothly, because its output speed rises and falls twice per turn.",
+      "verifiable": true,
+      "cited_sources": 3,
+      "citing_hosts": [
+        "www.aa1car.com",
+        "www.theautopian.com"
+      ],
+      "coverage": [
+        [
+          "www.aa1car.com",
+          0.64
+        ],
+        [
+          "www.theautopian.com",
+          0.64
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "component": "half-shaft",
+      "claim": "A ball-type joint at the wheel end lets the shaft bend through a wide angle.",
+      "verifiable": true,
+      "cited_sources": 3,
+      "citing_hosts": [
+        "www.aa1car.com",
+        "www.howacarworks.com",
+        "www.theautopian.com"
+      ],
+      "coverage": [
+        [
+          "www.aa1car.com",
+          0.7
+        ],
+        [
+          "www.theautopian.com",
+          0.6
+        ],
+        [
+          "www.howacarworks.com",
+          0.7
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "component": "half-shaft",
+      "claim": "A tripod joint at the gearbox end lets the length change as the suspension moves.",
+      "verifiable": true,
+      "cited_sources": 3,
+      "citing_hosts": [
+        "www.aa1car.com",
+        "www.howacarworks.com",
+        "www.theautopian.com"
+      ],
+      "coverage": [
+        [
+          "www.aa1car.com",
+          0.75
+        ],
+        [
+          "www.theautopian.com",
+          0.75
+        ],
+        [
+          "www.howacarworks.com",
+          0.5
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "component": "half-shaft",
+      "claim": "Rubber boots keep grease in and grit out.",
+      "verifiable": true,
+      "cited_sources": 3,
+      "citing_hosts": [
+        "www.aa1car.com",
+        "www.theautopian.com"
+      ],
+      "coverage": [
+        [
+          "www.aa1car.com",
+          0.6
+        ],
+        [
+          "www.theautopian.com",
+          0.4
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "component": "half-shaft",
+      "claim": "A split boot lets dirt reach the joint, and it fails soon after, usually clicking on turns.",
+      "verifiable": true,
+      "cited_sources": 3,
+      "citing_hosts": [
+        "www.aa1car.com"
+      ],
+      "coverage": [
+        [
+          "www.aa1car.com",
+          0.67
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "water-pump",
+      "claim": "The water pump moves coolant around the engine.",
+      "verifiable": true,
+      "cited_sources": 3,
+      "citing_hosts": [
+        "en.wikipedia.org",
+        "www.aa1car.com"
+      ],
+      "coverage": [
+        [
+          "www.aa1car.com",
+          0.67
+        ],
+        [
+          "en.wikipedia.org",
+          1.0
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "component": "water-pump",
+      "claim": "It is a small centrifugal pump, usually driven by the same belt that turns the alternator.",
+      "verifiable": true,
+      "cited_sources": 3,
+      "citing_hosts": [
+        "en.wikipedia.org",
+        "www.aa1car.com"
+      ],
+      "coverage": [
+        [
+          "www.aa1car.com",
+          0.38
+        ],
+        [
+          "en.wikipedia.org",
+          0.88
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "component": "water-pump",
+      "claim": "Coolant enters at the centre of a spinning impeller and is thrown outward, so the pump pushes a steady flow rather than building high pressure.",
+      "verifiable": true,
+      "cited_sources": 3,
+      "citing_hosts": [
+        "en.wikipedia.org"
+      ],
+      "coverage": [
+        [
+          "en.wikipedia.org",
+          0.73
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "water-pump",
+      "claim": "The coolant leaves the pump, passes through the engine block and cylinder head, and takes heat with it.",
+      "verifiable": true,
+      "cited_sources": 3,
+      "citing_hosts": [
+        "en.wikipedia.org",
+        "www.aa1car.com"
+      ],
+      "coverage": [
+        [
+          "www.aa1car.com",
+          0.55
+        ],
+        [
+          "en.wikipedia.org",
+          0.73
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "component": "water-pump",
+      "claim": "It then reaches the radiator, gives up that heat to the air, and returns.",
+      "verifiable": true,
+      "cited_sources": 3,
+      "citing_hosts": [],
+      "coverage": [],
+      "ok": false
+    },
+    {
+      "component": "water-pump",
+      "claim": "A seal keeps coolant away from the bearing.",
+      "verifiable": true,
+      "cited_sources": 3,
+      "citing_hosts": [
+        "en.wikipedia.org",
+        "www.aa1car.com"
+      ],
+      "coverage": [
+        [
+          "www.aa1car.com",
+          0.6
+        ],
+        [
+          "en.wikipedia.org",
+          0.6
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "component": "water-pump",
+      "claim": "When the seal starts to fail, coolant drips from a small weep hole underneath, which is a warning rather than a fault in itself.",
+      "verifiable": true,
+      "cited_sources": 3,
+      "citing_hosts": [
+        "en.wikipedia.org",
+        "www.aa1car.com"
+      ],
+      "coverage": [
+        [
+          "www.aa1car.com",
+          0.38
+        ],
+        [
+          "en.wikipedia.org",
+          0.46
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "component": "water-pump",
+      "claim": "A worn bearing usually makes a whining or grinding noise before it lets go.",
+      "verifiable": true,
+      "cited_sources": 3,
+      "citing_hosts": [],
+      "coverage": [],
+      "ok": false
+    },
+    {
+      "component": "engine-mount",
+      "claim": "An engine is heavy and it twists.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [],
+      "coverage": [],
+      "ok": false
+    },
+    {
+      "component": "engine-mount",
+      "claim": "Every time you press the accelerator, the engine tries to rotate in the opposite direction to its spinning parts.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "www.aa1car.com"
+      ],
+      "coverage": [
+        [
+          "www.aa1car.com",
+          0.45
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "engine-mount",
+      "claim": "Engine mounts hold it in place and absorb that movement.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [],
+      "coverage": [],
+      "ok": false
+    },
+    {
+      "component": "engine-mount",
+      "claim": "A mount is a block of rubber bonded between two metal plates.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [],
+      "coverage": [],
+      "ok": false
+    },
+    {
+      "component": "engine-mount",
+      "claim": "One plate bolts to the engine, the other to the body.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "www.aa1car.com"
+      ],
+      "coverage": [
+        [
+          "www.aa1car.com",
+          0.5
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "engine-mount",
+      "claim": "The rubber takes the vibration that would otherwise reach the cabin, and it allows a small amount of movement so the engine does not fight the chassis.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [],
+      "coverage": [],
+      "ok": false
+    },
+    {
+      "component": "engine-mount",
+      "claim": "Many cars use mounts filled with fluid, which damp larger shakes better than rubber alone.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "www.aa1car.com"
+      ],
+      "coverage": [
+        [
+          "www.aa1car.com",
+          0.4
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "engine-mount",
+      "claim": "When a mount splits, the engine moves further than it should.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "www.aa1car.com"
+      ],
+      "coverage": [
+        [
+          "www.aa1car.com",
+          0.4
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "engine-mount",
+      "claim": "You feel a clunk when you pull away or change gear, and the whole car shakes at idle.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [],
+      "coverage": [],
+      "ok": false
+    },
+    {
+      "component": "can-bus",
+      "claim": "Modern cars have dozens of computers, and wiring every one to every other one would need a huge amount of copper.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org"
+      ],
+      "coverage": [
+        [
+          "en.wikipedia.org",
+          0.6
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "can-bus",
+      "claim": "The controller area network, or CAN bus, replaces that with two wires.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org"
+      ],
+      "coverage": [
+        [
+          "en.wikipedia.org",
+          0.8
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "can-bus",
+      "claim": "Every computer taps into the same pair.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org"
+      ],
+      "coverage": [
+        [
+          "en.wikipedia.org",
+          0.75
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "can-bus",
+      "claim": "Each message carries an identifier that says what it is about, not who sent it, and every computer decides for itself whether to listen.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org"
+      ],
+      "coverage": [
+        [
+          "en.wikipedia.org",
+          0.82
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "can-bus",
+      "claim": "When two send at once, the one with the higher priority wins and the other waits, so messages do not collide.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org"
+      ],
+      "coverage": [
+        [
+          "en.wikipedia.org",
+          0.62
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "can-bus",
+      "claim": "A typical car network runs at 500 kilobits per second, which is fast enough for wheel speeds and engine data.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org"
+      ],
+      "coverage": [
+        [
+          "en.wikipedia.org",
+          0.64
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "can-bus",
+      "claim": "Because all traffic is shared, a fault on the bus can affect many systems at once, which is why diagnosis starts with the wiring.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org"
+      ],
+      "coverage": [
+        [
+          "en.wikipedia.org",
+          0.6
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "fuse-box",
+      "claim": "A fuse is a deliberate weak point.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org"
+      ],
+      "coverage": [
+        [
+          "en.wikipedia.org",
+          0.5
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "fuse-box",
+      "claim": "Current passes through a thin metal strip, and if too much current flows, the strip melts and breaks the circuit.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org"
+      ],
+      "coverage": [
+        [
+          "en.wikipedia.org",
+          0.8
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "fuse-box",
+      "claim": "That stops the wire behind it from overheating and starting a fire.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org"
+      ],
+      "coverage": [
+        [
+          "en.wikipedia.org",
+          0.5
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "fuse-box",
+      "claim": "The fuse box holds these fuses together, usually with relays beside them.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org"
+      ],
+      "coverage": [
+        [
+          "en.wikipedia.org",
+          0.57
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "fuse-box",
+      "claim": "Each fuse is rated in amps and protects one circuit, so the label on the lid matters more than the number on the fuse.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org"
+      ],
+      "coverage": [
+        [
+          "en.wikipedia.org",
+          0.5
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "fuse-box",
+      "claim": "Replacing a blown fuse with a larger one removes the protection and may damage the wiring instead.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org"
+      ],
+      "coverage": [
+        [
+          "en.wikipedia.org",
+          0.89
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "fuse-box",
+      "claim": "If a fuse blows again immediately, the fault is downstream: a short circuit or a component drawing too much current.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org"
+      ],
+      "coverage": [
+        [
+          "en.wikipedia.org",
+          0.73
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "fuse-box",
+      "claim": "Testing a fuse means checking for continuity, not just looking at it.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [],
+      "coverage": [],
+      "ok": false
+    },
+    {
+      "component": "starter",
+      "claim": "The starter is a powerful electric motor that turns the engine until it fires.",
+      "verifiable": true,
+      "cited_sources": 3,
+      "citing_hosts": [
+        "en.wikipedia.org",
+        "www.aa1car.com"
+      ],
+      "coverage": [
+        [
+          "www.aa1car.com",
+          0.5
+        ],
+        [
+          "en.wikipedia.org",
+          0.88
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "component": "starter",
+      "claim": "It draws a very large current from the battery, often several hundred amps, which is why the cables to it are thick.",
+      "verifiable": true,
+      "cited_sources": 3,
+      "citing_hosts": [
+        "en.wikipedia.org"
+      ],
+      "coverage": [
+        [
+          "en.wikipedia.org",
+          0.6
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "starter",
+      "claim": "When you turn the key, a solenoid pulls a small gear forward so it meshes with a toothed ring on the flywheel.",
+      "verifiable": true,
+      "cited_sources": 3,
+      "citing_hosts": [
+        "en.wikipedia.org"
+      ],
+      "coverage": [
+        [
+          "en.wikipedia.org",
+          1.0
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "starter",
+      "claim": "Only then does the motor spin.",
+      "verifiable": true,
+      "cited_sources": 3,
+      "citing_hosts": [
+        "en.wikipedia.org",
+        "www.aa1car.com"
+      ],
+      "coverage": [
+        [
+          "www.aa1car.com",
+          0.5
+        ],
+        [
+          "en.wikipedia.org",
+          1.0
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "component": "starter",
+      "claim": "The small gear drives a much larger toothed ring, so the motor turns fast while the engine turns slowly with far more force.",
+      "verifiable": true,
+      "cited_sources": 3,
+      "citing_hosts": [
+        "en.wikipedia.org"
+      ],
+      "coverage": [
+        [
+          "en.wikipedia.org",
+          0.92
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "starter",
+      "claim": "Once the engine runs, the gear retracts so it is not driven at engine speed.",
+      "verifiable": true,
+      "cited_sources": 3,
+      "citing_hosts": [
+        "en.wikipedia.org",
+        "www.aa1car.com"
+      ],
+      "coverage": [
+        [
+          "www.aa1car.com",
+          0.43
+        ],
+        [
+          "en.wikipedia.org",
+          0.86
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "component": "starter",
+      "claim": "A single click with no cranking usually means the battery is flat or the solenoid contacts are worn.",
+      "verifiable": true,
+      "cited_sources": 3,
+      "citing_hosts": [
+        "en.wikipedia.org"
+      ],
+      "coverage": [
+        [
+          "en.wikipedia.org",
+          0.7
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "starter",
+      "claim": "A slow, laboured crank points to the battery or the cables rather than the motor itself.",
+      "verifiable": true,
+      "cited_sources": 3,
+      "citing_hosts": [
+        "en.wikipedia.org"
+      ],
+      "coverage": [
+        [
+          "en.wikipedia.org",
+          0.78
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "hvac",
+      "claim": "The heater and the air conditioner are two separate systems that share one box under the dashboard.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org",
+        "www.howacarworks.com"
+      ],
+      "coverage": [
+        [
+          "www.howacarworks.com",
+          0.67
+        ],
+        [
+          "en.wikipedia.org",
+          0.83
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "component": "hvac",
+      "claim": "The heater takes hot coolant from the engine and passes it through a small radiator called a heater core.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org",
+        "www.howacarworks.com"
+      ],
+      "coverage": [
+        [
+          "www.howacarworks.com",
+          0.7
+        ],
+        [
+          "en.wikipedia.org",
+          0.8
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "component": "hvac",
+      "claim": "A fan blows air over it, and the warmed air enters the cabin.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org",
+        "www.howacarworks.com"
+      ],
+      "coverage": [
+        [
+          "www.howacarworks.com",
+          0.5
+        ],
+        [
+          "en.wikipedia.org",
+          0.75
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "component": "hvac",
+      "claim": "That is why the heater only works once the engine is warm.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org",
+        "www.howacarworks.com"
+      ],
+      "coverage": [
+        [
+          "www.howacarworks.com",
+          0.8
+        ],
+        [
+          "en.wikipedia.org",
+          1.0
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "component": "hvac",
+      "claim": "The air conditioner works the other way.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org",
+        "www.howacarworks.com"
+      ],
+      "coverage": [
+        [
+          "www.howacarworks.com",
+          0.5
+        ],
+        [
+          "en.wikipedia.org",
+          1.0
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "component": "hvac",
+      "claim": "A compressor, driven by the engine belt, squeezes refrigerant gas so it releases heat at a condenser in front of the radiator.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org",
+        "www.howacarworks.com"
+      ],
+      "coverage": [
+        [
+          "www.howacarworks.com",
+          0.36
+        ],
+        [
+          "en.wikipedia.org",
+          0.91
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "component": "hvac",
+      "claim": "The cooled refrigerant then passes through an evaporator, and air blown across it loses heat.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org",
+        "www.howacarworks.com"
+      ],
+      "coverage": [
+        [
+          "www.howacarworks.com",
+          0.44
+        ],
+        [
+          "en.wikipedia.org",
+          0.78
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "component": "hvac",
+      "claim": "A blend door mixes hot and cold air to reach the temperature you asked for.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org",
+        "www.howacarworks.com"
+      ],
+      "coverage": [
+        [
+          "www.howacarworks.com",
+          0.43
+        ],
+        [
+          "en.wikipedia.org",
+          0.43
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "component": "hvac",
+      "claim": "The evaporator also dries the air, which is why the windscreen clears faster.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org"
+      ],
+      "coverage": [
+        [
+          "en.wikipedia.org",
+          0.4
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "unibody",
+      "claim": "Most cars do not sit on a separate frame.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org"
+      ],
+      "coverage": [
+        [
+          "en.wikipedia.org",
+          1.0
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "unibody",
+      "claim": "The body panels are welded together into one stiff box, and that box carries the loads.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org"
+      ],
+      "coverage": [
+        [
+          "en.wikipedia.org",
+          0.86
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "unibody",
+      "claim": "This is a unibody, and it saves a great deal of weight.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org"
+      ],
+      "coverage": [
+        [
+          "en.wikipedia.org",
+          0.8
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "unibody",
+      "claim": "Because the structure is the body, it is shaped to do two opposite jobs.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org"
+      ],
+      "coverage": [
+        [
+          "en.wikipedia.org",
+          0.67
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "unibody",
+      "claim": "In a crash, the front and rear sections are designed to fold and absorb energy, while the passenger cell stays rigid.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org",
+        "www.howacarworks.com"
+      ],
+      "coverage": [
+        [
+          "en.wikipedia.org",
+          0.67
+        ],
+        [
+          "www.howacarworks.com",
+          0.42
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "component": "unibody",
+      "claim": "That is why a bent crumple zone is not simply straightened out: the metal has already done its work and lost the shape that made it predictable.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org"
+      ],
+      "coverage": [
+        [
+          "en.wikipedia.org",
+          0.5
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "unibody",
+      "claim": "Repairs are made to measured points, and the seams where panels join are the places to inspect for rust and for earlier accident damage.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org"
+      ],
+      "coverage": [
+        [
+          "en.wikipedia.org",
+          0.38
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "wheel-rim",
+      "claim": "The rim is the metal hoop that the tyre sits on.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org"
+      ],
+      "coverage": [
+        [
+          "en.wikipedia.org",
+          0.5
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "wheel-rim",
+      "claim": "It holds the tyre's beads against the edges so the tyre stays inflated and does not walk off the wheel in a corner.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org"
+      ],
+      "coverage": [
+        [
+          "en.wikipedia.org",
+          0.6
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "wheel-rim",
+      "claim": "Diameter is the size of the hoop.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org"
+      ],
+      "coverage": [
+        [
+          "en.wikipedia.org",
+          0.67
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "wheel-rim",
+      "claim": "Width is how far apart the beads sit.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org"
+      ],
+      "coverage": [
+        [
+          "en.wikipedia.org",
+          0.67
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "wheel-rim",
+      "claim": "Offset is where the mounting face sits relative to the centre line, and it decides how far the wheel sticks out and how the steering feels.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [],
+      "coverage": [],
+      "ok": false
+    },
+    {
+      "component": "wheel-rim",
+      "claim": "The bolt pattern must match the hub, and on most cars the wheel centres on the hub bore rather than on the studs.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [],
+      "coverage": [],
+      "ok": false
+    },
+    {
+      "component": "wheel-rim",
+      "claim": "Alloy rims are lighter and stiffer than steel.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org"
+      ],
+      "coverage": [
+        [
+          "en.wikipedia.org",
+          0.6
+        ]
+      ],
+      "ok": false
+    },
+    {
+      "component": "wheel-rim",
+      "claim": "Lighter wheels help the suspension do its job, because less mass has to be controlled over every bump.",
+      "verifiable": true,
+      "cited_sources": 2,
+      "citing_hosts": [
+        "en.wikipedia.org",
+        "www.aa1car.com"
+      ],
+      "coverage": [
+        [
+          "en.wikipedia.org",
+          0.4
+        ],
+        [
+          "www.aa1car.com",
+          0.4
+        ]
+      ],
+      "ok": true
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+Home
+,
+
+ Auto Repair Library
+, 
+ Auto Parts
+, 
+Accessories
+, 
+ Tools
+, 
+Manuals & Books
+, 
+Car BLOG
+, 
+Links
+, 
+Index
+
+What is Spark Knock (Detonation)?
+
+by 
+Larry Carley
+ copyright AA1Car.com
+
+Spark Knock is a knocking, rattling or pinging noise that may be heard when he engine is accelerating or is working hard under load (driving up a hill, towing a trailer, passing on the highway, etc.). Spark knock means the fuel is detonating.
+
+Detonation
+ is when the fuel explodes erratically instead of burning smoothly. It occurs when there is too much heat and compression in the combustion chamber. It is similar to preignition, but preignition is when the fuel ignites before the spark occurs because of a hot spot inside the combustion chamber. Preignition can burn a hole right through the top of a piston (see photo below).
+
+Detonation damage to a piston
+
+Detonation is very bad for your engine because over a long period of time it may cause the head gasket to fail, the rings to break, piston lands to crack and/or rod bearing damage.
+
+WHAT CAUSES OF SPARK KNOCK?
+
+Things that can cause spark knock (detonation) include:
+
+(1) The 
+EGR valve
+ that is not working. The EGR valve is supposed to open when the engine is accelerating or lugging under a load. This allows intake vacuum to suck some exhaust in through the EGR valve to dilute the air/fuel mixture slightly. This lowers combustion temperatures and prevents knock. Inspect the operation of the EGR valve, and check for a buildup of carbon deposits on the valve pintle or valve port that may be blocking the flow of exhaust back into the engine. Clean off the carbon deposits with a wire brush and carburetor cleaner, or replace the EGR valve if it is defective.
+
+(2) A bad knock sensor. Your engine has a knock sensor that should detect detonation and tell the computer to retard the ignition timing. If your engine requires premium grade fuel, but you are using regular or mid-grade fuel, the knock sensor should detect any detonation that may occur when the engine is working hard under a load and cause the PCM to retard timing. This reduces power a bit but protects your engine against detonation. However, if the knock sensor is not working, spark timing will not retard when it should. Consequently, you may hear a pinging or rattling sound (spark knock) when accelerating, driving up a hill, or when the engine is lugging under a heavy load.
+
+The knock sensor can be tested by tapping on the engine near the sensor (not the sensor itself) with a wrench while watching spark timing and/or knock sensor input on a scan tool to see if it sends a timing retard signal.
+
+NOTE:
+ Overadvanted ignition timing can also cause the same thing (spark knock). But on most late model engines, ignition timing is not adjustable and is controlled by the engine computer. The only way to change the timing advance would be to 
+flash reprogram
+ the PCM.
+
+(3) Excessive carbon buildup in the combustion chambers and on the tops of the pistons. This is usually more of an issue with older, high mileage engines or vehicles that are only driven for short trips and never fully warm up. Treating the engine with a dose of top cleaner or a fuel system additive that also removes carbon from the combustion chamber can usually clears this up. Some repair shops use a machine called a MotorVac to perform an engine carbon cleaning procedure. The machine uses a concentrated detergent to flush out the fuel injection system and combustion chambers.
+
+(4) Compression ratio too high. If an engine has been rebuilt and the cylinders have been bored to oversize, it will increase the engine's static compression ratio. Or, if the cylinder head has been resurfaced to restore flatness, this will reduce the volume of the combustion chamber and also increase the engine's static compression ratio. These changes will increase engine power, but also the risk of detonation on regular 87 octane fuel. Such modifications may require using higher octane 89 or 93 octane premium fuel and/or retarding spark timing. Engines that are supercharged or turbocharged are also at much higher risk of detonation because the forced air induction system increases compression. This usually requires using premium fuel.
+
+(5)
+ Low octane gas
+. Regular grade gasoline is supposed to have an octane rating of 87. If the gas station or their refiner is cutting corners and the fuel is not 87, it may cause spark knock. The fix for this is to try a tank of mid-range or premium gasoline. Be warned, though, that some stations cheat on this too, and don't always give you the octane rating claimed on the pump. Premium gas costs more, but your engine may need it to reduce the knocking. Or, if you always buy gas at the same gas station, try a different gas station. Don't buy the cheapest gas you can find. BP, Shell and Mobil are all good brands.
+
+(6) 
+Engine overheating
+. If the engine is running too hot because of low coolant, a cooling fan that isn't working, a plugged radiator, bad water pump, sticking thermostat, etc., it may cause the fuel to detonate.
+
+(7) Too much turbo boost. If your engine is turbocharged, excessive boost pressure can cause detonation and engine damage. Boost pressure is controlled by the engine computer, a Manifold Absolute Pressure (MAP) sensor, and a device called a "wastegate" that opens to vent pressure produced by the turbo when it exceeds a preset level. If the MAP sensor is not reporting boost pressure to the computer correctly, or the computer is not processing the sensor inputs correctly, or the wastegate is not opening, the engine can experience over-boost, detonation and possible damage.
+
+(8)Lean fuel mixture. A lean fuel mixture (too much air/not enough fuel) is more likely to experience detonation than a normal fuel mixture or a rich fuel mixture. A lean fuel mixture may be caused by dirty fuel injectors, low fuel pressure (possibly due to a leaky fuel pressure regulator or a weak fuel pump), engine air/vacuum leaks, or a faulty Mass Airflow (MAF) sensor.
+
+ Related Articles:
+
+What Is Detonation
+
+Troubleshoot Engine Misfires (P030X codes)
+
+Exhaust Gas Recirculation (EGR)
+
+Bad Gasoline Can Cause Performance Problems
+
+Bad Gas Update
+
+Fuel Octane Ratings & Recommendations
+
+Overheating: Causes & Cures
+
+Engine Vacuum Leaks
+
+ Click Here to See More Carley Automotive Technical Articles
+
+Be sure to visit our other websites:
+
+OBD2HELP
+
+ScanToolHelp
+
+TROUBLE-CODES

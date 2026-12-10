@@ -1,0 +1,40 @@
+Windshield washer fluid (also called windshield wiper fluid, wiper fluid, screen wash (in the UK), or washer fluid) is a fluid for motor vehicles that is used in cleaning the windshield with the windshield wiper while the vehicle is being driven.
+
+
+== Delivery system ==
+A control within the car can be operated to spray washer fluid onto the windshield, typically using an electrical pump via jets mounted either beneath the windshield or beneath the wiper blade(s). The windshield wipers are automatically turned on, cleaning dirt and debris off the windshield. Some vehicles use the same method to clean the rear window or the headlights. The first windshield cleaner unit offered for automobiles was in 1936, as an aftermarket option to be installed on cars after they were bought. In 1946, General Motors installed windshield washers on all their vehicles as an extra cost option, while Chrysler offered the feature optionally in 1950 and Ford offered them in 1952.
+Washer fluid may sometimes be preheated before being delivered onto the windshield. This is especially desirable in colder climates when a thin layer of ice or frost accumulates on the windshield's surface, as it eliminates the need to manually scrape the windshield or pour warm water on the glass. Although there are a few aftermarket preheat devices available, many automobile makers offer this feature factory installed on at least some of their vehicles. For example, General Motors had begun equipping vehicles with heated washer fluid systems from the factory beginning in 2006 with the Buick Lucerne sedan. The system emits a fine mist of heated water that clears frost without damaging the windshield itself. GM also claims heated washer fluid helps in removing bug splatters and other road accumulation. The company halted the production of these mechanisms after they found that it was prone to starting engine fires. Mercedes-Benz has used a thermostatically controlled heating element, with the engine coolant as the heat source, since the mid-1980s on certain models. Many other manufacturers have employed electrically heated washer nozzles primarily to prevent them from freezing closed, not in an attempt to heat the fluid itself.
+
+
+== Varieties ==
+Windshield washer fluid is sold in many formulations, some are pre-mixed and others require dilution before use. Common washer fluid solutions are given labels such as "All-Season", "Bug Remover", or "De-icer".
+Typical formulations include a surfactant, water softener, and an antifreeze (but not glycol based as in coolants).  Alkyl sulfates and fatty alcohol ethers are typical surfactants.
+Dilution factors will vary depending on season, for example in winter, the dilution factor may be 1:1, whereas during summer the dilution factor may be 1:10. It is sometimes sold as sachet of crystals, which is also diluted with water. Distilled or deionised water is the preferred diluent, since it will not leave trace mineral deposits on the glass.
+Antifreeze may be added to a mixture to give the product a lower freezing temperature. Antifreezes in screenwash are typically ethanol based, but not ethylene glycol.
+
+Many cars display a warning when the fluid level is low, and some car makers have replaced the float sensor generating this signal with a simple two-pin probe in the tank. This requires a (slightly) conductive fluid, which most common windshield washer fluid mixtures are.
+
+
+== Concerns ==
+Consumer advocacy groups and auto enthusiasts believe that the solvents present in some windshield washer fluid can damage the vehicle.  Critics point to the corrosive effects of ethanol, methanol, and other components on paint, rubber, car wax, and plastics, and groups propose various alternatives and homemade recipes to protect the finish and mechanics of the motor vehicle.
+
+
+== See also ==
+Antifreeze
+
+
+== References ==
+
+
+== Further reading ==
+Becalski A, Bartlett KH (2006). "Methanol exposure to car occupants from windshield washing fluid: a pilot study". Indoor Air. 16 (2): 153–7. Bibcode:2006InAir..16..153B. doi:10.1111/j.1600-0668.2005.00411.x. PMID 16507042. INIST 17673395.
+Chong C, Hamersma B (1995). "Automobile radiator antifreeze and windshiled washer fluid as IBA carriers for rooting woody cuttings". HortScience. 30 (2): 363–5. doi:10.21273/HORTSCI.30.2.363. INIST 3497164.
+Davis LE, Hudson D, Benson BE, Jones Easom LA, Coleman JK (2002). "Methanol poisoning exposures in the United States: 1993–1998". Journal of Toxicology. Clinical Toxicology. 40 (4): 499–505. doi:10.1081/CLT-120006753. PMID 12217003. S2CID 13222292. INIST 13873183.
+Glazer M, Dross P (1993). "Necrosis of the putamen caused by methanol intoxication: MR findings". American Journal of Roentgenology. 160 (5): 1105–6. doi:10.2214/ajr.160.5.8470586. PMID 8470586. INIST 4763461.
+Jackson MH, Payne HA (1995). "Bittering agents: their potential application in reducing ingestions of engine coolants and windshield wash". Veterinary and Human Toxicology. 37 (4): 323–6. PMID 8540219. INIST 10657858.
+Knibbs LD, de Dear RJ, Atkinson SE (2009). "Field study of air change and flow rate in six automobiles" (PDF). Indoor Air. 19 (4): 303–13. Bibcode:2009InAir..19..303K. doi:10.1111/j.1600-0668.2009.00593.x. PMID 19500174. INIST 21721138.
+Mullins ME, Zane Horowitz B (2004). "Was it necessary to add Bitrex (denatonium benzoate) to automotive products?". Veterinary and Human Toxicology. 46 (3): 150–2. PMID 15171494. INIST 15763276.
+
+
+== External links ==
+ Media related to Windshield washer fluid reservoirs at Wikimedia Commons

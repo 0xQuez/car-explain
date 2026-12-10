@@ -1,0 +1,5 @@
+{
+  "name": "car-explain",
+  "private": true,
+  "engines": { "node": "22.x" }
+}

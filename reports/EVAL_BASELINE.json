@@ -1,0 +1,84 @@
+{
+  "questions": 204,
+  "open_hit@5": 0.936,
+  "open_hit@1": 0.819,
+  "click_returns_anything": 1.0,
+  "click_definitional": 0.775,
+  "sample_misses": [
+    {
+      "id": "engine-overview",
+      "query": "What does the engine do?",
+      "top": "Should You Repair or Replace Your Old En"
+    },
+    {
+      "id": "engine-block-failure",
+      "query": "What happens when a engine block fails?",
+      "top": "What To Do If You Have a Flat Tire"
+    },
+    {
+      "id": "valves-function",
+      "query": "How does the valves and valvetrain work?",
+      "top": "Valvetrain"
+    },
+    {
+      "id": "valves-role",
+      "query": "What job does the valves and valvetrain do in a car?",
+      "top": "How To Diagnose & Repair Engine Misfires"
+    },
+    {
+      "id": "engine-mount-role",
+      "query": "What job does the engine mount do in a car?",
+      "top": "What Are Loaded Brake Calipers?"
+    },
+    {
+      "id": "engine-mount-failure",
+      "query": "What happens when a engine mount fails?",
+      "top": "Timing Belts: Interference Engines"
+    },
+    {
+      "id": "fuel-system-overview",
+      "query": "What does the fuel and air delivery do?",
+      "top": "TM 9-8000 Principles of Automotive Vehic"
+    },
+    {
+      "id": "air-filter-role",
+      "query": "What job does the air filter do in a car?",
+      "top": "NEETS Module 07: Solid-State Devices and"
+    },
+    {
+      "id": "maf-sensor-function",
+      "query": "How does the mass airflow sensor work?",
+      "top": "How Fuel Injection Affects Emissions"
+    },
+    {
+      "id": "maf-sensor-role",
+      "query": "What job does the mass airflow sensor do in a car?",
+      "top": "How Fuel Injection Affects Emissions"
+    },
+    {
+      "id": "maf-sensor-failure",
+      "query": "What happens when a mass airflow sensor fails?",
+      "top": "How Fuel Injection Affects Emissions"
+    },
+    {
+      "id": "ignition-overview",
+      "query": "What does the ignition do?",
+      "top": "TM 9-8000 Principles of Automotive Vehic"
+    },
+    {
+      "id": "ecu-role",
+      "query": "What job does the engine control unit do in a car?",
+      "top": "How a fuel injection system works | How "
+    },
+    {
+      "id": "ecu-failure",
+      "query": "What happens when a engine control unit fails?",
+      "top": "Brake-by-wire"
+    },
+    {
+      "id": "cooling-overview",
+      "query": "What does the cooling and lubrication do?",
+      "top": "Internal combustion engine"
+    }
+  ]
+}

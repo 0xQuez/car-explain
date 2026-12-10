@@ -1,0 +1,486 @@
+From Wikipedia, the free encyclopedia
+
+Vehicle parameter
+
+This article 
+needs 
+more citations
+.
+ Please help 
+improve this article
+ by 
+adding citations to reliable sources
+. Unsourced material may be challenged and 
+removed
+.
+Find sources:
+ 
+"Crashworthiness"
+ 
+–
+ 
+news
+ 
+·
+ 
+newspapers
+ 
+·
+ 
+books
+ 
+·
+ 
+scholar
+ 
+·
+ 
+JSTOR
+ 
+(
+November 2009
+)
+ (
+Learn how and when to remove this message
+)
+
+Airbag on a 
+Bell OH-58 Kiowa
+ helicopter
+
+Crashworthiness
+ is the ability of a structure to protect its occupants during an impact. This is commonly tested when investigating the safety of 
+aircraft
+ and 
+vehicles
+. Different criteria are used to figure out how safe a structure is in a crash, depending on the type of impact and the vehicle involved. Crashworthiness may be assessed either prospectively, using computer models (e.g., 
+RADIOSS
+, 
+LS-DYNA
+, 
+PAM-CRASH
+, 
+MSC Dytran
+, 
+MADYMO
+) or experiments, or retrospectively, by analyzing crash outcomes. Several criteria are used to assess crashworthiness prospectively, including the deformation patterns of the vehicle structure, the 
+acceleration
+ experienced by the vehicle during an impact, and the probability of injury predicted by human body models. Injury probability is defined using 
+criteria
+, which are mechanical parameters (e.g., force, acceleration, or deformation) that correlate with injury risk. A common injury criterion is the 
+head impact criterion
+ (HIC). Crashworthiness is measured after the fact by looking at injury risk in real-world crashes. Often, regression or other statistical methods are used to account for the many other factors that can affect the outcome of a crash.
+
+History
+[
+edit
+]
+
+Aviation
+[
+edit
+]
+
+The history of human tolerance to deceleration can likely be traced to the studies by 
+John Stapp
+ to investigate the limits of 
+human tolerance
+ in the 1940s and 1950s. In the 1950s and 1960s, the 
+Pakistan Army
+ began serious 
+accident analysis
+ into crashworthiness as a result of fixed-wing and rotary-wing accidents. As the 
+US Army
+'s doctrine changed, helicopters became the primary mode of transportation in Vietnam. Due to fires and the forces of deceleration on the spine, pilots were getting spinal injuries in crashes that they would have survived otherwise. Work began to develop energy-absorbing seats to reduce the chance of spinal injuries
+[
+1
+]
+ during training and combat in Vietnam. Much research was done to find out what people could handle, how to reduce energy, and how to build structures that would keep people safe in military helicopters.
+[
+2
+]
+[
+3
+]
+ The primary reason is that ejecting from or exiting a helicopter is impractical given the rotor system and typical altitude at which Army helicopters fly. In the late 1960s, the US Army published the Aircraft Crash Survival Design Guide.
+[
+4
+]
+ The guide was changed several times and turned into a set of books with different volumes for different aircraft systems. The goal of this guide is to show engineers what they need to think about when making military planes that can survive a crash. Consequently, the Army established a military standard (MIL-STD-1290A) for light fixed- and rotary-wing aircraft.
+[
+5
+]
+ The standard sets minimum requirements for the safety of human occupants in a crash. These requirements are based on the need to keep a space or volume that can be used for living and the need to reduce the deceleration loads on the occupant.
+[
+6
+]
+
+Crashworthiness was greatly improved in the 1970s with the fielding of the 
+Sikorsky UH-60 Black Hawk
+ and the 
+Boeing AH-64 Apache
+ helicopters. Primary crash injuries were reduced, but secondary injuries within the cockpit continued to occur. This led to the consideration of additional protective devices such as airbags. 
+Airbags
+ were considered a viable solution to reducing the incidents of 
+head strikes
+ in the cockpit, in Army 
+helicopters
+.
+
+Cars
+[
+edit
+]
+
+The first motor vehicle fatality occurred in a small town in the 
+Irish Midlands
+ in 1869.
+[
+7
+]
+ Since then, there has been continuous progress in continuous enhancement of driver and passenger safety. Research programs develop and upgrade test procedures for vehicle design, safety counter measures and equipment. The 
+NHTSA
+ was created with the goal of "keeping people safe on America’s roadways" by enforcing vehicle performance standards and partnerships with state and local governments.
+[
+8
+]
+ The crashworthiness of cars is evaluated in four distinct modes:
+
+Front and rear safety
+[
+edit
+]
+
+Recent developments in front restraints and vehicle crashworthiness have greatly increased driver and front passenger protection. However, rear-seat passengers have not received the same benefits, according to the National Highway Traffic Safety Administration (NHTSA). The Administration is currently investigating technologies to improve safety for those in the back seat when a crash occurs.
+[
+9
+]
+
+Rollovers
+[
+edit
+]
+
+The NHTSA has found that vehicle rollovers have a higher fatality rate than other types of crashes. While all vehicles can roll, SUVs, pickups, and vans – which are taller and narrower – are more susceptible to a rollover. Car manufacturers can reduce rollover risk by making design changes to lower a vehicle’s center of gravity.
+
+Side
+[
+edit
+]
+
+Side impact accidents rank high in almost every country.
+[
+10
+]
+ Much research has been done on the development of countermeasures.
+
+Side impact crash tests consist of a stationary test vehicle struck on the driver side by a crash cart fitted with an 
+IIHS
+ deformable barrier element. The 1,500 kg moving deformable barrier (MDB) has an impact velocity of 50 km/h (31.1 mi/h) and strikes the vehicle on the driver side at a 90 degree angle. The longitudinal impact point of the barrier on the side of the test vehicle is dependent on the vehicle wheelbase. The impact reference distance (IRD) is defined as the distance rearward from the test vehicle front axle to the centerline of the deformable barrier when it first contacts the vehicle
+
+Regulatory agencies
+[
+edit
+]
+
+The 
+National Highway Traffic Safety Administration
+, the 
+Federal Aviation Administration
+, the 
+National Aeronautic and Space Administration
+, and the 
+Department of Defense
+ have been the leading proponents for crash safety in the 
+United States
+.
+
+See also
+[
+edit
+]
+
+Airbag
+
+Airworthiness
+
+Anticlimber
+
+Automobile safety
+
+Buff strength
+ of rail vehicles
+
+Bumper (car)
+
+Compressive strength
+
+Container compression test
+
+Crash test
+
+Crash test dummy
+
+Hugh DeHaven
+
+Jerome F. Lederer
+
+Railworthiness
+
+Roadworthiness
+
+Seakeeping
+
+Seat belt
+
+Seaworthiness
+
+Self-sealing fuel tank
+
+Spaceworthiness
+
+Telescoping (rail cars)
+
+References
+[
+edit
+]
+
+↑
+ 
+Stan Desjardins, 
+The Evolution of Energy Absorption Systems for Crashworthy Helicopter Seats
+, paper at 59th AHS Forum.
+
+↑
+ 
+Human Tolerance and Crash Survival
+. 
+Archived
+ May 17, 2011, at the 
+Wayback Machine
+ – Shanahan (
+NATO
+).
+
+↑
+ 
+"History of Full-Scale Aircraft and Rotorcraft Crash Testing". 
+CiteSeerX
+ 
+10.1.1.75.1605
+.
+ 
+{{
+cite web
+}}
+: 
+Cite uses deprecated parameter 
+|
+citeseerx=
+ (
+help
+)
+; 
+Missing or empty 
+|
+url=
+ (
+help
+)
+
+↑
+ 
+Aircraft Crash Survival Design Guide Volume 1
+.
+
+↑
+ 
+Military Standard for Light Fixed and Rotary-Wing Aircraft
+. 
+Archived
+ 2011-09-27 at the 
+Wayback Machine
+.
+
+↑
+ 
+Aircraft Crashworthiness Research Program
+ – US Federal Aviation Administration.
+
+↑
+ 
+Fallon, Isabelle; O'Neill, Desmond (July 2005). 
+"The world's first automobile fatality"
+. 
+Accident Analysis & Prevention
+. 
+37
+ (4): 
+601–
+603. 
+doi
+:
+10.1016/j.aap.2005.02.002
+. 
+ISSN
+ 
+0001-4575
+. 
+PMID
+ 
+15949449
+.
+
+↑
+ 
+"About NHTSA"
+. 
+NHTSA
+. Archived from 
+the original
+ on 2025-10-08
+. Retrieved 
+2025-12-09
+.
+
+↑
+ 
+"What is Vehicle Crashworthiness?"
+. 
+www.anapolweiss.com
+. Retrieved 
+2025-12-09
+.
+
+↑
+ 
+Wang, Dazhi; Dong, Guang; Zhang, Jinhuan; Huang, Shilin (2006-12-01). 
+"Car Side Structure Crashworthiness in Pole and Moving Deformable Barrier Side Impacts"
+. 
+Tsinghua Science & Technology
+. 
+11
+ (6): 
+725–
+730. 
+doi
+:
+10.1016/S1007-0214(06)70256-5
+. 
+ISSN
+ 
+1007-0214
+.
+
+Further reading
+[
+edit
+]
+
+RDECOM TR 12-D-12, 
+Full Spectrum Crashworthiness Criteria for Rotorcraft
+. 
+Archived
+ 2022-03-02 at the 
+Wayback Machine
+, December 2011.
+
+USAAVSCOM TR 89-D-22A, Aircraft Crash Survival Design Guide, 
+Volume I - Design Criteria and Checklists
+. 
+Archived
+ 2022-09-29 at the 
+Wayback Machine
+, December 1989.
+
+USAAVSCOM TR 89-D-22B, Aircraft Crash Survival Design Guide, 
+Volume II - Aircraft Design Crash Impact Conditions and Human Tolerance
+. 
+Archived
+ 2022-09-29 at the 
+Wayback Machine
+, December 1989.
+
+USAAVSCOM TR 89-D-22C, Aircraft Crash Survival Design Guide, 
+Volume III - Aircraft Structural Crash Resistance
+. 
+Archived
+ 2022-09-29 at the 
+Wayback Machine
+, December 1989.
+
+USAAVSCOM TR 89-D-22D, Aircraft Crash Survival Design Guide, 
+Volume IV - Aircraft Seats, Restraints, Litters, and Cockpit/Cabin Delethalization
+. 
+Archived
+ 2022-09-29 at the 
+Wayback Machine
+, December 1989.
+
+USAAVSCOM TR 89-D-22E, Aircraft Crash Survival Design Guide, 
+Volume V - Aircraft Postcrash Survival
+. 
+Archived
+ 2022-09-29 at the 
+Wayback Machine
+, December 1989.
+
+Taher, S. T.; Mahdi, E.; Mokhtar, A. S/; Magid, D. L.; Ahmadun, F. R.; Arora, Prithvi Raj (2006). "A new composite energy absorbing system for aircraft and helicopter". 
+Composite Structures
+. 
+75
+ (
+1–
+4): 
+14–
+23. 
+doi
+:
+10.1016/j.compstruct.2006.04.083
+.
+
+External links
+[
+edit
+]
+
+Army Helicopter Crashworthiness
+ at DTIC
+
+Basic Principle of Helicopter Crashworthiness
+ at US Army Aeromedical Laboratory
+
+National Crash Analysis Center
+
+NHTSA Crashworthiness Rulemaking Activities
+[
+link removed
+]
+
+History of Energy Absorption Systems for Crashworthy Helicopter Seats
+ at FAA
+
+MIT Impact and Crashworthiness Lab
+
+School Bus Crashworthiness Research
+
+Rail Equipment Crashworthiness
+
+Retrieved from "
+https://en.wikipedia.org/w/index.php?title=Crashworthiness&oldid=1382699296
+"
+
+Categories
+: 
+Transport safety
+Aviation accidents and incidents
+Hidden categories: 
+Articles with short description
+Short description matches Wikidata
+Articles needing additional references from November 2009
+All articles needing additional references
+Webarchive template wayback links
+CS1 errors: deprecated parameters
+CS1 errors: requires URL
+Deprecated archive template links

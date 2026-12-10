@@ -1,0 +1,634 @@
+Home
+,
+
+ Auto Repair Library
+, 
+ Auto Parts
+, 
+Accessories
+, 
+ Tools
+, 
+Manuals & Books
+, 
+Car BLOG
+, 
+Links
+, 
+Index
+
+ANTILOCK BRAKE SYSTEM APPLICATIONS
+
+Copyright AA1Car
+
+Every wonder what type of antilock brake system (ABS) is on your vehicle? Antilock brake systems have been around since the mid-1980s and have been supplied to vehicle manufacturers by various suppliers. These include Bendix, Bosch, Delphi (Delco), Kelsey-Hayes, Teves, and various Asian systems made under license from Bosch. Bosch bought Bendix several years ago, and the corporate ownership of Teves has changed several times.
+
+Note:
+ This ABS Application Guide chart was originally compiled in 1998, and was last updated in 2003, so it may not include the most recent applications.
+
+For more information about each of these major ABS systems including an overview of how they work, diagnostic basics and fault codes, see 
+ABS Guide.
+
+Basic Types of ABS Systems
+
+ABS systems fall into several broad categories: 
+
+Integral systems:
+ The master brake cylinder, ABS modulator and pump are integrated into one assembly. These were used on older vehicles but have been discontinued due to their high cost and service issues.
+
+Nonintegral ABS:
+ These are add-on ABS systems where the ABS modulator and pump are separate components from the master cylinder, and a conventional vacuum brake booster is ued.
+
+Rear-wheel Only ABS:
+ Used only on older trucks and SUVs. These have been replaced by four-wheel ABS systems on newer trucks and SUVs.
+
+ABS System Applications by Vehicle Year, Make & Model:
+
+BENDIX LC4 ABS (4-wheel, Nonintegral)
+
+1994 to 1996 Chrysler Town & Country minivan
+
+1994 to 1995 Chrysler LeBaron Convertible & Sedan
+
+1994 to 1995 Dodge Caravan, Spirit & Shadow
+
+1994 to 1995 Plymouth Acclaim, Sundance & Voyager
+
+BENDIX ABX-4 (4-wheel, Nonintegral)
+
+1995 to 1997 Dodge/Plymouth Neon
+
+1996 to 1997 Plymouth Breeze
+
+BENDIX 6 ABS (4-wheel, Nonintegral)
+
+1991 to 1993 Dodge Daytona & Spirit
+
+1991 to 1993 Chrysler LeBaron
+
+1991 to 1993 Plymouth Acclaim & Laser
+
+BENDIX 9 (Jeep) ABS
+ (4-wheel, Integral
+)
+
+1989 to 1991 Jeep Cherokee & Wagoneer
+
+BENDIX 10 ABS 
+ (4-wheel, Integral)
+
+3/90 to 1993 Chrysler New Yorker, Imperial, Fifth Ave
+
+3/90 to 1993 Dodge Dynasty
+
+1991 to 1993 Dodge Caravan/Plymouth Voyager
+
+1991 to 1992 Eagle Premier
+
+BENDIX MECATRONIC II (4-wheel, Nonintegral)
+
+1995 to 1998 Ford Contour
+
+1995 to 1998 Mercury Mystique
+
+BOSCH 2 ABS (4-wheel, Nonintegral)
+
+1985 & up BMW
+
+1985 & up Audi
+
+1985 to 1994 Porsche
+
+1986 to 1989 Chevrolet Corvette
+
+1987 to 1989 Jaguar XJ-6
+
+1987 & up Mazda
+
+1987 & up Rolls Royce & Bently
+
+1987 & up Toyota Celica, Cressida, Supra
+
+1987 to 1996 Toyota Camry
+
+1987 & up Volvo
+
+1987 to 1988 Sterling
+
+1989 & up Mitsubishi Sigma
+
+1989 & up Nissan Maxima, 240SX
+
+1990 & up Lexus
+
+1990 & up Nissan Stanza, 300ZX
+
+1990 to 1996 Subaru Legacy
+
+1991 & up Dodge Colt Vista
+
+1991 & up Eagle Summit, Summit Wagon
+
+1991 & up Infinity Q45
+
+1991 & up Isuzu Rodeo
+
+1991 & up Mazda 929
+
+1991 & up Mitsubishi Diamante, Expo
+
+1991 to 1998 Nissan NX, Sentra
+
+1991 & up Suzuki 4DR, Sidekick
+
+1991 & up Toyota MR2, Previa
+
+1992 & up Isuzu Trooper
+
+1992 & up Subaru SVX
+
+1993 & up Mazda MX-3
+
+1993 & up Mitsubishi Mirage
+
+1993 to 1998 Nissan Altima
+
+BOSCH 2E ABS (4-wheel, Nonintegral)
+
+1991 & up Plymouth Laser
+
+1991 & up Eagle Talon
+
+1991 & up Dodge Stealth
+
+1991 & up Mitsubishi 3000 GT & Galant
+
+1991 to 1998 Mitsubishi Eclipse
+
+BOSCH 2S MICRO ABS (4-wheel, Nonintegral)
+)
+
+1990 to 1991 Chevrolet Corvette
+
+BOSCH 2U ABS (4-wheel, Nonintegral)
+
+1990 to 1993 Cadillac Brougham
+
+1991 & up Buick Estate Wagon, Reatta, Riviera, Roadmaster
+
+1991 to 1993 Cadillac Eldorado Touring Coupe, Seville
+
+1991 to 1994 Chevrolet Caprice, Classic wagon
+
+1991 & up Oldsmobile Toronado, Trofeo
+
+1992 to 1994 Oldsmobile Custom Cruiser Wagon
+
+1993 to 1998 Mercury Villager
+
+1993 & up Nissan Quest
+
+1994 to 1998 Ford Mustang
+
+BOSCH ABS/ASR (4-wheel, Nonintegral with traction control)
+
+1992 to 1994 Corvette
+
+1993 & up Cadillac Allante, Brougham, Eldorado, Seville
+
+1994 Cadillac Deville Concours
+
+1994 Cadillac Eldorado, Fleetwood, Seville
+
+BOSCH 3 ABS (4-wheel, Integral)
+
+1987 to 1992 Cadillac Allante
+
+1988 to 3/90 Chrysler Fifth Avenue, Imperial, New Yorker
+
+1988 to 3/90 Dodge Dynasty
+
+BOSCH 5.0 ABS (Bosch\Delco hybrid on GM, 4-wheel, Nonintegral)
+
+1995 & up Buick Estate Wagon, Roadmaster
+
+1995 & up Cadillac DeVille, Eldorado, Fleetwood, Seville
+
+1995 & up Chevrolet Caprice, Caprice Wagon, Corvette, Impala
+
+1995 & up Porsche 911 Carrera
+
+1996 & up Ford Taurus, Mercury Sable
+
+BOSCH 5.3 ABS (4-wheel, Nonintegral)
+
+1997 Toyota Camry
+
+1997 Subaru Legacy
+
+1998 Cadillac Catera
+
+1998 Chevrolet Camaro
+
+1998 Chevrolet Corvette
+
+1998 Oldsmobile Intrigue
+
+1998 Pontiac Firebird
+
+1999 Ford Contour
+
+1999 Ford Mustang
+
+1999 Mazda 626 & MPV
+
+1999 Mercury Cougar
+
+1999 Mercury Mystique
+
+1999 Mercury Villager
+
+1999 Mitsubishi Eclipse
+
+1999 Nissan Altima, Frontier, Quest & Sentra
+
+1999 Pontiac Grand Prix
+
+BOSCH REAR WHEEL ABS (Nonintegral)
+
+1983 to 1990 Dodge & Plymouth Conquest
+
+1983 to 1990 Mitsubishi Galant, Starion
+
+1991 to 1992 Daihatsu Rocky
+
+BOSCH VEHICLE DYNAMICS CONTROL (VDC) ABS system (4-wheel, Nonintegral)
+
+1996 Mercedes S-Class & E420
+
+DELCO POWERMASTER 3 ABS (4-wheel, Integral)
+
+1989 to 1991 Buick Regal
+
+1989 to 1991 Oldsmobile Cutlass
+
+1989 to 1991 Pontiac Grand Prix
+
+1990 to 1991 Pontiac Grand Prix GTU
+
+DELCO (DELPHI) ABS-VI (4-wheel, Nonintegral)
+
+1991 & up Buick Skylark GS
+
+1991 & up Oldsmobile Cutlass Calais International
+
+1991 to 2000 Pontiac Grand Am SE
+
+1991 & up Saturn
+
+1992 to 1999 Buick Regal
+
+1992 & up Chevrolet APV, Beretta, Cavalier, Corsica, Lumina
+
+1992 to 1997 Geo Prizm
+
+1992 to 1999 Oldsmobile Achieva, Cutlass, Silhouette
+
+1992 to 1998 Pontiac Grand Prix
+
+1992 & up Pontiac LeMans, Sunbird & Transport
+
+1993 to 1998 Chevrolet Camaro
+
+1993 to 1998 Pontiac Firebird
+
+1994 & up Oldsmobile Delta 88, 98
+
+DELCO (DELPHI) ABS-VI (4-wheel Nonintegral with traction control)
+
+1994 & up Buick Park Avenue & Ultra
+
+1994 & up Chevrolet Camaro Z28
+
+1994 & up Oldsmobile 88 & 98
+
+1994 to 1999 Oldsmobile Silhouette
+
+1994 & up Pontiac Bonneville & Firebird w/5.7L V8
+
+DELPHI DBC-7 ABS
+ (4-wheel Nonintegral with optional traction control)
+
+1999 & up Buick Regal & Century
+
+1999 & up Chevrolet Tracker
+
+2000 Chevrolet Cavalier, Impala, Malibu & Monte Carlo
+
+2000 Oldsmobile Cutlass & Silhouette
+
+2000 Pontiac Montana & Surfire
+
+2001 Pontiac Grand Am
+
+2001 Oldsmobile Alero
+
+HONDA ABS
+ (4-wheel, Nonintegral)
+
+1988 & up Acura Legend
+
+1990 & up Acura Integra GS, NSX
+
+1991 & up Acura Vigor
+
+KELSEY-HAYES RWAL & RABS ABS
+ (Rear-wheel, Nonintegral)
+
+1987 & up Ford F-Series pickup trucks
+
+1988 to 1991 Chevrolet & GMC C/K pickups, R/V trucks
+
+1989 to 1990 Chevrolet & GMC Astro vans
+
+1989 to 1990 Chevrolet S-Series trucks & Blazer
+
+1989 & up Dodge Ram pickups, Ramcharger
+
+1989 to 1992 Dodge Dakota
+
+1989 to 1992 Ford Ranger
+
+1989 & up GMC Safari, S/T Series, S/T Jimmy
+
+1990 to 1992 Chevrolet G-van, Suburban
+
+1990 to 1992 Ford Aerostar & Econoline vans
+
+1990 to 1992 GMC Safari cargo van, Suburban
+
+1990 & up Isuzu Amigo, Pickup, Rodeo
+
+1990 & up Mazda MPV, Navajo, Pickup
+
+1990 & up Subaru Sidekick
+
+1990 to 1991 Isuzu Trooper
+
+1991 to 1992 Ford Explorer
+
+1991 & up Geo Tracker
+
+1991 & up Nissan Pathfinder, Pickup
+
+1992 & up Chevrolet C/K Series pickup
+
+1992 to 1993 Ford Bronco
+
+1992 & up Ford Bronco II
+
+1992 & up GMC Sierra
+
+1993 & up Ford ranger
+
+1993 & up Ford F450, 500, 5500 HD
+
+KELSEY-HAYES 4WAL ABS 
+ (4-wheel, Nonintegral)
+
+1990 & up Chevrolet Astro
+
+1990 & up GMC Safari
+
+1990 & up Subaru Legacy
+
+1991 & up Chevrolet S/T Blazer
+
+1991 & up GMC Jimmy 4-door, Syclone
+
+1991 & up GMC S-Series pickups
+
+1991 & up Chevrolet Syclone pickup
+
+1992 & up Oldsmobile Bravada
+
+1992 & up Chevrolet S-Series Blazer, Suburban
+
+1992 & up GMC Jimmy (2-door), Suburban, Typhoon, Yukon
+
+1994 & up Chevrolet S/T-Series pickup
+
+KELSEY-HAYES EBC-5 ABS (4-wheel, Nonintegral)
+
+1993 to 1997 Dodge Dakota
+
+1994 to 1997 Dodge Ram & Ram van
+
+1994 & up Ford Aerostar, Econoline
+
+KELSEY-HAYES EBC-10 ABS (4-wheel, Nonintegral)
+
+1994 & up Ford Windstar
+
+1997 Ford F150 (optional)
+
+1997 Ford F250 (optional)
+
+1997 Ford Expedition
+
+KELSEY-HAYES EBC325 (4-wheel, Nonintegral)
+
+1998 Dodge Dakota & Ram
+
+1998 Isuzu Rodeo
+
+1998 Kia Sportage
+
+NIPPONDENSO (4-wheel, Nonintegral)
+
+1990 & up Infiniti
+
+1990 & up Lexus
+
+SUMITOMO 1 ABS (4-wheel, Nonintegral)
+
+1987 to 1991 Mazda RX-7
+
+1988 to 3/91 Mazda 626
+
+1989 to 3/91 Mazda MX-6
+
+1989 to 3/91 Ford Probe
+
+1990 to 1991 Honda Prelude Si
+
+1991 & up Honda Accord
+
+SUMITOMO 2 ABS (4-wheel, Nonintegral)
+
+1990 & up Mazda Miata
+
+3/91 & up Ford Probe
+
+3/91 to 1997 Mazda MX-6
+
+3/91 to 1998 Mazda 626
+
+1992 & up Mazda MX-3
+
+1994 & up Ford Escort GT
+
+1994 & up Mercury Tracer LTS
+
+TEVES MARK 2 ABS (4-wheel, Integral)
+
+1985 to 1989 Lincoln Continental
+
+1985 to 1992 Lincoln Mark VII
+
+1986 to 1989 Buick LeSabre
+
+1986 to 1990 Buick Electra, Park Avenue
+
+1986 to 1989 Cadillac Fleetwood Brougham
+
+1986 to 1990 Cadillac DeVille
+
+1986 to 1990 Oldsmobile 98
+
+1986 to 1990 Pontiac 6000 STE
+
+1987 to 1992 Ford Thunderbird
+
+1987 to 1992 Mercury Cougar
+
+1987 to 1993 Saab 9000
+
+1988 to 1989 Cadillac Eldorado, Seville
+
+1988 to 1989 Buick Reatta, Riviera
+
+1988 to 1989 Merkur Scorpio
+
+1988 to 1990 Oldsmobile Delta 88, Toronado
+
+1988 to 1991 Peugeot 505
+
+1988 to 1990 Pontiac Bonneville & SSE
+
+1991 to 1993 Saab 900
+
+1991 to 1993 Volkswagen Passat
+
+TEVES MARK 4 ABS (4-wheel, Nonintegral)
+
+1990 to 1995 Ford Taurus SHO
+
+1990 & up Lincoln Continental, Town Car
+
+1990 & up Volkswagen Corrado & Jetta
+
+1991 & up Buick LeSabre, Park Avenue & Ultra
+
+1991 & up Cadillac DeVille
+
+1991 to 1995 Ford Taurus
+
+1991 to 1995 Mercury Sable
+
+1991 & up Oldsmobile 98 & 88
+
+1991 & up Pontiac Bonneville & SSE & SSEi
+
+1992 & up Ford Crown Victoria
+
+1992 to 1996 Jeep Cherokee, Grand Cherokee & Wrangler
+
+1992 & up Mercury Grand Marquis
+
+1992 & up Oldsmobile Royal LS
+
+1993 to 1998 Chrysler Concorde
+
+1993 to 1998 Dodge Intrepid
+
+1993 to 1998 Eagle Vision
+
+1993 & up Ford Explorer, Thunderbird
+
+1993 & up Mercury Cougar
+
+1994 to 1998 Chrysler LHS, New Yorker
+
+1994 & up Ford Bronco
+
+1994 to 1996 Lincoln Mark VIII
+
+TEVES MARK 20 ABS
+ (4-wheel, Nonintegral)
+
+1997 & up Honda Civic
+
+1997 & up Jeep Wrangler & Grand Cherokee
+
+1997 & up BMW Z3
+
+1997 & up Chrysler Town & Country minivans
+
+1997 & up Lincoln Mark VIII
+
+1998 to 1999 Dodge/Plymouth Neon
+
+1998 & up Chrysler Cirrus, Plymouth Breeze, Dodge Stratus
+
+1999 & up Chrysler LHS, 300M, Concorde & Sebring
+
+TOYOTA REAR-WHEEL ABS (rear wheel, Nonintegral)
+
+1990 & up Toyota Pickup & 4Runner
+
+1993 & up Toyota T-100 pickup
+
+ More Antilock Brake Articles:
+
+Antilock Brakes (ABS)
+
+ABS System Application Chart (by vehicle year, make & model)
+
+ABS Systems Come Under Fire
+
+ABS Scan Tools & Diagnostic Testers
+
+Pulling ABS Diagnostic Codes
+
+Diagnosing ABS Wheel Speed Sensors
+
+Honda Antilock Brakes
+
+Chrysler Dodge Plymouth Minivan Bendix 10 Antilock Brakes
+
+GM Delphi DBC-7 ABS Antilock Brakes
+
+Jeep Bendix 9 Antilock Brakes
+
+Kelsey-Hayes RWAL Rear Wheel Antilock Brakes
+
+Kelsey-Hayes 4WAL Antilock Brakes
+
+Teves Mark 20 Antilock Brakes
+
+Electronic Stability Control
+
+Brake-By-Wire
+
+GM SUV Recall for ABS problem (August 2005)
+
+Fixes For Common Brake Problems
+
+Be sure to visit our other websites:
+
+OBD2HELP
+
+ScanToolHelp
+
+TROUBLE-CODES

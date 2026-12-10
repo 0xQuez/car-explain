@@ -1,0 +1,65 @@
+{
+  "questions": 204,
+  "retrieval": {
+    "hit@1": 0.819,
+    "hit@5": 0.936
+  },
+  "accuracy_of_retrieved": {
+    "on_topic": 0.858,
+    "definitional": 0.652,
+    "corroborated": 0.613,
+    "strict_accuracy": 0.608
+  },
+  "sample_failures": [
+    [
+      "engine-block-failure",
+      "What happens when a engine block fails?",
+      "What To Do If You Have a Flat Tire :: WARNING!:"
+    ],
+    [
+      "piston-role",
+      "What job does the piston do in a car?",
+      "Power brakes :: Components > Brake caliper"
+    ],
+    [
+      "piston-failure",
+      "What happens when a piston fails?",
+      "TM 9-8000 Principles of Automotive :: 3-4. IGNITION 6-1. EXHAUST"
+    ],
+    [
+      "connecting-rod-failure",
+      "What happens when a connecting rod fails?",
+      "Dodge Caravan & Chrysler Minivan E :: (lead)"
+    ],
+    [
+      "crankshaft-role",
+      "What job does the crankshaft do in a car?",
+      "Dodge Caravan & Chrysler Minivan E :: (lead)"
+    ],
+    [
+      "crankshaft-failure",
+      "What happens when a crankshaft fails?",
+      "Engine Noise :: ENGINE BEARING NOISE"
+    ],
+    [
+      "camshaft-failure",
+      "What happens when a camshaft fails?",
+      "Dodge Caravan & Chrysler Minivan E :: (lead)"
+    ],
+    [
+      "valves-function",
+      "How does the valves and valvetrain work?",
+      "Valvetrain :: Layout"
+    ],
+    [
+      "valves-role",
+      "What job does the valves and valvetrain do in a car?",
+      "How To Diagnose & Repair Engine Mi :: IGNITION MISFIRES AND COMP"
+    ],
+    [
+      "valves-failure",
+      "What happens when a valves and valvetrain fails?",
+      "Diagnose Weak Valve springs :: (lead)"
+    ]
+  ]
+}

@@ -1,0 +1,209 @@
+Close
+
+Basics
+
+Bodywork
+
+Brakes
+
+Electrical systems
+
+Cooling systems
+
+Accessories
+
+Engine
+
+Fuel systems
+
+Ignition System
+
+Steering
+
+Suspension
+
+Transmission
+
+Wheels and Tyres
+
+Technology
+
+Modifications
+
+Advanced Driving
+
+Enjoy a richer experience on our 
+free app!
+
+iOS
+
+Android
+
+How car suspension works
+
+in 
+Basics
+
+Leaf spring and MacPherson strut
+
+ A typical suspension system on a rear-wheel-drive car. It has a live rear axle on leaf springs, and independent front suspension of the MacPherson-strut type with interior damper.
+
+There are various ways of attaching the wheels of the car so that they can move up and down on their springs and 
+dampers
+, and do so with as little change as possible in the distance between adjacent wheels or in the near-vertical angle of the 
+tyres
+ to the road.
+
+The front wheels must be free to pivot on their 
+
+steering
+
+ swivels. The driven wheels, whether front or rear, must also be free to rotate with the 
+drive shafts
+.
+
+ Non-independent suspension
+
+A rear-wheel-drive car often has a 
+
+live axle
+
+, a tube containing both the drive shafts (half shafts) and the 
+
+differential
+
+gears
+. A 
+four-wheel-drive
+ car may have a live front 
+
+axle
+
+ as well.
+
+A 
+
+dead axle
+
+ - a rigid beam - is now used at the front on vans and trucks only. Some front-wheel-drive cars have a dead rear axle.
+
+A rigid axle will have springs and links to prevent sideways movement.
+
+ Independent suspension
+
+Wishbone suspension
+
+ A double-wishbone suspension. Wishbones are fitted at their outer ends to the top and bottom of the steering swivel member. The two forks of each wishbone extend inward to pivot on the frame. A tie rod - a steadying bar - is connected between the frame and the lower wishbone.
+
+Instead of sharing a common axle, each wheel on a car with 
+
+independent suspension
+
+ is independently attached to the body or subframe. Different spring combinations may be used.
+
+When driven wheels are independently suspended, the differential is fixed to the 
+
+frame
+
+ and drives the wheels by jointed drive shafts.
+
+There are five types of 
+
+suspension system
+
+ in common use.
+
+Double wishbones
+
+ are used mostly at the front. There are two wishbones, one above the other, to keep the wheel upright as it rises and falls.
+
+MacPherson-strut suspension
+
+ can be used at both front and rear. The wheel 
+
+hub
+
+ is fixed rigidly to an upright, telescopic, tubular 
+
+strut
+
+ which has its top end anchored to the frame or to a reinforced wing.
+
+On front wheels, the whole strut swivels to allow steering. Pivoted arms extend inward and forward to the frame in order to keep the wheel upright and resist accelerating and braking 
+forces
+.
+
+A 
+
+trailing arm
+
+ is attached to the wheel hub at one end, and extends forward to a pivot on the frame.
+
+The arm may be broadened into a V shape with two pivots, either side by side or with the inner pivot slightly behind the front one - a semi-trailing arm. Trailing arms are usually found at the rear only.
+
+Trailing-arm suspension
+
+ A trailing-arm suspension on a rear-wheel-drive car. The arm is attached to the rear wheel hub and broadens into a V whose two arms extend forward to pivot on the frame. The differential is fixed to the frame and the drive shafts have universal joints. 
+
+A 
+
+leading arm
+
+ , used only at the front, is the opposite of a trailing arm, with the wheel in front of the pivot.
+
+Swing axles
+
+ may be at the front or rear. The system is like a beam axle cut in half and attached to pivots on the frame.
+
+Usually the half-axle is broadened into a V with front and rear pivots to keep it from twisting.
+
+ Anti-roll bars
+
+Anti-roll bar
+
+ Pivots allow the bar to twist, but to a limited degree so that rolling is controlled.
+
+To restrain cars from rolling - leaning over on corners - an anti-roll bar is used, often at the front, sometimes at the back and sometimes at both front and back.
+
+It is a 
+
+torsion bar
+
+ crossing the car through two pivots on opposite sides of the frame.
+
+Outside the pivots the bar bends back and one end is attached to each wheel, usually through one or two flexible rubber bushes.
+
+When one wheel moves up it pulls up one end of the bar and the other end pulls up the other wheel, keeping the car level.
+
+Read more
+
+Renewing MacPherson-strut inserts
+
+When the 
+damper
+ inside a MacPherson 
+strut
+ wears out, you can buy a replacement cartridge whic...
+
+How to replace anti-roll-bar bushes
+
+The 
+forces
+ imposed on the anti-roll bar subject it to constant twisting and flexing, which in t...
+
+Cleaning and checking leaf springs
+
+Leaf springs
+ are likely to wear because they have several moving parts. They should be inspected...
+
+How car springs and dampers work
+
+The 
+suspension system
+ affects both the driver's control of the car and the comfort of the occup...
+
+We're making the ultimate video course.
+
+Start watching →
+
+You can preview the video course here

@@ -1,0 +1,303 @@
+{
+  "summary": {
+    "claims": 170,
+    "supported_by_2plus": 153,
+    "single_host": 17,
+    "unsourced": 0,
+    "explanation_accuracy": 0.9,
+    "artefacts": 23
+  },
+  "rows": [
+    {
+      "kind": "system",
+      "id": "engine",
+      "claims": 1,
+      "weak": [
+        [
+          "The engine also has to keep itself alive while it works.",
+          "SINGLE",
+          [
+            "www.aa1car.com"
+          ]
+        ]
+      ],
+      "sources": 3
+    },
+    {
+      "kind": "system",
+      "id": "brakes",
+      "claims": 0,
+      "weak": [],
+      "sources": 3
+    },
+    {
+      "kind": "system",
+      "id": "fuel-system",
+      "claims": 0,
+      "weak": [],
+      "sources": 3
+    },
+    {
+      "kind": "system",
+      "id": "ignition",
+      "claims": 0,
+      "weak": [],
+      "sources": 3
+    },
+    {
+      "kind": "system",
+      "id": "cooling",
+      "claims": 0,
+      "weak": [],
+      "sources": 3
+    },
+    {
+      "kind": "system",
+      "id": "exhaust",
+      "claims": 1,
+      "weak": [
+        [
+          "The exhaust manifold collects gas from each cylinder into one pipe.",
+          "SINGLE",
+          [
+            "en.wikipedia.org"
+          ]
+        ]
+      ],
+      "sources": 3
+    },
+    {
+      "kind": "system",
+      "id": "transmission",
+      "claims": 0,
+      "weak": [],
+      "sources": 3
+    },
+    {
+      "kind": "system",
+      "id": "drivetrain",
+      "claims": 0,
+      "weak": [],
+      "sources": 3
+    },
+    {
+      "kind": "system",
+      "id": "suspension",
+      "claims": 1,
+      "weak": [
+        [
+          "Between them they decide how the car feels: soft springs ride well but roll in corners, stiff ones do the opposite.",
+          "SINGLE",
+          [
+            "en.wikipedia.org"
+          ]
+        ]
+      ],
+      "sources": 3
+    },
+    {
+      "kind": "system",
+      "id": "electrical",
+      "claims": 0,
+      "weak": [],
+      "sources": 3
+    },
+    {
+      "kind": "system",
+      "id": "body-safety",
+      "claims": 4,
+      "weak": [
+        [
+          "In a crash the front and rear sections fold in a controlled way and absorb energy, while the passenger cell is reinforced to stay open.",
+          "SINGLE",
+          [
+            "en.wikipedia.org"
+          ]
+        ],
+        [
+          "Seat belts hold you against the seat so the cell can protect you, and they are designed to give slightly.",
+          "SINGLE",
+          [
+            "en.wikipedia.org"
+          ]
+        ],
+        [
+          "Airbags supplement belts rather than replace them.",
+          "SINGLE",
+          [
+            "en.wikipedia.org"
+          ]
+        ],
+        [
+          "The same shell holds the heating, ventilation and air conditioning that keep the cabin comfortable.",
+          "SINGLE",
+          [
+            "en.wikipedia.org"
+          ]
+        ]
+      ],
+      "sources": 3
+    },
+    {
+      "kind": "system",
+      "id": "wheels-tires",
+      "claims": 2,
+      "weak": [
+        [
+          "Tread channels water away so the rubber can still reach the road in the rain.",
+          "SINGLE",
+          [
+            "en.wikipedia.org"
+          ]
+        ],
+        [
+          "Grip depends on the rubber compound, the tread pattern and the load on that corner.",
+          "SINGLE",
+          [
+            "en.wikipedia.org"
+          ]
+        ]
+      ],
+      "sources": 2
+    },
+    {
+      "kind": "component",
+      "id": "valves",
+      "claims": 1,
+      "weak": [
+        [
+          "Most modern engines put one or two camshafts directly above the valves.",
+          "SINGLE",
+          [
+            "en.wikipedia.org"
+          ]
+        ]
+      ],
+      "sources": 1
+    },
+    {
+      "kind": "component",
+      "id": "brake-booster",
+      "claims": 0,
+      "weak": [],
+      "sources": 1
+    },
+    {
+      "kind": "component",
+      "id": "half-shaft",
+      "claims": 0,
+      "weak": [],
+      "sources": 3
+    },
+    {
+      "kind": "component",
+      "id": "water-pump",
+      "claims": 1,
+      "weak": [
+        [
+          "It then reaches the radiator, gives up that heat to the air, and returns.",
+          "SINGLE",
+          [
+            "en.wikipedia.org"
+          ]
+        ]
+      ],
+      "sources": 3
+    },
+    {
+      "kind": "component",
+      "id": "engine-mount",
+      "claims": 0,
+      "weak": [],
+      "sources": 2
+    },
+    {
+      "kind": "component",
+      "id": "can-bus",
+      "claims": 2,
+      "weak": [
+        [
+          "When two send at once, the one with the higher priority wins and the other waits, so messages do not collide.",
+          "SINGLE",
+          [
+            "en.wikipedia.org"
+          ]
+        ],
+        [
+          "Because all traffic is shared, a fault on the bus can affect many systems at once, which is why diagnosis starts with the wiring.",
+          "SINGLE",
+          [
+            "www.aa1car.com"
+          ]
+        ]
+      ],
+      "sources": 2
+    },
+    {
+      "kind": "component",
+      "id": "fuse-box",
+      "claims": 0,
+      "weak": [],
+      "sources": 2
+    },
+    {
+      "kind": "component",
+      "id": "starter",
+      "claims": 2,
+      "weak": [
+        [
+          "The starter is a powerful electric motor that turns the engine until it fires.",
+          "SINGLE",
+          [
+            "en.wikipedia.org"
+          ]
+        ],
+        [
+          "A single click with no cranking usually means the battery is flat or the solenoid contacts are worn.",
+          "SINGLE",
+          [
+            "en.wikipedia.org"
+          ]
+        ]
+      ],
+      "sources": 3
+    },
+    {
+      "kind": "component",
+      "id": "hvac",
+      "claims": 0,
+      "weak": [],
+      "sources": 2
+    },
+    {
+      "kind": "component",
+      "id": "unibody",
+      "claims": 1,
+      "weak": [
+        [
+          "In a crash, the front and rear sections are designed to fold and absorb energy, while the passenger cell stays rigid.",
+          "SINGLE",
+          [
+            "en.wikipedia.org"
+          ]
+        ]
+      ],
+      "sources": 2
+    },
+    {
+      "kind": "component",
+      "id": "wheel-rim",
+      "claims": 1,
+      "weak": [
+        [
+          "Diameter is the size of the hoop.",
+          "SINGLE",
+          [
+            "en.wikipedia.org"
+          ]
+        ]
+      ],
+      "sources": 2
+    }
+  ]
+}

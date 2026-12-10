@@ -1,0 +1,17 @@
+import { chromium } from 'playwright-core'
+const U = 'https://car-explain-0xquezs-projects.vercel.app/'
+const b = await chromium.launch({ channel: 'chrome', args: ['--enable-unsafe-swiftshader'] })
+const p = await b.newPage({ viewport: { width: 1440, height: 900 } })
+await p.goto(U, { waitUntil: 'networkidle', timeout: 90000 })
+await p.waitForTimeout(7000)
+await p.getByRole('button', { name: 'Hood' }).click()
+await p.waitForTimeout(2600)
+await p.screenshot({ path: '/tmp/prod-hood.png' })
+await p.getByRole('button', { name: 'Ask' }).click()
+await p.waitForTimeout(800)
+await p.locator('.chat input').fill('How does the cooling system work?')
+await p.locator('.chat form button').click()
+await p.waitForTimeout(12000)
+console.log('answer:', (await p.locator('.turn.car p').allInnerTexts()).at(-1)?.slice(0, 200))
+await p.screenshot({ path: '/tmp/prod-answer.png' })
+await b.close()

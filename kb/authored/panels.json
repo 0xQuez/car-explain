@@ -1,0 +1,1675 @@
+[
+ {
+  "component_id": "valves",
+  "system": "engine",
+  "title": "Valves and valvetrain",
+  "status": "comprehensive",
+  "text": "The valvetrain sits in the cylinder head, above the combustion chambers, and it connects the camshaft to the intake and exhaust valves. The valvetrain is the mechanical system that controls the intake and exhaust valves in an engine [2]. Every cylinder needs a way in and a way out, and two valves do that job. The intake valve opens to let air and fuel in, and the exhaust valve opens to let burnt gas out [2]. A camshaft with egg-shaped lobes turns and pushes each valve open, and a valve spring pulls the valve shut again [1]. Because the camshaft is geared to the crankshaft, the valves move in step with the pistons. Older engines used pushrods and rocker arms to pass the cam's push up to the valves [4]. Most modern engines put one or two camshafts directly above the valves, which removes those parts and allows higher engine speeds [3]. The valvetrain can fail when the belt or chain that links the camshaft to the crankshaft slips, and then a piston can hit a valve. It can also fail when a valve spring cannot control the valvetrain at high engine speeds, a condition called valve float [1]. A driver would notice the engine running roughly or losing power. The repair usually involves replacing the damaged valves and the belt or chain, and if it is ignored the engine can be destroyed. A failure can also damage the cylinders, pistons and combustion chambers [2]. Related parts a mechanic would check include the camshaft lobes, rocker arms, pushrods, valve guides and valve seats. The repair usually involves replacing the damaged valves and the belt or chain, and if it is ignored, the engine can be destroyed.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Valvetrain",
+    "host": "en.wikipedia.org"
+   },
+   {
+    "url": "https://www.aa1car.com/library/ford_engine_valve_failure.htm",
+    "host": "aa1car.com"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Valvetrain",
+    "host": "en.wikipedia.org"
+   }
+  ],
+  "facts_used": [
+   "two valves per cylinder: intake and exhaust",
+   "camshaft lobes open valves, springs close them",
+   "camshaft is driven from the crankshaft, which sets timing",
+   "pushrod/rocker (OHV) versus overhead cam layouts"
+  ]
+ },
+ {
+  "component_id": "brake-booster",
+  "system": "brakes",
+  "title": "Brake booster",
+  "status": "comprehensive",
+  "text": "The brake booster sits between the brake pedal and the master cylinder, and it connects to both. It is a round canister. The pedal alone requires excessive force to stop a car quickly, so most cars use a brake booster. Its job is to add force to your foot so a light pedal push becomes a large push at the master cylinder. Inside, a flexible diaphragm divides the canister into two chambers. The engine supplies vacuum to the front chamber. When you press the pedal, a valve lets air into the rear chamber. The pressure difference across the diaphragm pushes it forward, and that push adds to your foot [1]. The booster stores nothing. It only works while the engine runs and vacuum is present. It can fail when the vacuum source leaks, when the diaphragm inside tears, or when the valve that lets air in sticks. A driver would notice a hard pedal that takes more effort to push and a car that takes longer to stop. Repair usually means replacing the booster or fixing the vacuum leak that feeds it. If it is ignored, the car keeps taking longer to stop in an emergency. Because the pedal alone requires excessive force to stop a car quickly, most cars use a brake booster.",
+  "sources": [
+   {
+    "url": "https://www.aa1car.com/library/no_brakes.htm",
+    "host": "aa1car.com"
+   }
+  ],
+  "facts_used": [
+   "booster sits between pedal and master cylinder",
+   "diaphragm divides the housing into two chambers",
+   "engine vacuum on one side, atmospheric air admitted on the other",
+   "pressure difference multiplies pedal force",
+   "no assist when the engine is off"
+  ]
+ },
+ {
+  "component_id": "half-shaft",
+  "system": "drivetrain",
+  "title": "Half shaft",
+  "status": "comprehensive",
+  "text": "In a front-wheel-drive car, the half shaft sits between the transaxle and the wheel hub. One end connects to the transaxle, the other to the wheel hub [1][2]. It is the shaft that drives each front wheel, also called a drive axle or CV axle [1]. Its job is to carry engine torque from the transaxle to the wheel while the wheel steers and the suspension moves up and down [1]. A simple hinge cannot do that smoothly, because its output speed rises and falls twice per turn. Constant-velocity joints solve the problem. A ball-type joint at the wheel end lets the shaft bend through a wide angle. A tripod joint at the gearbox end lets the length change as the suspension moves [1][2]. Rubber boots keep grease in and grit out [3]. A split boot lets dirt reach the joint, and it fails soon after, usually clicking on turns [3]. The joint can also wear and shudder under acceleration, or clunk when load changes [3]. A driver would notice clicking that gets louder on tighter turns, grease splattered near the wheel, or vibration when power is applied [1][3]. The repair usually means replacing the shaft or joint and fitting a new boot. If ignored, the joint wears out quickly and the axle can fail [3]. A mechanic would also check the boots for cracks and the joint for play before condemning the shaft. The half shaft works with the transaxle, the wheel hub, and the suspension. A split boot lets dirt reach the joint, and the joint fails soon after, usually clicking on turns.",
+  "sources": [
+   {
+    "url": "https://motorphilia.com/cv-axles-how-they-work-and-how-to-spot-a-bad-one/",
+    "host": "motorphilia.com"
+   },
+   {
+    "url": "https://www.howacarworks.com/basics/how-the-transmission-works",
+    "host": "howacarworks.com"
+   },
+   {
+    "url": "https://www.howacarworks.com/transmission/checking-the-half-shafts",
+    "host": "howacarworks.com"
+   }
+  ],
+  "facts_used": [
+   "half shaft links transaxle to wheel hub on a front-drive car",
+   "shaft must work through steering and suspension angles",
+   "a single universal joint gives uneven output speed, twice per revolution",
+   "ball joint at wheel end, tripod joint at gearbox end",
+   "boot retains grease and excludes grit; failure causes clicking on turns"
+  ]
+ },
+ {
+  "component_id": "water-pump",
+  "system": "cooling",
+  "title": "Water pump",
+  "status": "comprehensive",
+  "text": "The water pump sits at the front of the engine and connects to the cooling system. Coolant flows into it from the radiator and out to the engine block and cylinder head. The water pump is a small centrifugal pump that moves coolant around the engine [5]. It is usually driven by the same belt that turns the alternator [6]. Its job is to keep coolant circulating so heat is carried away from the engine and released at the radiator. Coolant enters at the centre of a spinning impeller and is thrown outward, so the pump pushes a steady flow rather than building high pressure [4]. There are a few common failure modes. When the seal starts to fail, coolant drips from a small weep hole underneath, which is a warning rather than a fault in itself [3]. A worn bearing usually makes a whining or grinding noise before it lets go [1]. A failing pump can also leak badly enough to lose coolant, and a loose or broken belt stops it turning. A driver would notice a coolant leak under the car, a whining or grinding noise, or the engine overheating [2]. The repair usually means replacing the pump, and often the belt and coolant at the same time. If it is ignored, the engine can overheat and be damaged. On some engines the timing belt drives the water pump, so a seized pump can break the timing belt; on interference engines that can let valves hit pistons [1]. A mechanic would also check the belt tensioner and idler bearings while the belt is off [1]. Coolant enters at the centre of a spinning impeller and is thrown outward, so the water pump pushes a steady flow rather than building high pressure. It is usually driven by the same belt that turns the alternator.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Timing_belt_(camshaft)",
+    "host": "en.wikipedia.org"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Water_pump",
+    "host": "en.wikipedia.org"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Water_pump",
+    "host": "en.wikipedia.org"
+   }
+  ],
+  "facts_used": [
+   "centrifugal impeller moves coolant",
+   "belt driven",
+   "weep hole signals seal failure",
+   "bearing noise precedes failure"
+  ]
+ },
+ {
+  "component_id": "engine-mount",
+  "system": "engine",
+  "title": "Engine mount",
+  "status": "comprehensive",
+  "text": "The engine mount sits between the engine and the body of the car. One plate bolts to the engine and the other bolts to the body. An engine mount is a block of rubber bonded between two metal plates, and one plate bolts to the engine while the other bolts to the body. The mount holds the engine in place and absorbs that movement. An engine is heavy and it twists, and every time you press the accelerator the engine tries to rotate in the opposite direction to its spinning parts. The rubber takes the vibration that would otherwise reach the cabin, and it allows a small amount of movement so the engine does not fight the chassis. The rubber can crack or come away from the metal plates [2]. It can also perish or become distorted [3]. When a mount splits, the engine moves further than it should. The driver notices a clunk when pulling away or changing gear, and the whole car shakes at idle [1]. Noticeable vibrations at idle almost always point to a bad mount [1]. The repair usually means replacing the mount. A failed mount lets the engine move and misalign, and it can cause noise and allow the engine to shift under load [4]. On front-wheel drive cars and minivans with transverse engines, the mounts also keep the engine aligned [4]. A mechanic would check the mounts whenever engine work is done, since the mounts support the engine and transmission and isolate the powertrain from the rest of the vehicle [4]. The mount works with the transmission mount, and a vibration problem is often a collapsed motor mount or a transmission or transaxle mount rather than an internal balance fault [1]. When an engine mount splits, the engine moves further than it should. An engine is heavy and it twists, and every time you press the accelerator the engine tries to rotate in the opposite direction to its spinning parts.",
+  "sources": [
+   {
+    "url": "https://www.aa1car.com/library/engine_balance.htm",
+    "host": "aa1car.com"
+   },
+   {
+    "url": "https://www.howacarworks.com/basics/how-a-diesel-engine-works",
+    "host": "howacarworks.com"
+   },
+   {
+    "url": "https://www.aa1car.com/library/engine_repair_or_replace.htm",
+    "host": "aa1car.com"
+   }
+  ],
+  "facts_used": [
+   "mount restrains torque reaction",
+   "rubber bonded between plates",
+   "hydraulic mounts damp larger motion",
+   "failed mount causes clunk and idle vibration"
+  ]
+ },
+ {
+  "component_id": "can-bus",
+  "system": "electrical",
+  "title": "CAN bus",
+  "status": "comprehensive",
+  "text": "The CAN bus is the wiring backbone of the car's electrical system. It runs through the vehicle as a twisted pair of wires and links the electronic control units together, from the engine and transmission computers to the body modules and instruments. Modern cars have dozens of computers, and wiring every one to every other one would need a huge amount of copper. The controller area network, or CAN bus, replaces that with two wires. Every computer taps into the same pair. The bus carries messages between these computers. Each message carries an identifier that says what it is about, not who sent it, and every computer decides for itself whether to listen. When two send at once, the one with the higher priority wins and the other waits, so messages do not collide. A typical car network runs at 500 kilobits per second, fast enough for wheel speeds and engine data. The bus broadcasts its signals, so anyone on the network can catch the messages [1]. Standard CAN has no encryption, so applications must add their own security checks [2]. Failures include open or shorted wiring, interference, and internal failure of any module attached to the bus [3]. A driver would notice warning lights, dead instruments, or systems behaving oddly. On some vehicles a bus fault causes poor shifting, delayed shifts, and no torque converter lockup [3]. Diagnosis starts with the wiring, and repair usually means finding and fixing the bad connection or damaged wire. A fault on the bus can affect many systems at once, so one bad wire can take down several functions. The bus works closely with the transmission control module and powertrain control module, which exchange data over it [3]. The controller area network (CAN bus) replaces the huge amount of copper that would be needed to wire dozens of computers in a modern car to every other computer with two wires. Each message carries an identifier that says what it is about, not who sent it, and every computer decides for itself whether to listen. Diagnosis starts with the wiring, and repair usually means finding and fixing the bad connection or damaged wire.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Automotive_security",
+    "host": "en.wikipedia.org"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/CAN_bus",
+    "host": "en.wikipedia.org"
+   },
+   {
+    "url": "https://www.aa1car.com/library/transmission_chrysler_45rfe.htm",
+    "host": "aa1car.com"
+   }
+  ],
+  "facts_used": [
+   "two-wire shared bus",
+   "identifiers describe content, not sender",
+   "priority arbitration",
+   "500 kbit/s typical",
+   "shared faults hit many systems"
+  ]
+ },
+ {
+  "component_id": "fuse-box",
+  "system": "electrical",
+  "title": "Fuse box",
+  "status": "comprehensive",
+  "text": "The fuse box sits in the electrical system, often grouped with the wiring and relays that feed the car's circuits [2]. It connects the battery supply to the individual circuits it protects. The box is a holder that keeps the fuses together, usually with relays beside them. A fuse is a deliberate weak point in a circuit. Its job is to stop a wire from overheating and starting a fire when too much current flows. Inside, current passes through a thin metal strip. If too much current flows, the strip melts and breaks the circuit. A fuse can fail by blowing from a short circuit or overload. A loose fuse-holder connection can cause intermittent contact or overheating, and fitting a fuse with the wrong rating can leave the circuit unprotected or cause nuisance blowing. Replacing a blown fuse with a larger one removes the protection and may damage the wiring instead. The driver notices one circuit going dead, such as lights, windows or the radio, or a fuse that blows again right after replacement [2]. Repair means finding the blown fuse, checking it for continuity rather than just looking at it, and fitting the correct rating. If it blows again at once, the fault is downstream, so the short or overload must be traced [1]. In a fuse box, replacing a blown fuse with a larger one removes the protection and may damage the wiring instead.",
+  "sources": [
+   {
+    "url": "https://www.howacarworks.com/bodywork/repairing-an-electric-window",
+    "host": "howacarworks.com"
+   },
+   {
+    "url": "https://www.howacarworks.com/basics/how-car-electrical-systems-work",
+    "host": "howacarworks.com"
+   }
+  ],
+  "facts_used": [
+   "fuse strip melts on overcurrent",
+   "one rated circuit per fuse",
+   "larger fuse removes protection",
+   "repeat failure means downstream fault",
+   "continuity test"
+  ]
+ },
+ {
+  "component_id": "starter",
+  "system": "electrical",
+  "title": "Starter motor",
+  "status": "comprehensive",
+  "text": "The starter sits between the battery and the engine, bolted to the engine or gearbox so its small gear can reach the toothed ring on the flywheel [1]. It connects to the battery through thick cables, because it draws a very large current, often several hundred amps. The starter is a powerful electric motor that turns the engine until it fires. An engine cannot start itself, so the starter does the turning. When you turn the key, a solenoid pulls a small gear forward so it meshes with the toothed ring on the flywheel. Only then does the motor spin. The small gear drives a much larger toothed ring, so the motor turns fast while the engine turns slowly with far more force. Once the engine runs, the gear retracts so it is not driven at engine speed. The starter can fail in a few ways. The solenoid contacts can wear out. The motor's brushes can wear down. The gear or the toothed ring can become damaged. A driver may hear a single click with no cranking, which usually means the battery is flat or the solenoid contacts are worn. A slow, laboured crank points to the battery or the cables rather than the motor itself. Repair usually means replacing the starter or its worn parts. If it is ignored, the car will not start at all. The small gear drives a much larger toothed ring, so the motor turns fast while the engine turns slowly with far more force. Only then does the motor spin.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Starter_(engine)",
+    "host": "en.wikipedia.org"
+   }
+  ],
+  "facts_used": [
+   "starter cranks until the engine fires",
+   "hundreds of amps",
+   "solenoid engages pinion with ring gear",
+   "pinion retracts after start",
+   "click vs slow crank diagnosis"
+  ]
+ },
+ {
+  "component_id": "hvac",
+  "system": "body-safety",
+  "title": "Heating and air conditioning",
+  "status": "comprehensive",
+  "text": "The heating and air conditioning system sits in one box under the dashboard and connects to the engine's cooling system and to the cabin air ducts. The heater and the air conditioner are two separate systems that share one box under the dashboard. The heater takes hot coolant from the engine and passes it through a small radiator called a heater core. A fan blows air over it, and the warmed air enters the cabin. That is why the heater only works once the engine is warm. The air conditioner works the other way. A compressor, driven by the engine belt, squeezes refrigerant gas so it releases heat at a condenser in front of the radiator. The cooled refrigerant then passes through an evaporator, and air blown across it loses heat. A blend door mixes hot and cold air to reach the temperature you asked for. The evaporator also dries the air, which is why the windscreen clears faster. The system can fail when the heater core leaks, when the compressor stops working, or when the blend door sticks. A driver would notice a cold heater, weak cooling, or a windscreen that keeps misting up. Repair usually means replacing the faulty part, and ignoring a leaking heater core can lead to overheating. A mechanic would also check the coolant level and the belt that drives the compressor, and would make sure the cabin air filter is not blocked, since a clogged filter cuts airflow through both the heater core and the evaporator. The system works with the engine cooling system, which supplies the hot coolant, and with the cabin air ducts, which carry the treated air to the vents. The heater and the air conditioner are two separate systems that share one box under the dashboard.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Radiator",
+    "host": "en.wikipedia.org"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Automotive_air_conditioning",
+    "host": "en.wikipedia.org"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Automotive_air_conditioning",
+    "host": "en.wikipedia.org"
+   }
+  ],
+  "facts_used": [
+   "heater core uses engine coolant",
+   "compressor driven by belt",
+   "condenser rejects heat, evaporator absorbs it",
+   "blend door mixes air",
+   "evaporator dehumidifies"
+  ]
+ },
+ {
+  "component_id": "unibody",
+  "system": "body-safety",
+  "title": "Unibody structure",
+  "status": "comprehensive",
+  "text": "The unibody sits under and around everything in the car. The suspension, drivetrain, and body panels all connect to it. A unibody is a car structure in which the body, floor pan, and chassis form a single unit rather than sitting on a separate frame.[2] That unit carries all the loads the vehicle experiences.[2] It is generally lighter and more rigid than a separate body and frame.[2] Because the structure is the body, it is shaped to do two opposite jobs. In a crash, the front and rear sections fold to absorb energy, while the passenger cell stays rigid. The crumple zones bend and crush on impact, taking the energy of the hit. The passenger cell is built strong so it holds its shape and protects the people inside. The structure can fail in a few ways. Rust attacks the seams where panels join. Earlier accident damage can hide in those same seams. A hard impact can leave the body bent at the measured points that locate the suspension and drivetrain. A driver would notice poor alignment, uneven tire wear, or a car that does not track straight. Repair usually involves pulling the structure back to measured points and checking the seams for rust and prior damage. If it is ignored, the structure stays weak and the car handles unpredictably. A bent structure also throws off the suspension and drivetrain mounts, so those parts wear faster and the car may not brake or steer evenly. The unibody works with the crumple zones and the passenger cell as one system, and the suspension and drivetrain bolt directly to it. In a unibody structure, a driver would notice poor alignment, uneven tire wear, or a car that does not track straight.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Vehicle_frame",
+    "host": "en.wikipedia.org"
+   }
+  ],
+  "facts_used": [
+   "welded body carries the loads",
+   "crumple zones absorb energy, cabin stays rigid",
+   "deformed structure is not simply straightened",
+   "seams are rust and repair check points"
+  ]
+ },
+ {
+  "component_id": "wheel-rim",
+  "system": "wheels-tires",
+  "title": "Wheel rim",
+  "status": "comprehensive",
+  "text": "The rim sits at the outer edge of the wheel and is the part the tyre mounts on. It makes up the outer circular edge of the wheel, and the inside edge of the tyre mounts on it [2]. The rim is the metal hoop that the tyre sits on. Its job is to hold the tyre's beads against its edges so the tyre stays inflated and does not walk off the wheel in a corner. It works because its cross-section is deep in the centre and shallow at the outer edges, forming a U shape that supports the bead of the tyre casing [2]. It fails when a very wide tyre on a narrow rim overstresses the rim and damages the tyre sidewalls, or when a very narrow tyre on a wide rim gives a hard ride and can blow off at high pressure [5]. A driver would notice a hard ride, damaged sidewalls, or a tyre that loses pressure or comes off the wheel. Repair usually means replacing the rim if it is damaged, since on a bicycle the rim can be bought separately and replaced [1]. If it is ignored, the tyre can be damaged or blow off. The bolt pattern must match the hub, and on most cars the wheel centres on the hub bore rather than on the studs. Alloy rims are lighter and stiffer than steel. Lighter wheels help the suspension do its job, because less mass has to be controlled over every bump. The wheel rim is the metal hoop that the tyre sits on, forming the outer circular edge of the wheel, with the inside edge of the tyre mounting on it. It fails when a very wide tyre on a narrow rim overstresses the rim and damages the tyre sidewalls, or when a very narrow tyre on a wide rim gives a hard ride and can blow off at high pressure. A driver would notice a hard ride, damaged sidewalls, or a tyre that loses pressure or comes off the wheel.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Tire_code",
+    "host": "en.wikipedia.org"
+   },
+   {
+    "url": "https://www.howacarworks.com/basics/how-the-steering-system-works",
+    "host": "howacarworks.com"
+   }
+  ],
+  "facts_used": [
+   "rim holds tyre beads",
+   "diameter, width, offset",
+   "bolt pattern and hub bore centring",
+   "alloy lighter than steel",
+   "lower unsprung mass helps suspension"
+  ]
+ },
+ {
+  "component_id": "engine-block",
+  "system": "engine",
+  "title": "Engine block",
+  "status": "comprehensive",
+  "text": "The engine block sits at the heart of the engine, connecting the cylinder head above to the crankshaft and pistons inside. It is the main body of the engine, a strong metal structure that holds the cylinders and the parts that spin inside them [1]. The engine block houses the cylinders and supports the crankshaft and pistons. It provides the rigid structural framework that keeps internal components aligned. Its job is to provide the structural framework that contains combustion forces. It contains coolant and oil passages for cooling and lubrication. Coolant flows through passages cast into the block to carry heat away, so the engine does not damage itself [2]. In a diesel, the block is built thicker than a petrol one, with extra bracing webs to absorb the higher loads [1]. Inside, each cylinder is a sealed space where burning fuel pushes a piston down and turns the crankshaft [1]. A failed block can cause loss of compression, coolant leaks, or oil leaks. Coolant and oil may mix when the block cracks or warps. Things go wrong when the block cracks or warps from overheating, or when coolant leaks past a failed head gasket. Cylinder walls can wear or score, letting compression escape and causing poor running. Severe detonation can lift the cylinder head off the block and break the head gasket seal [1]. Combustion gas leaking into the cooling system can cause overheating and air pockets [3]. A driver would notice overheating, coolant loss, or rough running. A severely failed block usually requires engine replacement or rebuild. A cracked block can also damage the crankshaft and pistons if debris spreads. The block works closely with the head gasket, which seals it to the cylinder head [1].",
+  "support": 0.62,
+  "key_claims": [
+   "The engine block is the main metal structure that holds the cylinders and internal moving parts.",
+   "Diesel blocks are made thicker with extra bracing webs to handle higher loads.",
+   "Coolant passages in the block carry heat away to prevent damage.",
+   "Common failures include cracks or warping from overheating, head gasket leaks, and worn cylinder walls."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Head_gasket",
+    "host": "en.wikipedia.org"
+   },
+   {
+    "url": "https://www.aa1car.com/library/engine_failure_gm_62.htm",
+    "host": "aa1car.com"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Head_gasket",
+    "host": "en.wikipedia.org"
+   }
+  ]
+ },
+ {
+  "component_id": "cylinder-head",
+  "system": "engine",
+  "title": "Cylinder head",
+  "status": "comprehensive",
+  "text": "The cylinder head sits on top of the engine block and is bolted to it, sealed with a head gasket. It is a metal block that seals the top of the cylinders and forms the combustion chambers. It holds the valves, spark plugs or injectors, and the intake and exhaust ports, and often the camshaft. The valves, actuated by the valvetrain, control intake and exhaust gas flow; the cylinder head houses the valves and ports. It works by opening and closing the valves so air and fuel enter and exhaust leaves, while sealing in the hot, pressurised gases of combustion. It must withstand the engine's heavy workload [2]. Failure can happen in several ways. The head or gasket can fail and cause loss of compression in one or more cylinders [3]. Coolant or oil leaks can occur at the failed head or gasket [4]. Overheating can warp or crack the head, and severe detonation can lift the head off the block and damage the gasket [2]. A driver may notice overheating, white exhaust smoke, and misfiring [3][4]. White smoke suggests coolant is entering the combustion chamber [4]. The repair usually means removing the head, checking it for warping or cracks, and replacing the gasket. The gasket itself is cheap, but labour costs are high because removing and replacing the cylinder head takes time [1]. If ignored, the engine can overheat and suffer major damage. A mechanic may confirm a gasket leak with a compression test, a leak-down test, or a chemical test for hydrocarbons in the coolant [1]. Leaks can be external, showing oil or coolant on the outside of the engine, or internal, putting coolant into the oil or oil into the coolant [4].",
+  "support": 0.56,
+  "key_claims": [
+   "The cylinder head sits on top of the cylinders and seals the combustion chambers.",
+   "It holds spark plugs and valves, and often houses fuel injectors and cooling passages.",
+   "Common failures include gasket leaks, warping or cracking from overheating, and cracks around valve seats or spark plug threads."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Head_gasket",
+    "host": "en.wikipedia.org"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Head_gasket",
+    "host": "en.wikipedia.org"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Head_gasket",
+    "host": "en.wikipedia.org"
+   }
+  ]
+ },
+ {
+  "component_id": "connecting-rod",
+  "system": "engine",
+  "title": "Connecting rod",
+  "status": "comprehensive",
+  "text": "The connecting rod sits inside the engine, between the piston and the crankshaft. It connects the piston to the crankshaft. The small end attaches to the piston pin, and the large end attaches to the crankshaft journal [2]. It is a strong metal link, usually made of steel in mass-produced car engines [2]. Its job is to transmit combustion force from the piston to the crankshaft. It transmits the piston's reciprocating motion to the crankshaft, which converts it into rotation. As the piston moves up and down, the rod pivots at both ends and pushes or pulls on the crank. During each crankshaft rotation the rod sees large, repeated shear, compression and tension forces, which grow with engine speed squared [2]. One failure mode is fatigue, often called throwing a rod, where the broken rod can punch through the engine block [2]. A failed connecting rod causes sudden loss of engine power and loud knocking or impact noise. The broken rod can strike the cylinder wall, block, or crankshaft and cause severe engine damage. Connecting rod failure can lock the engine or punch a hole through the engine block [3]. A driver would notice a heavy knocking sound from the engine, often worst when accelerating. Repair usually means removing the engine or dropping the sump to replace the rod and any damaged bearings. If ignored, the rod can break and destroy the engine block. A rod bearing that seizes may lock the engine or cause the rod to break [3]. Low oil level or poor lubrication can spin a rod bearing and lead to rod failure, so oil changes matter [4]. The rod works with the piston pin, crankshaft journal and rod bearings.",
+  "support": 1.0,
+  "key_claims": [
+   "The connecting rod links the piston to the crankshaft and converts reciprocating motion into rotation.",
+   "It has a small end at the piston pin and a big end at the crankshaft.",
+   "It carries compression and tension forces that increase with engine speed squared.",
+   "Fatigue failure, called throwing a rod, can force the broken rod through the engine block.",
+   "Most mass-produced automotive connecting rods are made of steel."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Connecting_rod",
+    "host": "en.wikipedia.org"
+   },
+   {
+    "url": "https://www.aa1car.com/library/engine_failure_gm_62.htm",
+    "host": "aa1car.com"
+   },
+   {
+    "url": "https://www.aa1car.com/library/kia_seltos_soul_engine_recall.htm",
+    "host": "aa1car.com"
+   }
+  ]
+ },
+ {
+  "component_id": "crankshaft",
+  "system": "engine",
+  "title": "Crankshaft",
+  "status": "comprehensive",
+  "text": "The crankshaft sits at the bottom of the engine, inside the crankcase, and connects to the pistons through the connecting rods. The rods link each piston to a crank throw on the shaft. It is the heavy rotating shaft that carries the engine's main turning motion. Its job is to convert the up-and-down motion of the pistons into rotation. Connecting rods link the pistons to the crank throws. Counterweights on the shaft balance the rotating and reciprocating forces. The camshaft and ignition/injection timing coordinate the firing order; the crankshaft converts reciprocating piston motion into rotation. It transmits engine power to the flywheel and the drivetrain, and its rotation is what the gearbox and the rest of the drivetrain receive. It is also the main power source for the engine's ancillaries [4]. The water pump is belt-driven from a pulley on the crankshaft, and the oil pump works directly from the crankshaft or camshaft [4]. Oil from the pump passes through passages drilled in the crankshaft to reach the bearings [4]. A broken crankshaft stops the engine from running, because the pistons can no longer drive it. Failure can also cause severe damage to the engine block, connecting rods, and bearings. Worn bearings are one cause: a low rumble or knocking when the engine is warm most likely points to a bad rod bearing [6]. Ignoring it can end in bearing failure, rod breakage or crankshaft damage [6]. Heavy knocking, vibration, and low oil pressure are common signs of an impending failure. Repair usually means replacing the worn bearings [6]. New crankshaft bearings are almost always a must when rebuilding an engine, and the old ones should be inspected for scoring, wiping, embedded dirt, pitting or flaking, since anything beyond normal wear points to an underlying problem [3]. Dirt contamination often causes premature bearing failure, and a spun bearing usually means the bearings were starved of oil [3]. A broken rod swinging inside the crankcase can knock a hole in the side of the block [4]. The crankshaft converts reciprocating piston motion into rotation, while the camshaft and ignition/injection timing coordinate the firing order. Heavy knocking, vibration, and low oil pressure are common signs of an impending crankshaft failure.",
+  "support": 0.67,
+  "key_claims": [
+   "The crankshaft converts the pistons' up-and-down motion into rotation.",
+   "The crankshaft drives or carries ancillaries such as the water pump and oil pump.",
+   "Oil passages in the crankshaft feed the bearings.",
+   "A warm-engine rumble or knock can indicate a bad rod bearing on the crankshaft."
+  ],
+  "sources": [
+   {
+    "url": "https://www.aa1car.com/library/engine2t.htm",
+    "host": "aa1car.com"
+   },
+   {
+    "url": "https://www.aa1car.com/library/engine_failure_gm_62.htm",
+    "host": "aa1car.com"
+   }
+  ]
+ },
+ {
+  "component_id": "camshaft",
+  "system": "engine",
+  "title": "Camshaft",
+  "status": "comprehensive",
+  "text": "The camshaft sits inside the engine and is connected to the crankshaft by a timing chain, belt, or gears [2]. It is a rotating shaft with eccentric lobes that actuate the valves. The camshaft opens and closes the engine valves. The cam profile determines valve lift, duration, and timing. The camshaft rotates at half the speed of the crankshaft. In a four-stroke engine, the camshaft turns at half crankshaft speed. As it spins, each lobe pushes a lifter or follower that moves the valve, and spring pressure closes it again [2]. Camshaft lobes actuate lifters or followers that move the valves. It can also drive other parts, such as an oil pump or fuel pump [3][4]. One failure mode is worn cam lobes, which reduce valve lift. Another is a worn or stretched drive belt or chain, which upsets valve timing [2]. A failed tensioner or guide can also let the belt or chain derail [2]. A driver may notice rough running, loss of power, a misfire, or a rattling noise from the front of the engine [2]. Repair usually means replacing the camshaft or the drive belt or chain and setting the valve clearance. Regular oil changes help, since the camshaft relies on good lubrication. In an interference engine, loss of synchronization between the crankshaft and camshaft can let the valves collide with the pistons, causing catastrophic damage [1]. A seized water pump driven by the timing belt can also break the belt or chain [1]. A failed camshaft cannot open its valves at the correct time; affected cylinders lose compression and the engine misfires or stalls.",
+  "support": 0.78,
+  "key_claims": [
+   "The camshaft is a rotating shaft with cams that controls when the engine's valves open and close.",
+   "It is driven from the crankshaft and turns at half engine speed.",
+   "Worn cam lobes or a worn drive belt or chain can cause problems."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Timing_belt_(camshaft)",
+    "host": "en.wikipedia.org"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Timing_belt_(camshaft)",
+    "host": "en.wikipedia.org"
+   },
+   {
+    "url": "https://www.aa1car.com/library/engine_failure_gm_62.htm",
+    "host": "aa1car.com"
+   }
+  ]
+ },
+ {
+  "component_id": "flywheel",
+  "system": "engine",
+  "title": "Flywheel",
+  "status": "comprehensive",
+  "text": "The flywheel sits at the back of the engine, bolted to the end of the crankshaft. In a manual car it is the mounting surface for the clutch, and the clutch cover plate is bolted to it [3]. The pressure plate inside the cover pushes the driven plate against the flywheel's friction surface to carry engine power to the gearbox [3]. When you press the pedal, a release bearing pushes against the diaphragm spring, the clamping force is removed, and the driven plate can slip so gears can be changed [1]. In cars with an automatic gearbox, the torque converter's impeller is bolted to the flywheel instead, and the converter acts like a fluid flywheel connecting engine to gearbox [2]. The flywheel is a heavy metal disc. The flywheel stores rotational kinetic energy. It smooths torque fluctuations between power strokes. Its inertia helps the engine idle smoothly and resist stalling. The flywheel smooths engine power pulses to reduce vibration. A failed flywheel can crack or break apart, interrupting torque transfer to the transmission. A bursting flywheel can penetrate the bellhousing and damage surrounding drivetrain components. Flywheel failure typically produces abnormal noise and vibration. A driver would notice juddering, slipping, or noise when pressing the pedal. The repair usually means replacing the flywheel, and on a manual car the clutch is often renewed at the same time. A failed flywheel can crack or break apart, interrupting torque transfer to the transmission. A bursting flywheel can penetrate the bellhousing and damage surrounding drivetrain components. Flywheel failure typically produces abnormal noise and vibration. The flywheel stores rotational energy. The flywheel smooths engine power pulses to reduce vibration. It works with the clutch cover plate, pressure plate, driven plate, and release bearing in a manual car, or with the torque converter in an automatic [2][3]. The flywheel provides a friction surface for the clutch.",
+  "support": 0.67,
+  "key_claims": [
+   "The flywheel is a heavy disc bolted to the crankshaft that provides the friction surface for the clutch.",
+   "In manual cars the clutch pressure plate clamps the driven plate against the flywheel; pressing the pedal releases that clamp so gears can change.",
+   "In automatics the torque converter impeller is bolted to the flywheel and the converter acts as a fluid flywheel.",
+   "Common problems are a worn or cracked friction surface causing slip or judder, and a noisy release bearing."
+  ],
+  "sources": [
+   {
+    "url": "https://www.howacarworks.com/basics/how-a-car-clutch-works",
+    "host": "howacarworks.com"
+   },
+   {
+    "url": "https://www.howacarworks.com/basics/how-automatic-gearboxes-work",
+    "host": "howacarworks.com"
+   },
+   {
+    "url": "https://www.howacarworks.com/basics/how-a-car-clutch-works",
+    "host": "howacarworks.com"
+   }
+  ]
+ },
+ {
+  "component_id": "fuel-tank",
+  "system": "fuel-system",
+  "title": "Fuel tank",
+  "status": "comprehensive",
+  "text": "The fuel tank sits under the rear seats or the floor of the car. It connects to the fuel lines that run forward to the engine. It is the container that stores the petrol the engine burns. Its job is to hold fuel safely and supply it to the engine through the fuel system. The fuel tank stores fuel for the engine. An electric fuel pump inside the tank pushes fuel forward under pressure to the injectors [3]. On direct-injection engines, the in-tank pump is a supply pump that feeds a second high-pressure mechanical pump [3]. A sender in the tank varies its resistance with the fuel level to drive the gauge [4]. The fuel pump delivers fuel from the tank to the engine. The fuel gauge sender measures the fuel level in the tank. A failed fuel tank can leak flammable fuel. Fuel loss can cause stalling or a no-start condition. A leaking tank creates a fire or explosion hazard. Plastic tanks can suffer environmental stress cracking, and because fuel is flammable, such cracking can lead to catastrophic failure [2]. Common problems include a clogged filter sock and a failing pump motor. A weak pump causes lean running, misfiring or stalling, and incorrect pressure makes the engine run rough or waste fuel [3]. The pump can also fail outright, leaving the engine unable to start. A driver would notice rough running, misfiring, stalling or a no-start. Repair usually means replacing the pump or filter sock and checking that the new pump delivers the same pressure and volume as the original [3]. A failed tank can damage the fuel pump and sender, and a failed pump can starve the injectors. The tank works with the fuel lines, fuel pump, filter sock and gauge sender.",
+  "support": 0.71,
+  "key_claims": [
+   "The fuel tank stores petrol and an in-tank electric pump sends it under pressure to the engine.",
+   "A mesh filter sock keeps dirt out and a one-way check valve maintains residual pressure.",
+   "A failing pump or clogged filter can cause lean running, misfiring, stalling or a no-start."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Fuel_tank",
+    "host": "en.wikipedia.org"
+   },
+   {
+    "url": "https://www.aa1car.com/library/fuel_pump.htm",
+    "host": "aa1car.com"
+   },
+   {
+    "url": "https://www.howacarworks.com/basics/how-car-electrical-systems-work",
+    "host": "howacarworks.com"
+   }
+  ]
+ },
+ {
+  "component_id": "fuel-pump",
+  "system": "fuel-system",
+  "title": "Fuel pump",
+  "status": "comprehensive",
+  "text": "The fuel pump sits inside the fuel tank and connects to the fuel lines that carry petrol to the engine. It is the part that transfers fuel from the tank to the engine [2]. Its job is to supply fuel at the pressure and flow rate the fuel system needs. Electric pumps are driven by an electric motor, while mechanical pumps are driven by the engine camshaft. A pressure regulator controls fuel delivery pressure and returns excess fuel to the tank. On a modern fuel-injected car like this BMW, the pump is usually electric and mounted inside the tank, delivering fuel under high pressure so the injectors can spray it into the engine [6]. When the driver turns the ignition key, the control module energizes a relay that supplies voltage to the pump, and the motor inside starts to spin and build pressure [5]. Many newer pumps use a turbine design: an impeller ring spins with the motor, and its blades push the fuel through the pump [3]. This type runs smoothly and quietly, at higher speeds, and draws less current than older designs [3]. A pump can fail when its motor wears out, when dirt or rust clog its inlet filter sock, or when it stops building enough pressure [5]. A failed fuel pump causes low or no fuel pressure at the injectors. The engine will stall, sputter, or fail to start. The vehicle cannot be driven normally until the pump is replaced. Common symptoms of a failing pump include the engine running lean, misfiring, hesitating or stalling from low fuel pressure [6]. Because the pump is tank-mounted, replacing it often means dropping the tank, and the labor alone can add a lot to the bill, so a mechanic confirms the pump is really at fault before swapping it [3]. A weak pump can also starve the high-pressure mechanical pump on the engine, causing misfiring and power loss [1]. It works with the fuel filter and the pressure regulator to keep delivery steady. The fuel pump moves fuel from the tank to the engine under pressure; electric fuel pumps are driven by an electric motor, while mechanical pumps are driven by the engine camshaft. A pressure regulator controls fuel delivery pressure and returns excess fuel to the tank.",
+  "support": 0.71,
+  "key_claims": [
+   "The fuel pump moves petrol from the tank to the engine.",
+   "On fuel-injected cars the pump is usually electric and mounted inside the tank, delivering high pressure for the injectors.",
+   "Turbine pumps use a spinning impeller to push fuel and run smoothly and quietly.",
+   "A failing pump can cause lean running, misfiring, hesitation or stalling.",
+   "Tank-mounted pumps can be labour-intensive to replace."
+  ],
+  "sources": [
+   {
+    "url": "https://www.aa1car.com/library/ford_fuel_pump_recall_7-2025.htm",
+    "host": "aa1car.com"
+   },
+   {
+    "url": "https://www.howacarworks.com/basics/how-a-fuel-pump-works",
+    "host": "howacarworks.com"
+   },
+   {
+    "url": "https://www.aa1car.com/library/fuel_pump.htm",
+    "host": "aa1car.com"
+   }
+  ]
+ },
+ {
+  "component_id": "injectors",
+  "system": "fuel-system",
+  "title": "Fuel injectors",
+  "status": "comprehensive",
+  "text": "A fuel injector sits in the fuel system between the fuel rail and the engine. On most petrol engines it mounts in the inlet port or manifold; direct-injection engines mount it in the combustion chamber [2][4]. It connects to the fuel supply on one side and to the engine computer's wiring on the other. The injector is a small, spring-loaded solenoid valve [1]. Its job is to deliver a metered amount of fuel to the engine and to atomize that fuel into a fine mist so it mixes well with the air [1][2]. It works like a switch: when the computer sends power, the solenoid pulls the valve open and fuel sprays from the nozzle; when power is cut, the spring snaps the valve shut [1]. The computer sets the fuel quantity by controlling injector pulse width — a longer pulse delivers more fuel, a shorter pulse delivers less [1]. There are a few common failure modes. Dirt and varnish deposits can clog the nozzle tip and spoil the spray pattern [1]. The valve can stick open, which runs that cylinder rich and can overheat or damage the catalytic converter. It can also stick closed or clog, which runs that cylinder lean and causes rough running and power loss. Any failed injector causes a misfire in the affected cylinder. A driver would notice rough running, a misfire, or poor fuel economy. The repair usually means cleaning or replacing the faulty injector. If it is ignored, the bad mixture and spray can damage the engine over time.",
+  "support": 1.0,
+  "key_claims": [
+   "A fuel injector is a spring-loaded solenoid valve that sprays fuel.",
+   "The computer controls fuel volume by rapidly switching the injector on and off; longer pulses deliver more fuel.",
+   "Most modern petrol engines spray fuel into the inlet port or manifold, while some newer engines use direct injection into the cylinder.",
+   "Dirty injectors with varnish deposits can restrict fuel and spoil the spray pattern, causing a lean condition."
+  ],
+  "sources": [
+   {
+    "url": "https://www.aa1car.com/library/fuel_injection_basics.htm",
+    "host": "aa1car.com"
+   },
+   {
+    "url": "https://www.howacarworks.com/basics/how-a-fuel-injection-system-works",
+    "host": "howacarworks.com"
+   },
+   {
+    "url": "https://www.aa1car.com/library/fuel_injection_basics.htm",
+    "host": "aa1car.com"
+   }
+  ]
+ },
+ {
+  "component_id": "throttle-body",
+  "system": "fuel-system",
+  "title": "Throttle body",
+  "status": "comprehensive",
+  "text": "The throttle body sits between the air filter and the engine intake, connecting the air intake duct to the intake manifold. It is a valve that regulates intake airflow into the engine. A butterfly plate inside opens and closes to vary airflow. The plate is actuated by a cable or an electric motor. The job it does is set how much air reaches the cylinders. The airflow it sets determines engine power and the fuel quantity injected. On modern cars with electronic throttle control, the engine computer opens the plate based on gas pedal position sensors, so there is no mechanical cable link [1]. At idle, a small electric motor or solenoid opens a bypass orifice around the plate to set idle speed; the larger the opening, the more air bypasses the plates and the faster the idle [1]. Over time, varnish and dirt deposits build up in the idle control circuit and cause rough or unstable idle [1]. Air leaks between the airflow sensor and the throttle can also cause idle problems [1]. A clogged air filter can restrict airflow and affect performance. A failed throttle body can cause rough idle, stalling, or limp mode. The ECU typically sets a check engine light and stores throttle-related fault codes. A stuck throttle plate can cause unintended acceleration or a no-start condition. A driver may notice a rough or unstable idle, decreased power, bad acceleration, or a warning light [1]. The usual repair is cleaning the throttle body with throttle body cleaner, following the product directions [1]. A badly worn or clogged unit may need replacement. A throttle body fault can also upset fuel mixture and idle control elsewhere in the fuel system, and it works with the airflow sensor, gas pedal position sensors, and the ECU [1].",
+  "support": 1.0,
+  "key_claims": [
+   "The throttle body controls how much air reaches the engine.",
+   "Electronic throttle control uses pedal position sensors and a computer to open the throttle plate.",
+   "Dirt deposits in the idle circuit can cause idle problems, often fixed by cleaning."
+  ],
+  "sources": [
+   {
+    "url": "https://www.aa1car.com/library/fuel_injection_basics.htm",
+    "host": "aa1car.com"
+   }
+  ]
+ },
+ {
+  "component_id": "intake-manifold",
+  "system": "fuel-system",
+  "title": "Intake manifold",
+  "status": "comprehensive",
+  "text": "The intake manifold sits between the throttle body and the engine's intake ports. It connects to the throttle body at one end and to each cylinder's intake port at the other. It is the set of tubes that carries air into the engine. Its job is to route air from the throttle body to the intake ports of each cylinder and to distribute the charge evenly to all cylinders. Runner length and plenum volume are tuned to balance airflow and shape the torque curve. On port fuel injection engines, the manifold holds the fuel injectors, and only air flows through it, so it stays dry [3]. The manifold also mounts sensors and valves. An intake air temperature sensor often sits in it, and an EGR passage can let exhaust back in under vacuum [2]. Common failures include leaks. A cracked manifold or failed gasket admits unmetered air and causes a lean fuel mixture. Carbon buildup or a stuck EGR valve can disturb airflow, and a coated or faulty air temperature sensor can send wrong readings [1]. Manifolds that carry coolant can leak coolant externally or internally when they fail [4]. The symptom a driver notices is a rough or unstable idle, misfires, and lean-condition diagnostic codes. Repair means finding and sealing the leak, cleaning carbon or the EGR passage, or replacing the sensor or gasket [1][2]. A failure can also damage the air temperature sensor through backfiring, and carbon and oil can coat its tip so it responds slowly [1]. It works with the throttle body, the fuel injectors, the EGR valve, and the air temperature sensor.",
+  "support": 0.57,
+  "key_claims": [
+   "The intake manifold carries air from the throttle body to the cylinders.",
+   "In multi-port fuel injection, only air flows through the manifold, so it stays dry [4].",
+   "The manifold often hosts the intake air temperature sensor [3] and EGR passages [2].",
+   "Leaks from cracks or bad gaskets let unmetered air in and upset the fuel mixture."
+  ],
+  "sources": [
+   {
+    "url": "https://www.aa1car.com/library/air_temp_sensors.htm",
+    "host": "aa1car.com"
+   },
+   {
+    "url": "https://www.aa1car.com/library/egr.htm",
+    "host": "aa1car.com"
+   },
+   {
+    "url": "https://www.aa1car.com/library/fuel_injection_basics.htm",
+    "host": "aa1car.com"
+   }
+  ]
+ },
+ {
+  "component_id": "air-filter",
+  "system": "fuel-system",
+  "title": "Air filter",
+  "status": "comprehensive",
+  "text": "The air filter sits in the fuel-system, mounted inside a box called the air cleaner above the engine's air intake, and it connects outside air to the engine's intake path [5]. It is a replaceable paper element held inside that box [5]. Its job is to remove dust, dirt, and particles from the air entering the engine [4]. Unfiltered air carries dirt and abrasive particles into the engine. Those abrasive particles accelerate wear on cylinder walls, piston rings, and valves. Clean intake air reduces engine wear. Air is pulled through the filter on its way to the engine, and the paper traps contaminants in the filter media until service while letting clean air pass [4]. Filtered air is then supplied to the engine for combustion. The element can fail in a few ways: it clogs with dirt over time, it can be damaged or torn so it no longer traps particles, or it can be fitted poorly so air bypasses it [5]. A clogged or failed filter can cause poor performance and reduced fuel economy [1][2]. The symptom a driver notices is worse fuel economy and dropping engine performance [1][2]. The repair usually involves replacing the element [5]. If clogging is ignored, engine performance drops, fuel economy worsens, and emissions rise, and the engine may eventually be damaged [4]. A mechanic would also check that the air cleaner box seals properly and that no air leaks past the element, since a missing or badly seated filter lets dirt straight into the intake. The filter works with the mass flow sensor downstream, which measures the cleaned air so the fuel system can meter the right amount of fuel.",
+  "support": 0.5,
+  "key_claims": [
+   "The air filter is a replaceable paper element inside the air cleaner box over the intake.",
+   "It prevents abrasive particles from entering the cylinders, which can cause wear, oil contamination, and emissions changes.",
+   "A clogged filter raises fuel consumption and can eventually damage the engine if ignored."
+  ],
+  "sources": [
+   {
+    "url": "https://www.howacarworks.com/bodywork/cleaning-and-checking-the-underside",
+    "host": "howacarworks.com"
+   },
+   {
+    "url": "https://www.howacarworks.com/bodywork/how-to-clean-a-car-interior",
+    "host": "howacarworks.com"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mass_flow_sensor",
+    "host": "en.wikipedia.org"
+   }
+  ]
+ },
+ {
+  "component_id": "maf-sensor",
+  "system": "fuel-system",
+  "title": "Mass airflow sensor",
+  "status": "comprehensive",
+  "text": "The mass airflow sensor sits in the tubing between the air cleaner housing and the throttle [3]. It connects the air intake path to the engine control unit. It is a sensor that measures the mass of air entering the engine. The mass airflow sensor measures the mass of air entering the engine. Its job is to measure the mass of air entering the engine and send a signal proportional to air mass flow to the engine control unit. The sensor sends a signal proportional to air mass flow to the engine control unit. Its signal is used by the engine control unit to calculate fuel delivery. The engine control unit uses that signal to calculate fuel delivery. Most late-model cars use a hot-wire type. A heated wire is cooled by air flowing past it, and the sensor reads airflow by how much current is needed to keep the wire hot [3]. Hot-wire and hot-film MAF sensors use the cooling effect of airflow on a heated element. Some designs use a thin heated membrane instead, comparing temperatures upstream and downstream of the heater to work out the airflow [4]. A failed MAF sensor causes the ECU to lose its intake air mass measurement. The ECU substitutes a default or calculated airflow value from throttle position and engine speed. A dirty sensor can also cause drivability problems and set fuel mixture codes [3]. Symptoms include rough idle, hesitation, poor acceleration, and incorrect fuel mixture. Repair involves cleaning the sensor only with an aerosol electronics or MAF sensor cleaner, never carburetor or brake cleaner, which can damage it or leave a residue [3]. If cleaning does not fix it, the sensor is replaced. A failed sensor causes the ECU to lose its intake air mass measurement, so the engine can keep running in limp-home mode on the substitute value. The MAF works with the throttle position sensor and engine speed signal, which supply the backup airflow estimate when the sensor fails. For the mass airflow sensor, the ECU substitutes a default or calculated airflow value from throttle position and engine speed. Symptoms include rough idle, hesitation, poor acceleration, and incorrect fuel mixture.",
+  "support": 1.0,
+  "key_claims": [
+   "The mass airflow sensor measures how much air enters the engine so the computer can decide how much fuel to inject.",
+   "Most late-model cars use a hot-wire type that reads airflow by how much current is needed to keep a heated wire hot.",
+   "A dirty sensor can cause drivability problems and set fuel mixture codes, and should be cleaned only with an aerosol electronics or MAF sensor cleaner."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Mass_flow_sensor",
+    "host": "en.wikipedia.org"
+   },
+   {
+    "url": "https://www.aa1car.com/library/how_fuel_injection_affects_emissions.htm",
+    "host": "aa1car.com"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mass_flow_sensor",
+    "host": "en.wikipedia.org"
+   }
+  ]
+ },
+ {
+  "component_id": "turbo",
+  "system": "fuel-system",
+  "title": "Turbocharger",
+  "status": "comprehensive",
+  "text": "The turbocharger sits in the exhaust and intake path of the engine. It connects to the exhaust manifold on the turbine side and to the intake manifold on the compressor side. It is a forced induction device that uses exhaust gas energy to compress the air going into the engine [4]. Its job is to push more air into the engine so more fuel can be burned, which increases power and torque. It works by using exhaust gas energy to spin the turbine [4]. The turbine turns a compressor on the same shaft, and the compressor forces extra air into the engine [4]. The main parts are the turbine, the compressor, and the center housing that holds the rotating assembly [4]. A mechanic would also note that the center housing carries the bearings and the oil supply, and that the seals keep oil out of the gas paths. There are several failure modes. The seals can fail, and oil can leak into the intake or exhaust [1]. On the exhaust side this often shows as blue-gray smoke, and on a diesel it can cause a runaway event [1]. Debris from a broken compressor wheel can damage the engine; debris from a broken turbine wheel can damage the exhaust system. Worn center housing bearings or a poor oil supply can also cause failure. A failed turbocharger causes a loss of boost pressure and reduced engine power. There may also be smoke or a whining noise. Repair usually means replacing the turbocharger and fixing the oil supply. If ignored, the damaged turbo can cause major engine damage. High exhaust temperatures from a failing turbo are also a known cause of car fires [1]. It works with the exhaust manifold, the intake manifold, and the oil supply system. The turbine and compressor are connected by a common shaft. A failed turbocharger causes a loss of boost pressure and reduced engine power, and oil can leak into the intake or exhaust when the turbo seals fail. Debris from a broken compressor wheel can damage the engine, while debris from a broken turbine wheel can damage the exhaust system.",
+  "support": 0.57,
+  "key_claims": [
+   "A turbocharger compresses intake air to produce more power for a given displacement.",
+   "It is powered by exhaust gas energy, not by a belt from the crankshaft.",
+   "The turbine drives a compressor on a shared shaft.",
+   "Common failures involve the center housing bearings, oil leaks, and debris or heat damage.",
+   "Turbo lag is a delay in boost, and electric assistance can reduce it."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Turbocharger",
+    "host": "en.wikipedia.org"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Turbocharger",
+    "host": "en.wikipedia.org"
+   }
+  ]
+ },
+ {
+  "component_id": "spark-plug",
+  "system": "ignition",
+  "title": "Spark plug",
+  "status": "comprehensive",
+  "text": "The spark plug sits at the top of the combustion chamber, screwed into the cylinder head of a gasoline engine. It connects to the ignition system, which feeds it high voltage from the ignition coil. It is a small electrical device that provides the spark to start the burn. Its job is to ignite the compressed air-fuel mixture in the cylinder. It does this by creating a spark across its electrode gap. The ignition coil applies high voltage to the plug, and the spark jumps the gap to light the mixture. When a plug fails, the affected cylinder stops producing power because the air-fuel mixture is not ignited. The engine then runs rough, misfires, and loses power and fuel economy. Unburned fuel in the exhaust can overheat and damage the catalytic converter. Plugs wear over time, and a spark that intermittently fails may not be obvious at first but shows up as reduced power and fuel efficiency [6]. Plugs can foul and get wet; the fix is often to wait and try starting again later, or to spray starting fluid into the throttle body and crank the engine to dry the plugs [3]. Plugs can also stick in the cylinder head and break during removal, which can be a long and difficult repair [3]. A worn plug with high resistance makes the coil work harder, and that voltage overload can burn through the coil's insulation and kill it [3]. When replacing plugs, the heat range must closely match the original, and the electrode gap must suit the engine and ignition system [1]. The plug works with the ignition coil, and dielectric grease on the coil boot helps keep moisture from causing spark flashover [1].",
+  "support": 0.86,
+  "key_claims": [
+   "A spark plug provides the spark that ignites the compressed air-fuel mixture in a gasoline engine.",
+   "The plug fires slightly before top dead centre so combustion can build up in time.",
+   "A failing spark can reduce power and fuel efficiency without being directly noticeable.",
+   "Plugs can stick and break during removal, making repair difficult.",
+   "Replacement plugs must have a closely matching heat range and a suitable electrode gap."
+  ],
+  "sources": [
+   {
+    "url": "https://www.aa1car.com/library/ignition_coils.htm",
+    "host": "aa1car.com"
+   },
+   {
+    "url": "https://www.aa1car.com/library/ignition_coils.htm",
+    "host": "aa1car.com"
+   }
+  ]
+ },
+ {
+  "component_id": "ignition-coil",
+  "system": "ignition",
+  "title": "Ignition coil",
+  "status": "comprehensive",
+  "text": "The ignition coil sits in the ignition system, mounted on or near the engine. In modern coil-on-plug designs it sits directly on top of the spark plug, and it connects to the battery's low-voltage supply and to the spark plug [6]. It is a step-up transformer with primary and secondary windings on an iron core [4]. Its job is to step up the 12V battery voltage to the high voltage needed for the spark plug [6]. Inside, a few hundred primary turns and thousands of secondary turns give a ratio of roughly 80 to one [4]. When the ignition module interrupts the primary current, the magnetic field collapses and induces a high voltage in the secondary winding [4]. That high voltage is delivered to the spark plug to create the ignition spark [4]. Coils are rugged but can fail. Heat and vibration damage the windings and insulation [1]. The leading cause is voltage overload from worn spark plugs or bad plug wires, which can burn through the internal insulation [1]. A failed coil produces no spark for its cylinder, so that cylinder misfires or does not fire [3]. The driver notices the engine running rough, often under load, and the Check Engine Light may come on [1][3]. Unburned fuel can overheat and damage the catalytic converter. Repair usually means replacing the faulty coil, and the connectors should be cleaned and checked for corrosion or looseness [2]. Unburned fuel can overheat and damage the catalytic converter.",
+  "support": 1.0,
+  "key_claims": [
+   "An ignition coil transforms low battery voltage into the high voltage needed for the spark plug.",
+   "It has primary and secondary windings around an iron core, with a ratio of about 80 to one.",
+   "Interrupting the primary current induces high voltage in the secondary winding.",
+   "Modern engines often use one coil per cylinder (coil-on-plug).",
+   "Heat, vibration, and voltage overload from bad plugs or wires are common causes of coil failure.",
+   "A failing coil can cause misfires under load or prevent the engine from starting."
+  ],
+  "sources": [
+   {
+    "url": "https://www.aa1car.com/library/ignition_coils.htm",
+    "host": "aa1car.com"
+   },
+   {
+    "url": "https://www.aa1car.com/library/ignition_coils.htm",
+    "host": "aa1car.com"
+   },
+   {
+    "url": "https://www.aa1car.com/library/ignition_coils.htm",
+    "host": "aa1car.com"
+   }
+  ]
+ },
+ {
+  "component_id": "distributor",
+  "system": "ignition",
+  "title": "Distributor",
+  "status": "comprehensive",
+  "text": "The distributor sits at the top of the engine, driven by the camshaft or oil pump shaft, and connects the ignition coil to the spark plugs [3][4]. It is a metal bowl containing a central shaft, contact-breaker points or an electronic pickup, a rotor arm, and a timing device, all under a plastic cap [4][5]. Its job is to send high-voltage current from the coil to each spark plug in the correct firing order [3][6]. It also contains the switching mechanism that triggers the ignition coil to fire. Inside, the coil's high-tension lead feeds a central electrode, and the spinning rotor arm passes current to each segment in the cap, one per cylinder [5]. The rotor rotates in sync with the engine and routes high voltage to each spark plug terminal in firing order. Contact points or an electronic pickup signal the ignition coil to fire. Centrifugal and vacuum advance mechanisms adjust spark timing for engine speed and load. Centrifugal weights in the baseplate move outward as engine speed rises and advance the spark, while a vacuum chamber linked to the inlet manifold advances or retards it as engine load changes [2][3]. It fails in three main ways: oil leaks and wear in older units, which are generally reliable but need overhauling after long service [1]; a failed vacuum or centrifugal advance; and worn contact-breaker points. A failed distributor stops delivering spark to the spark plugs at the correct time. Symptoms include misfiring, rough running, stalling, and a no-start condition. The repair usually involves overhauling or replacing the unit. Because it is mechanically driven by the camshaft or oil pump shaft, its failure can affect those components. It works with the ignition coil, which supplies the high voltage it distributes. The distributor’s centrifugal and vacuum advance mechanisms adjust spark timing for engine speed and load, and a failed distributor stops delivering spark to the spark plugs at the correct time. Symptoms include misfiring, rough running, stalling, and a no-start condition. Because the distributor is mechanically driven by the camshaft or oil pump shaft, its failure can affect those components.",
+  "support": 0.83,
+  "key_claims": [
+   "The distributor sends high-voltage current to each spark plug in the correct order and sets spark timing.",
+   "The rotor arm spins inside the cap and passes current from the central electrode to each cylinder's segment.",
+   "Centrifugal weights and a vacuum mechanism adjust ignition timing for engine speed and load.",
+   "Common problems include oil leaks and wear in older distributors, plus faulty advance mechanisms or worn points."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Master_cylinder",
+    "host": "en.wikipedia.org"
+   },
+   {
+    "url": "https://www.howacarworks.com/basics/the-engine-how-it-drives-its-ancillary-parts",
+    "host": "howacarworks.com"
+   },
+   {
+    "url": "https://www.howacarworks.com/basics/how-engine-timing-works",
+    "host": "howacarworks.com"
+   }
+  ]
+ },
+ {
+  "component_id": "ecu",
+  "system": "ignition",
+  "title": "Engine control unit",
+  "status": "comprehensive",
+  "text": "The engine control unit sits in the engine bay or under the dashboard. It is wired to the engine sensors and to the ignition and fuel injection systems. It connects to sensors for airflow, throttle position, oxygen content, and crankshaft position [3]. The ECU is the computer that runs the engine. It is a single device that controls several engine functions, including the ignition system and the fuel injection [1]. Its job is to decide when to fire the spark plugs and how much fuel to inject, based on the sensor readings it receives [1]. The ECU reads sensor inputs including airflow, throttle position, oxygen, and crankshaft position. It commands fuel injection quantity and ignition timing based on its calculations. Closed-loop fuel control uses oxygen sensor feedback to hold the air-fuel ratio near stoichiometric. On older cars, ignition and fuel injection were separate systems. The engine control unit now handles both together [1]. It can also richen the mixture for a cold start and cut that extra fuel once the engine warms up [1]. Things that go wrong include failed sensors feeding bad data, damaged wiring, and water or heat damage to the unit itself. A failed ECU commonly causes a no-start or stall condition. The check engine light is typically turned on by the ECU when it detects an engine or emissions fault, not when the ECU itself fails. Diagnosis involves scanning fault codes and checking ECU power, ground, and communication circuits. The symptom a driver notices is misfires, rough running, poor fuel economy, or an engine that will not start. Repair usually means fixing the faulty sensor or wiring first, then replacing the unit if it is damaged. A failed ECU can also leave the ignition and fuel systems without commands, so the engine may crank but never fire. The crankshaft position sensor is a key related part, since the ECU uses its signal to set ignition and injection timing [3]. The ECU adjusts engine operation to meet emissions and performance targets. A failed ECU commonly causes a no-start or stall condition, and the check engine light is typically turned on by the ECU when it detects an engine or emissions fault, not when the ECU itself fails. Diagnosis involves scanning fault codes and checking ECU power, ground, and communication circuits.",
+  "support": 0.62,
+  "key_claims": [
+   "The engine control unit is a single device that controls engine functions including ignition and fuel injection.",
+   "Most modern units use digital electronics, while the earliest ones were mechanical-hydraulic.",
+   "A faulty unit can cause misfires, rough running, poor fuel economy, or a no-start condition."
+  ],
+  "sources": [
+   {
+    "url": "https://www.howacarworks.com/basics/how-a-fuel-injection-system-works",
+    "host": "howacarworks.com"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Crankshaft_position_sensor",
+    "host": "en.wikipedia.org"
+   }
+  ]
+ },
+ {
+  "component_id": "radiator",
+  "system": "cooling",
+  "title": "Radiator",
+  "status": "comprehensive",
+  "text": "The radiator sits at the front of the engine bay, linked to the engine by rubber hoses, with a top and bottom tank joined by a core of many fine tubes [3]. It is the part of the cooling system that gets rid of engine heat [1]. Its job is to transfer heat from the engine coolant to the outside air. Coolant circulates from the engine through the radiator and back. The water pump circulates the coolant, and the thermostat regulates its flow. Inside the radiator, coolant flows through the tubes, and heat is released through the attached fins. The fins give a large surface area so heat escapes quickly into cooler air passing through [3]. The radiator needs a constant flow of air; when the car is stationary, a fan provides it [2]. Some cars use a viscous coupling, a fluid clutch with a temperature-sensitive valve that uncouples the fan until the coolant reaches a set point; others use an electric fan switched by a temperature sensor [4]. A failed radiator commonly leaks coolant or cannot dissipate heat. Loss of cooling causes the engine to overheat. Overheating can cause head gasket failure and engine damage. Sediment can build up inside the system and block the tubes, reducing cooling [4]. Hoses can leak or split with age, and a stuck thermostat can keep the engine from reaching the right temperature [6]. The driver would notice the engine running too hot or overheating. Repair usually means flushing the system, replacing hoses or the thermostat, or fitting a new radiator. A failed fan, relay or control circuit can also let the engine overheat, and a thermostat stuck open can stop the engine getting hot enough to switch the fan on [1]. The radiator helps keep the engine at its correct operating temperature.",
+  "support": 1.0,
+  "key_claims": [
+   "The radiator removes engine heat by passing hot coolant through a core of fine tubes and fins with a large surface area.",
+   "A fan provides airflow through the radiator when the car is stationary.",
+   "Sediment buildup in the cooling system can block radiator tubes and reduce cooling."
+  ],
+  "sources": [
+   {
+    "url": "https://www.aa1car.com/library/electric_cooling_fan.htm",
+    "host": "aa1car.com"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Tire",
+    "host": "en.wikipedia.org"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Radiator",
+    "host": "en.wikipedia.org"
+   }
+  ]
+ },
+ {
+  "component_id": "thermostat",
+  "system": "cooling",
+  "title": "Thermostat",
+  "status": "comprehensive",
+  "text": "The thermostat sits in the cooling system near the water pump, where it connects the engine to the radiator. It is a small valve that controls coolant flow between the engine and the radiator. Its job is to keep the engine at its best operating temperature. When the engine is cold, the thermostat stays closed and blocks coolant flow to the radiator, so the engine warms up quickly. Inside the thermostat is a wax pellet. At its rated temperature the wax melts and expands, pushing the valve open. Opening the valve lets coolant circulate through the radiator, which controls temperature. The thermostat keeps adjusting through its range as load, speed, and outside temperature change [1][3]. A small bypass hole lets a little coolant flow even when the valve is closed, helping it sense warmth and letting trapped air escape [5]. There are two main failure modes. A stuck-open thermostat prevents the engine from reaching normal operating temperature. A stuck-closed thermostat stops coolant circulation through the radiator and causes overheating, and that overheating can damage the engine. Air pockets trapped in the thermostat can also make it stay closed and cause further overheating [3]. A driver may notice the temperature gauge climbing, poor heater performance, or the engine running cold. The repair involves replacing the thermostat, which is designed to be easy to replace [5].",
+  "support": 0.75,
+  "key_claims": [
+   "The thermostat is a valve that controls coolant flow to the radiator and is closed when the engine is cold so it warms up quickly.",
+   "A wax-filled chamber expands as the engine warms and pushes the valve open.",
+   "A stuck-closed thermostat causes overheating, while a stuck-open one makes the engine run too cold."
+  ],
+  "sources": [
+   {
+    "url": "https://www.aa1car.com/library/electric_cooling_fan.htm",
+    "host": "aa1car.com"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Water_pump",
+    "host": "en.wikipedia.org"
+   }
+  ]
+ },
+ {
+  "component_id": "oil-pump",
+  "system": "cooling",
+  "title": "Oil pump",
+  "status": "comprehensive",
+  "text": "The oil pump sits at the bottom of the engine, usually in or near the sump, and it connects the sump to the engine's oil galleries. It is driven directly by the crankshaft or camshaft [1][4]. It is a mechanical pump. Its job is to move oil from the sump to the engine, drawing oil from the sump and pressurizing it, then delivering it under pressure to lubricate moving parts. Common pump types are gear, rotor, and vane pumps [1]. In a gear pump, two meshing gears create pressure as the gap between them shrinks [1]. A rotor pump uses inner and outer multi-lobed rotors turning on different axes, and oil is pressurized as it passes through the decreasing gap [1]. A spring-loaded pressure relief valve limits maximum oil pressure so the system does not over-pressurize. Before the oil reaches the engine, it passes through a filter attached to the pump that removes sludge and abrasive particles from engine wear [1]. Oil pump failure causes a loss of engine oil pressure. Insufficient lubrication leads to metal-to-metal contact and rapid wear. Continued running can result in spun bearings or a seized engine [2]. A spun bearing is likely when bearings were starved of oil, possibly from a failed or worn pump, a blocked pickup screen, or a low oil level [2]. A driver would notice a warning light or gauge reading low oil pressure. The repair usually means replacing the pump, which may be mounted internally or externally [1]. If ignored, the engine can be destroyed. The pump works with the oil filter and pickup screen, and splash lubrication from the crankshaft journals also reaches the cylinder walls [1].",
+  "support": 1.0,
+  "key_claims": [
+   "The oil pump is driven directly by the crankshaft or camshaft.",
+   "Gear-type and rotor-type pumps create pressure as the gap between moving parts decreases.",
+   "A relief valve dumps excess pressure above a preset limit.",
+   "Low oil pressure or low oil level causes rapid wear and eventual seizure."
+  ],
+  "sources": [
+   {
+    "url": "https://www.howacarworks.com/basics/the-engine-how-it-drives-its-ancillary-parts",
+    "host": "howacarworks.com"
+   },
+   {
+    "url": "https://www.aa1car.com/library/engine2t.htm",
+    "host": "aa1car.com"
+   },
+   {
+    "url": "https://www.howacarworks.com/basics/the-engine-how-it-drives-its-ancillary-parts",
+    "host": "howacarworks.com"
+   }
+  ]
+ },
+ {
+  "component_id": "oil-filter",
+  "system": "cooling",
+  "title": "Oil filter",
+  "status": "comprehensive",
+  "text": "The oil filter sits on the engine, mounted where the oil pump sends oil on its way to the moving parts. It connects to the pump outlet and to the engine's oil galleries. It is a canister or cartridge holding a filtering material, usually pleated paper, plus a rubber sealing ring at its mounting face [1]. Its job is to trap solid contaminants from the engine oil and protect engine components from abrasive wear. It keeps the oil clean between oil changes. Oil is pushed through the filter medium, which captures particles while clean oil passes on to the bearings and other parts [4]. A failed filter can bypass unfiltered oil through its relief valve. Contaminated oil circulating through the engine accelerates wear on bearings and moving parts [2]. External leakage can cause oil pressure loss and severe engine damage, but a filter bypass valve opens to maintain oil flow when the filter is clogged. A clogged filter restricts flow, and the rubber seal can harden or split and weep [1]. The driver may notice a warning light, poor engine running, or oil spots under the car [1]. The repair is to renew the filter, normally at each oil change rather than cleaning it [1]. If it is ignored, unfiltered oil recirculates and the engine wears faster [1]. The oil filter has a bypass valve that opens when the filter is clogged or the oil is too thick to maintain oil flow.",
+  "support": 0.5,
+  "key_claims": [
+   "The oil filter removes contaminants from engine oil before it reaches moving parts [3].",
+   "Modern engine oil filters are usually full-flow, so all the oil passes through them [3].",
+   "The filter's rubber ring is a static seal that can harden or split with age and leak [2]."
+  ],
+  "sources": [
+   {
+    "url": "https://www.aa1car.com/library/engine_failure_gm_62.htm",
+    "host": "aa1car.com"
+   },
+   {
+    "url": "https://www.aa1car.com/library/engine2t.htm",
+    "host": "aa1car.com"
+   },
+   {
+    "url": "https://www.aa1car.com/library/kia_seltos_soul_engine_recall.htm",
+    "host": "aa1car.com"
+   }
+  ]
+ },
+ {
+  "component_id": "exhaust-manifold",
+  "system": "exhaust",
+  "title": "Exhaust manifold",
+  "status": "comprehensive",
+  "text": "The exhaust manifold sits on the side of the engine and bolts to the cylinder head. It connects the engine to the rest of the exhaust system. It is a cast or tubular part with one runner per cylinder, and it must seal against exhaust leaks. Its job is to collect exhaust gases from all engine cylinders and gather them into one outlet. It channels the collected gases into a single outlet pipe. The tubes are carefully sized and shaped so each pulse of exhaust helps pull the next one along, which improves how easily the engine breathes [3]. Tubes that are too large slow the gas down, and tubes that are too small restrict flow [3]. On a BMW straight-six, it also holds the oxygen sensors that monitor the exhaust, with separate sensors for the first three and last three cylinders [5]. Common problems include cracks and leaks, often from heat cycling, and broken or corroded fixings where the manifold meets the rest of the system [2]. A failed exhaust manifold leaks exhaust gases, producing a ticking or tapping noise. The leak can reduce engine performance and fuel economy and set diagnostic trouble codes. Hot exhaust gases escaping into the engine bay can damage nearby components. A leaking manifold can also upset the oxygen sensor readings, which affects fuel mixture and emissions [5]. Repair usually means replacing the manifold or its gasket and renewing the fixings, tightening them evenly until the flanges touch the gasket without crushing it [2]. The exhaust manifold has one runner per cylinder and bolts to the cylinder head, where it must seal against exhaust leaks. It must withstand high exhaust temperatures.",
+  "support": 0.67,
+  "key_claims": [
+   "The exhaust manifold collects burnt gases from the cylinders and sends them into the exhaust system.",
+   "On a BMW straight-six, separate oxygen sensors may serve the first three and last three cylinders.",
+   "Tuned tube lengths use exhaust pulses to help scavenge gases, and wrong tube sizes hurt flow.",
+   "Cracks, leaks and corroded fixings are common problems.",
+   "A leaking manifold can upset oxygen sensor readings and affect fuel mixture and emissions."
+  ],
+  "sources": [
+   {
+    "url": "https://www.howacarworks.com/bodywork/how-to-replace-an-exhaust",
+    "host": "howacarworks.com"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Exhaust_system",
+    "host": "en.wikipedia.org"
+   }
+  ]
+ },
+ {
+  "component_id": "catalytic-converter",
+  "system": "exhaust",
+  "title": "Catalytic converter",
+  "status": "comprehensive",
+  "text": "The catalytic converter sits in the exhaust system, bolted into the exhaust pipe between the engine and the muffler, and exhaust gas flows through it on its way out [2]. It is a metal canister with a ceramic honeycomb substrate inside, coated with the precious metals platinum, palladium, and rhodium [1][4]. The catalyst uses platinum, palladium, and rhodium on a honeycomb substrate [1][4]. Its job is to convert carbon monoxide, hydrocarbons, and nitrogen oxides into less harmful gases [2]. It uses a catalyst material to promote chemical reactions in the exhaust stream [1][2]. Carbon monoxide and hydrocarbons are oxidized into carbon dioxide and water, while nitrogen oxides are reduced into nitrogen and oxygen [1][2]. Rhodium acts as the reduction catalyst, palladium as the oxidation catalyst, and platinum does both jobs [1]. The honeycomb gives the catalyst a huge surface area, and the stainless steel shell handles the high heat [4]. It only works well once it reaches its light-off temperature [2]. A failed converter no longer converts CO, HC, and NOx, so tailpipe emissions increase [2]. A catalyst efficiency diagnostic trouble code commonly sets and turns on the check-engine light [3]. A broken substrate can cause rattling and exhaust restriction that reduces power [2]. A clogged converter causes back pressure and can hurt high-rev power [2]. The symptom a driver notices is sluggish power, especially at high revs, along with worse fuel economy. The repair usually means replacing the converter, but the underlying cause must be found and fixed first, or the new unit will fail again [3]. A fouled converter may not raise back pressure until carbon builds up in the honeycomb [3]. A failed converter can be recycled to recover the platinum, palladium, and rhodium [1]. It works with the muffler and the rest of the exhaust system to carry gas out [2]. A catalytic converter oxidizes carbon monoxide and hydrocarbons into carbon dioxide and water. It reduces nitrogen oxides into nitrogen and oxygen.",
+  "support": 1.0,
+  "key_claims": [
+   "The catalytic converter reduces hydrocarbons, carbon monoxide, and nitrogen oxides into water and carbon dioxide.",
+   "It uses a ceramic honeycomb or pellet structure coated with precious metals to expose exhaust to the catalyst.",
+   "It needs a light-off temperature of about 400 to 600 degrees F to work properly.",
+   "Clogging or undersizing causes back pressure and can reduce high-rev power.",
+   "Leaded gasoline damages the catalyst, and precious metals make converters a theft target."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Catalytic_converter",
+    "host": "en.wikipedia.org"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Exhaust_system",
+    "host": "en.wikipedia.org"
+   },
+   {
+    "url": "https://www.aa1car.com/library/converter.htm",
+    "host": "aa1car.com"
+   }
+  ]
+ },
+ {
+  "component_id": "muffler",
+  "system": "exhaust",
+  "title": "Muffler",
+  "status": "comprehensive",
+  "text": "The muffler sits near the back of the exhaust system, connected to the exhaust pipe before the tailpipe [5]. It is the large metal can you see under the rear of the car [5]. Its job is to reduce engine exhaust noise while keeping back pressure low, since too much back pressure can cost engine power [1][3]. The exhaust system/tailpipe routes exhaust gases away from the vehicle; the muffler reduces exhaust noise. Inside, chambers and perforated tubes direct the exhaust flow and attenuate sound [1][3]. The muffler reduces exhaust noise by dissipating and canceling pressure waves [1][4]. It uses chambers, baffles, and perforated tubes to cancel and absorb sound [1][3]. Sound-absorbing material inside the muffler, such as fiberglass insulation, helps dampen high-frequency noise, and resonating chambers are tuned to cancel opposite sound waves [4]. Mufflers fail in a few common ways. They rust out over time, and they develop cracks or holes [1]. Internal baffles can also break loose, causing rattling or buzzing noises. A driver would notice a chuffing sound that gets gradually louder as the hole gets bigger [1]. Leaks must be fixed quickly because exhaust fumes can be lethal and can seep into the car, causing drowsiness and perhaps an accident, and it is illegal to drive with a defective exhaust [1]. Most factory mufflers are welded to the pipes, so replacing one usually means cutting the old pipes apart [5]. If you fit a different muffler, avoid changing pipe diameter by more than about a quarter inch at the inlet or outlet [2]. A blocked or restricted muffler can reduce engine power and raise backpressure.",
+  "support": 0.88,
+  "key_claims": [
+   "The muffler quiets exhaust noise by letting gas expand through chambers connected by holes.",
+   "A muffler must keep back pressure low, since too much back pressure can cause loss of engine power.",
+   "Mufflers commonly rust out or leak, and exhaust leaks are dangerous and illegal.",
+   "When fitting a different muffler, pipe diameter should not change by more than about a quarter inch at the inlet or outlet."
+  ],
+  "sources": [
+   {
+    "url": "https://archive.org/download/tm-9-8000-principles-of-automotive-vehicles-1985/TM9-8000_Principles_of_automotive_vehicles_1985_djvu.txt",
+    "host": "archive.org"
+   },
+   {
+    "url": "https://www.aa1car.com/library/performance_mufflers.htm",
+    "host": "aa1car.com"
+   },
+   {
+    "url": "https://www.howacarworks.com/bodywork/how-to-replace-an-exhaust",
+    "host": "howacarworks.com"
+   }
+  ]
+ },
+ {
+  "component_id": "o2-sensor",
+  "system": "exhaust",
+  "title": "Oxygen sensor",
+  "status": "comprehensive",
+  "text": "The oxygen sensor sits in the exhaust manifold and connects to the engine control unit through its wiring [3]. It is an electronic component that measures how much oxygen is left in the exhaust gas after combustion [2]. In cars it is often called a lambda sensor, because lambda refers to the air–fuel ratio [2]. Its job is to watch unburned oxygen as an indicator of whether the engine is running rich or lean [1]. The engine computer uses that feedback to constantly fine-tune the fuel mixture for good economy and low emissions [1]. The sensor generates a voltage by comparing the oxygen in the exhaust gas to the oxygen in ambient air [4]. It sends that voltage signal to the engine control unit [3]. The ECU uses the signal to adjust fuel delivery and the air-fuel mixture [3]. A switching oxygen sensor output toggles between about 0.1 V and 0.9 V. Things that go wrong include a slow or dead sensor, which can hurt fuel economy and emissions [2]. An oxygen sensor fails when soot builds up on the ceramic element or the catalyst depletes, which slows its response or kills it entirely [2]. A driver would notice poor fuel economy, higher emissions, and possibly hesitation, stalling, or rough idling [1]. The repair usually involves replacing the faulty sensor. A failed sensor can also damage the catalytic converter, because a rich mixture loads it with carbon monoxide and hydrocarbons [2]. It works with the catalytic converter and the fuel injection system to keep emissions low [2][3]. For the oxygen sensor, fuel control reverts to open-loop operation using default values.",
+  "support": 1.0,
+  "key_claims": [
+   "An oxygen sensor measures the concentration of oxygen in exhaust gas.",
+   "The engine computer uses the oxygen sensor signal to fine-tune the air/fuel mixture.",
+   "Some BMW straight six engines may use separate oxygen sensors for different cylinder groups.",
+   "A faulty oxygen sensor can hurt fuel economy and emissions."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Oxygen_sensor",
+    "host": "en.wikipedia.org"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Oxygen_sensor",
+    "host": "en.wikipedia.org"
+   },
+   {
+    "url": "https://www.aa1car.com/library/fuel_injection_basics.htm",
+    "host": "aa1car.com"
+   }
+  ]
+ },
+ {
+  "component_id": "egr",
+  "system": "exhaust",
+  "title": "Exhaust gas recirculation",
+  "status": "comprehensive",
+  "text": "The EGR system sits between the exhaust and intake manifolds, connecting the exhaust side to the intake side through a small passage. It is a valve or passage that controls exhaust flow back into the intake. Its job is to lower peak combustion temperature, which reduces NOx formation and cuts nitrogen oxide (NOx) emissions [4]. It works by creating a small calibrated passage between the intake and exhaust manifolds; intake vacuum pulls the exhaust back in [3]. The amount must be closely controlled, or it acts like a huge vacuum leak and hurts idle quality and driveability [3]. The valve stays closed at idle and opens once the engine is warm and under load [3]. Older systems use a vacuum-regulated valve; newer ones tend to use an electronic valve [3]. Some late-model engines with variable valve timing have no EGR valve at all, because valve timing can retain exhaust in the cylinders to do the same job, and it reacts faster and avoids carbon buildup and sticking [1]. EGR failure can cause rough idle, misfires, and engine knock. A stuck-open EGR valve can cause poor running or stalling. A stuck-closed EGR valve raises combustion temperatures and NOx emissions. The driver may notice knocking under load, a rough idle, stalling, hard starting, and higher emissions. Repair usually means identifying the valve type and its vacuum controls, then testing the system, often guided by trouble codes on computer-controlled engines [2]. A mechanic checks the valve or service manual, notes whether the plumbing uses a ported vacuum switch or a solenoid, and follows the vacuum routing [2]. A failed EGR can also raise combustion temperatures enough to damage other parts, and it works with the intake and exhaust manifolds and, on VVT engines, the valvetrain [1]. In exhaust gas recirculation, lower combustion temperature reduces NOx formation.",
+  "support": 1.0,
+  "key_claims": [
+   "EGR recirculates a small portion of exhaust gas back into the intake to reduce NOx emissions.",
+   "Recirculated exhaust dilutes the air/fuel mixture and lowers combustion temperatures to limit NOx formation.",
+   "A leaking or inoperative EGR system can cause knocking, rough idle, stalling, hard starting, and higher emissions."
+  ],
+  "sources": [
+   {
+    "url": "https://www.aa1car.com/library/egr.htm",
+    "host": "aa1car.com"
+   },
+   {
+    "url": "https://www.aa1car.com/library/egr.htm",
+    "host": "aa1car.com"
+   },
+   {
+    "url": "https://www.aa1car.com/library/egr.htm",
+    "host": "aa1car.com"
+   }
+  ]
+ },
+ {
+  "component_id": "clutch",
+  "system": "transmission",
+  "title": "Clutch",
+  "status": "comprehensive",
+  "text": "The clutch sits between the engine and the gearbox, connecting and disconnecting engine power to the transmission [1][4]. It is a friction coupling: a driven plate with friction linings on both faces is clamped between the flywheel and a pressure plate [2]. A diaphragm spring in the pressure plate presses the plate against the flywheel, so torque passes through by friction between the disc and the flywheel [2][4]. Its job is to let the driver change gears and pull away from a stop [4]. Pressing the pedal pushes a release bearing against the centre of the diaphragm spring, which releases the clamping force so the disc slips and power is interrupted [2]. Releasing the pedal withdraws the bearing and the spring re-clamps the disc, resuming power flow [2]. Most cars use a cable or hydraulic linkage to do this [4]. A worn or failed clutch slips and cannot transmit full engine torque. Symptoms include shuddering, a burning smell, and a high engagement point. A severely failed clutch can prevent the vehicle from moving or shifting properly. A driver would notice difficult gear engagement [1]. A clutch that fails to disengage fully is often traced to the hydraulic master or slave cylinder [3][5], and worn seals in those cylinders should be renewed whenever they are dismantled [1][6]. Repair involves removing the gearbox to reach the clutch, renewing the worn parts, and checking the linkage adjustment and free play [1]. Too little free play in the cable or linkage stops the pressure plate exerting full pressure on the friction plate, causing slip [1]. The clutch allows the engine to run while the vehicle is stationary.",
+  "support": 1.0,
+  "key_claims": [
+   "The clutch is the first stage in the transmission of a car with a manual gearbox.",
+   "A diaphragm spring clamps the driven plate to the flywheel to transmit power.",
+   "A clutch that fails to disengage fully may have a problem with the clutch master cylinder."
+  ],
+  "sources": [
+   {
+    "url": "https://www.howacarworks.com/transmission/adjusting-the-clutch",
+    "host": "howacarworks.com"
+   },
+   {
+    "url": "https://www.tomorrowstechnician.com/how-do-different-transfer-cases-work/",
+    "host": "tomorrowstechnician.com"
+   },
+   {
+    "url": "https://www.globaldifferentialsupply.com/dana-spicer-axsm-0020-service-manual.pdf",
+    "host": "globaldifferentialsupply.com"
+   }
+  ]
+ },
+ {
+  "component_id": "torque-converter",
+  "system": "transmission",
+  "title": "Torque converter",
+  "status": "comprehensive",
+  "text": "The torque converter sits between the engine and the gearbox in cars with automatic transmission [3]. It connects the engine flywheel to the gearbox input shaft [3]. It is a donut-shaped fluid coupling that works like a clutch, but it passes drive using oil pressure instead of friction [3]. It does three jobs at once: it lets the engine idle while the car is in gear, it multiplies engine torque, and it passes drive to the gearbox [3]. Inside are three main parts: the impeller, bolted to the flywheel; the turbine, connected to the gearbox input shaft; and the reactor (or stator) between them, which has a one-way clutch called a freewheel [3]. As engine speed rises, the impeller slings oil outward and this flow turns the turbine [3]. At low speeds the reactor redirects the oil back to the impeller, which multiplies torque [3]. Once everything turns at the same speed, the converter acts like a simple fluid coupling [3]. A worn stator one-way clutch is a common torque converter failure mode [4]. If that clutch jams, the converter cannot circulate fluid properly, which can cause a lack of power at highway speeds and engine overheating during cruise [4]. A failed lock-up clutch prevents proper engine-transmission coupling at cruise. A failed torque converter can cause slipping or shuddering during acceleration. A driver may notice jerking at low speed if the lock-up clutch engages too soon or does not release in time, or poor fuel economy if it never locks up [5]. Repair usually means replacing or rebuilding the converter rather than fixing it in place. A mechanic would also check the needle bearings inside the converter, which separate the stator from the impeller, the stator from the turbine, and the turbine from the converter housing; worn needle bearings can make noise in gear that goes away in neutral [4]. In extreme cases, prolonged heavy loading or very high RPM can distort the housing, called ballooning, and it may rupture and throw hot oil and metal fragments [1]. The converter works with the flywheel, the gearbox input shaft, and the lock-up clutch. The stator redirects fluid to multiply torque at low speed and freewheels at coupling speed. A lock-up clutch mechanically connects the impeller and turbine to reduce slip.",
+  "support": 0.75,
+  "key_claims": [
+   "The torque converter sits between the engine and gearbox and uses oil pressure rather than friction to pass drive.",
+   "Its three main parts are the impeller, turbine and reactor (stator).",
+   "The reactor multiplies torque at low speed by redirecting oil flow, and the unit behaves like a fluid coupling at higher speed."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Torque_converter",
+    "host": "en.wikipedia.org"
+   },
+   {
+    "url": "https://www.howacarworks.com/basics/how-automatic-gearboxes-work",
+    "host": "howacarworks.com"
+   },
+   {
+    "url": "https://www.aa1car.com/library/torque_converters.htm",
+    "host": "aa1car.com"
+   }
+  ]
+ },
+ {
+  "component_id": "gearbox",
+  "system": "transmission",
+  "title": "Gearbox",
+  "status": "comprehensive",
+  "text": "The gearbox sits after the clutch in the transmission system, usually bolted to the rear of the engine, and connects the engine to the drive wheels [5]. It is a set of gears that provides multiple gear ratios between the engine and the wheels [5]. Its job is to change gear ratios so the engine can deliver suitable torque at low speed and suitable speed at high speed [5]. In a manual car, the gearbox uses a clutch and a driver-operated shift mechanism to select gears [4]. Automatic gearboxes use planetary gearsets and hydraulically controlled clutches to shift ratios [4]. A failed gearbox usually causes loss of drive or an inability to select gears. Gearbox failure often produces abnormal noise, vibration, or grinding. Internal failures can cause fluid leaks, overheating, or limp mode. A driver would notice the engine revving without the car speeding up, or difficulty selecting or changing gears [2][4]. If ignored, a slipping clutch gets worse and the car can lose drive altogether [2][4]. The repair usually means renewing the clutch or fixing leaking hydraulic parts such as master or slave cylinder seals, which need bleeding or renewal [2][4]. A mechanic would also check for play and abnormal dust around joints, since worn joints can mimic gearbox symptoms [1]. Gear teeth themselves can fail by wear, scuffing, pitting, or tooth fracture, often from friction, contact stress, bending fatigue, or lack of lubrication [3][4]. A failure can damage the clutch and hydraulic cylinders, and it works with the propshaft and speedometer cable [1][2]. The gearbox provides neutral and reverse gears.",
+  "support": 0.83,
+  "key_claims": [
+   "The gearbox is the second stage in the transmission system, after the clutch, and is usually bolted to the rear of the engine.",
+   "The gearbox provides a selection of gears for different driving conditions, and lower gears make the road wheels turn more slowly relative to engine speed.",
+   "In manual cars the clutch transmits engine power to the gearbox and allows drive to be interrupted while a gear is selected.",
+   "Automatic cars use a torque converter, a fluid coupling that acts like a clutch but drives by hydraulic pressure.",
+   "Common problems include a worn clutch and hydraulic clutch faults such as leaking seals that need bleeding or renewal."
+  ],
+  "sources": [
+   {
+    "url": "https://www.howacarworks.com/transmission/how-to-check-u-joints",
+    "host": "howacarworks.com"
+   },
+   {
+    "url": "https://www.aa1car.com/library/transmission_ford_ax4s.htm",
+    "host": "aa1car.com"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Gear",
+    "host": "en.wikipedia.org"
+   }
+  ]
+ },
+ {
+  "component_id": "cvt",
+  "system": "transmission",
+  "title": "Continuously variable transmission",
+  "status": "comprehensive",
+  "text": "The continuously variable transmission, or CVT, sits in the driveline between the engine and the driven wheels. It transmits engine torque to the driven wheels. A CVT is a type of gearbox that provides a continuous, stepless range of gear ratios instead of fixed gears. Its job is to keep the engine in an efficient range by constantly adjusting the ratio as the vehicle moves. A CVT uses two variable-diameter pulleys connected by a belt or chain. Changing pulley effective diameter changes the ratio continuously without fixed steps. Hydraulic pressure moves the pulley sheaves to vary the ratio. Some designs use conical rollers, with a belt or wheel moved along the cone to change the ratio [3]. Some CVTs can act as an infinitely variable transmission, offering an endless range of low ratios, including moving forward extremely slowly [1]. Belt or chain slip and pulley wear are common CVT failure modes. Sliding plates wear over years of use, so they are made longer than needed, and constant lubrication is required, with the housing usually partly filled with oil [5]. A failed CVT usually causes slipping, shuddering, or loss of drive. CVT failures often trigger limp mode or a warning light before complete failure. A driver would notice a steady engine tone rather than gear shifts, and may feel slipping, shuddering, or a loss of power as wear sets in. Repair usually means refurbishing or replacing the chain or belt and the worn plates, and ignoring it can lead to a full transmission failure. A CVT works with the engine control unit, which manages ratio changes and hydraulic pressure.",
+  "support": 0.67,
+  "key_claims": [
+   "A CVT changes drive ratio smoothly rather than through fixed gears.",
+   "Many CVTs vary ratio by moving a belt or chain along conical rollers or adjustable pulleys.",
+   "Sliding plates wear over time and need constant lubrication, so the housing is usually partly filled with oil."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Continuously_variable_transmission",
+    "host": "en.wikipedia.org"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Continuously_variable_transmission",
+    "host": "en.wikipedia.org"
+   }
+  ]
+ },
+ {
+  "component_id": "differential",
+  "system": "transmission",
+  "title": "Differential",
+  "status": "comprehensive",
+  "text": "The differential sits at the rear axle, at the end of the propeller shaft, and connects the driveshaft to the two rear half shafts that turn the wheels [1][4]. It is a set of gears housed in a casing [1][4]. Its job is to transmit engine torque to the driven wheels while allowing the two driven wheels to rotate at different speeds [1][4]. This matters in turns, because the outside wheel travels farther than the inside one [6][4]. Inside, a bevelled pinion gear driven by the propeller shaft meshes with a bevelled crown wheel, turning the drive through 90 degrees and giving a final gear reduction [1][4]. The ring gear drives a carrier that holds the pinion gears. These pinion gears mesh with side gears attached to the axle shafts, so each wheel can turn independently [1][4][3]. Several failures can occur. A common open differential sends power along the path of least resistance, so the inside wheel can spin on a tight bend and power is lost [5]. A limited slip differential reduces that loss but adds parts that can wear [5]. Oil seals at the pinion and half shafts can leak, especially after a half shaft is disturbed [5]. A failed differential can cause loss of drive to one or both wheels. Differential failure often produces whining, clunking, or grinding noises that vary with vehicle speed. A severe differential failure can lock the axle or break components, leaving the vehicle unable to move. A driver may notice a spinning inside wheel on bends, lost drive, or oil leaking near the rear axle [5]. Repair usually means replacing the worn gears, bearings, or seals, and resetting the gear mesh and preload. A failure can also damage the half shafts, the propeller shaft joints, and the axle housing if broken pieces are driven on. The differential works with the propeller shaft, the half shafts, and the CV joints at the wheels [1]. Differential failure often produces whining, clunking, or grinding noises that vary with vehicle speed. A severe differential failure can lock the axle or break components, leaving the vehicle unable to move.",
+  "support": 0.86,
+  "key_claims": [
+   "The differential sends engine power to the wheels and lets them spin at different speeds.",
+   "It turns the drive direction 90 degrees to the rear wheels and provides final gear reduction.",
+   "An open differential can let the inside wheel spin and lose power; a limited slip differential reduces this but adds wear-prone parts."
+  ],
+  "sources": [
+   {
+    "url": "https://motorphilia.com/cv-axles-how-they-work-and-how-to-spot-a-bad-one/",
+    "host": "motorphilia.com"
+   },
+   {
+    "url": "https://www.globaldifferentialsupply.com/dana-spicer-axsm-0020-service-manual.pdf",
+    "host": "globaldifferentialsupply.com"
+   },
+   {
+    "url": "https://www.globaldifferentialsupply.com/dana-spicer-axsm-0020-service-manual.pdf",
+    "host": "globaldifferentialsupply.com"
+   }
+  ]
+ },
+ {
+  "component_id": "driveshaft",
+  "system": "drivetrain",
+  "title": "Driveshaft",
+  "status": "comprehensive",
+  "text": "The driveshaft sits between the transmission or transfer case and the differential, carrying torque to the axle [1]. It is the long spinning tube that connects these parts. Its job is to carry torque from the transmission or transfer case to the differential, which then splits power to the wheels [1]. It is not the same as a CV axle, which runs directly to a single wheel hub [1]. Because the rear axle moves up and down with the suspension, the shaft's angle and length change as you drive. Universal joints or CV joints at the ends accommodate suspension movement and driveline angle changes [4]. A single simple joint would speed up and slow down unevenly at those angles, causing vibration [4]. So a driveshaft uses two universal joints, and the second joint cancels out the speed error from the first [4]. The shaft rotates at high speed and must be balanced to avoid vibration. Common problems show up at the joints. Rust-coloured dust around a joint means the bearings inside are breaking up, and the joint or shaft should be replaced immediately [5]. To check for wear, grip one side of the joint and try to turn the other; there should be no play at all [5]. A worn joint can clonk, and its symptoms resemble excessive backlash between gear teeth [5]. A driver would notice vibration or a clonk. A failed driveshaft no longer transmits torque, so the vehicle loses drive to the wheels. A broken shaft or joint can swing and damage the floorpan, exhaust, or brake lines. The vehicle may coast or stall when the driveshaft fails under load. Repair means fitting a new joint or propshaft [5]. It works with the differential and the transmission or transfer case [1]. The driveshaft allows for changes in angle and length as the suspension moves, and it rotates at high speed and must be balanced to avoid vibration. A failed driveshaft no longer transmits torque, so the vehicle loses drive to the wheels and may coast or stall when it fails under load. A broken shaft or joint can swing and damage the floorpan, exhaust, or brake lines.",
+  "support": 0.89,
+  "key_claims": [
+   "A driveshaft carries power from the transmission to the differential, not directly to a wheel.",
+   "Two universal joints are used so the second cancels the speed error of the first.",
+   "Rust-coloured dust or any play at a joint means it needs replacing."
+  ],
+  "sources": [
+   {
+    "url": "https://www.aa1car.com/library/cvjoint1.htm",
+    "host": "aa1car.com"
+   },
+   {
+    "url": "https://www.theautopian.com/suspension-engineer-describes-how-your-cars-engine-sends-power-to-wheels-that-move-up-and-down-and-steer/",
+    "host": "theautopian.com"
+   }
+  ]
+ },
+ {
+  "component_id": "cv-joint",
+  "system": "drivetrain",
+  "title": "Constant-velocity joint",
+  "status": "comprehensive",
+  "text": "A CV joint sits at each end of a driveshaft, connecting the gearbox or differential to the wheel hub. At the outer end it connects the shaft to the wheel; at the inner end it connects the shaft to the differential [4]. It is a mechanical connection between two rotating shafts that lets them turn at an angle to each other [5]. Its job is to send power to a wheel while the wheel moves up and down and, on the front, steers left and right [4]. A CV joint keeps the driven shaft's speed equal to the driving shaft's speed at any joint angle [1]. Older universal joints let output speed rise and fall with each revolution, and the vibration grew worse as the angle increased [1]. The CV joint avoids that fluctuation, so it runs smoothly [1]. In the Rzeppa design, balls run in grooves in both the inner and outer races, and a cage holds the balls in the plane bisecting the angle between the two shafts [3]. Modern cars commonly use the Birfield type, which guides six balls along elliptical tracks and is widely fitted at the outer end of driveshafts [3]. At the inner end, a tripod joint with a three-pointed yoke and barrel-shaped rollers handles the angle and lets the shaft slide in and out, so engine movement does not load the bearings [4]. What goes wrong: a torn CV boot causes grease loss and contaminant entry, accelerating joint wear. Severe CV joint failure can cause loss of drive to the wheel or joint seizure. A failing CV joint often makes clicking or popping noises, especially during turns. Repair usually means replacing the joint or the whole shaft, and fitting a new boot before wear starts. A seized joint can damage the hub bearing and the differential seal. It works with the driveshaft and the CV boot. In the Rzeppa design, balls run in grooves in both the inner and outer races. The cage holds the balls in the plane bisecting the angle between the two shafts.",
+  "support": 0.5,
+  "key_claims": [
+   "A CV joint keeps two angled shafts rotating at the same speed.",
+   "Universal joints cause speed fluctuation and vibration that CV joints avoid.",
+   "Birfield joints are common at the outboard end of driveshafts.",
+   "Tripod joints at the inboard end allow plunge movement.",
+   "A split boot lets grease out and dirt in, leading to wear and clicking."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Constant-velocity_joint",
+    "host": "en.wikipedia.org"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Constant-velocity_joint",
+    "host": "en.wikipedia.org"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Constant-velocity_joint",
+    "host": "en.wikipedia.org"
+   }
+  ]
+ },
+ {
+  "component_id": "lsd",
+  "system": "drivetrain",
+  "title": "Limited-slip differential",
+  "status": "comprehensive",
+  "text": "The limited-slip differential sits in the drivetrain between the two driven wheels. It connects to the input shaft from the transmission and to the two output shafts that drive the wheels. Like any differential, it is a gear unit that lets the driven wheels turn at different speeds [3]. A limited-slip differential permits different wheel speeds while limiting the speed difference between the two driven wheels [3]. It still permits some wheel speed difference during normal cornering, because the wheels travel different distances [2]. Its special job is traction. It transfers torque to the wheel with more traction when one wheel slips [1]. It redirects torque toward the wheel with more traction when a wheel slips. It does this with an internal mechanism that resists a speed difference between the outputs by applying a resisting torque [3]. Common types are clutch-based and viscous designs, named after their resisting mechanism [3]. Some units use a gerotor pump that hydraulically compresses a clutch to send torque to the slower wheel when a speed difference appears [4]. Failure modes include worn or overheated clutch packs, which reduce the limiting effect, and contaminated or leaking fluid in hydraulic units. A failed limited-slip differential usually acts like an open differential. In an open or failed limited-slip differential, traction can be reduced because torque is not transferred to the wheel with grip. Symptoms can include clunking or whining noises from the differential. A driver may also notice a wheel spinning on slippery ground. Repair usually means replacing the clutch packs or servicing the fluid. A failure damages traction at the driven wheels and can stress the output shafts and tires. It works with the transmission input shaft and the two output shafts that drive the wheels. A failed limited-slip differential usually acts like an open differential, and in either an open or failed limited-slip differential, traction can be reduced because torque is not transferred to the wheel with grip. Symptoms can include clunking or whining noises from the differential.",
+  "support": 1.0,
+  "key_claims": [
+   "A limited-slip differential lets driven wheels turn at different speeds while limiting how much faster one can spin than the other.",
+   "It uses an internal mechanism that resists speed differences between the output shafts by applying a resisting torque.",
+   "Common failures include worn or overheated clutch packs and contaminated or leaking fluid in hydraulic units."
+  ],
+  "sources": [
+   {
+    "url": "https://classx.org/differential-explained-how-differential-works-open-limited-slip/",
+    "host": "classx.org"
+   },
+   {
+    "url": "https://classx.org/differential-explained-how-differential-works-open-limited-slip/",
+    "host": "classx.org"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Limited-slip_differential",
+    "host": "en.wikipedia.org"
+   }
+  ]
+ },
+ {
+  "component_id": "spring",
+  "system": "suspension",
+  "title": "Coil spring",
+  "status": "comprehensive",
+  "text": "The coil spring sits between the wheel hub and the car body, connecting the suspension to the chassis [3]. It is a thick, coiled steel rod and is the main part of the suspension that holds the car up [3]. The spring supports vehicle weight and isolates the body from road inputs. The coil spring supports the vehicle's weight. It compresses and extends to absorb road impacts. A coil spring stores energy when compressed or extended and releases it to absorb impacts. When a wheel hits a bump, the spring compresses to soak up the jolt, then pushes back to its original shape, while the damper beside it stops the car from bouncing [3]. On many cars the damper is fitted inside the coil spring [2][5]. Spring rate depends on wire diameter, coil diameter, and number of active coils. Over time a spring can crack or break, often from rust or fatigue [6]. A broken coil spring causes the vehicle corner to sag and lose ride height. A failed spring degrades handling and can allow tire-to-body contact. A broken spring can damage the tire, wheel, or nearby suspension parts. The driver may notice the car sitting unevenly or a sagging corner. A broken spring means the car should not be driven until it is fixed [6]. Repair involves compressing the new spring before fitting and fitting it the same way up as the old one [4]. The top coil may be flattened, so it must go in right side up [4]. Springs are identified by coloured paint markings, and a replacement must be of the correct rating [1]. It is best to replace both front springs, because the other one may not match the new spring exactly [1]. For a coil spring, the spring rate depends on the wire diameter, the coil diameter, and the number of active coils.",
+  "support": 0.71,
+  "key_claims": [
+   "A coil spring is a coiled steel rod that supports the car and absorbs bumps by compressing and rebounding.",
+   "The damper is often mounted inside the coil spring.",
+   "Springs are identified by coloured paint markings and replacements must match the correct rating.",
+   "It is best to replace both front springs together.",
+   "A cracked or broken spring, often from rust or fatigue, means the car should not be driven until fixed."
+  ],
+  "sources": [
+   {
+    "url": "https://www.howacarworks.com/suspension/coil-springs-replacement",
+    "host": "howacarworks.com"
+   },
+   {
+    "url": "https://www.howacarworks.com/suspension/coil-springs-replacement",
+    "host": "howacarworks.com"
+   },
+   {
+    "url": "https://www.howacarworks.com/basics/how-car-springs-and-dampers-work",
+    "host": "howacarworks.com"
+   }
+  ]
+ },
+ {
+  "component_id": "control-arm",
+  "system": "suspension",
+  "title": "Control arm",
+  "status": "comprehensive",
+  "text": "A control arm sits between the vehicle frame and the wheel. It connects the chassis to the wheel hub or knuckle [4]. In other words, it links the wheel hub or knuckle to the vehicle frame [4]. It is a hinged suspension link, sometimes called an A-arm [4]. Its job is to govern the wheel's vertical travel, letting the wheel move up and down over bumps and potholes [4]. It also helps keep the wheels aligned and the tires in contact with the road [4]. On independent suspension, each wheel is attached separately rather than sharing a common axle [1], and the arm helps keep the wheel upright and resist accelerating and braking forces [1]. It works by pivoting on bushings at the frame side and attaching to the knuckle through a ball joint [4]. The inner end attaches through a single pivot, usually a rubber bushing, which holds the outer end at a fixed distance while letting it swing [4]. Rubber bushings also filter noise and vibration [3]. Two or three things can fail. Bushings can wear or crack, and the ball joint at the outer end can develop play [5]. A failed control arm lets the wheel move out of its designed position. Loss of wheel location changes camber, caster, and toe. The vehicle can become unstable or undriveable and should not be driven. A driver may notice clunking over bumps, steering that feels loose or vague, and tires wearing unevenly [5]. Repair usually means replacing the worn bushings or the ball joint, or fitting a new control arm [5]. If ignored, the play worsens. A mechanic would also check the ball joint boot for tears and confirm the arm's pivot bolts are torqued correctly. The control arm works with the strut or spring and the CV joint's plunging action, which lets the drive shaft change length as the suspension moves [1]. The control arm pivots on bushings at the frame side and a ball joint at the knuckle. The vehicle can become unstable or undriveable and should not be driven.",
+  "support": 0.88,
+  "key_claims": [
+   "A control arm is a hinged suspension link between the chassis and the wheel-carrying upright or hub.",
+   "It governs a wheel's vertical travel and helps keep the wheel aligned and in contact with the road.",
+   "The inner end pivots on a rubber bushing, which also helps filter noise and vibration.",
+   "Worn bushings or ball joints can cause clunks, vague steering, or uneven tire wear."
+  ],
+  "sources": [
+   {
+    "url": "https://www.aa1car.com/library/cvjoint1.htm",
+    "host": "aa1car.com"
+   },
+   {
+    "url": "https://www.globaldifferentialsupply.com/dana-spicer-axsm-0020-service-manual.pdf",
+    "host": "globaldifferentialsupply.com"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Control_arm",
+    "host": "en.wikipedia.org"
+   }
+  ]
+ },
+ {
+  "component_id": "anti-roll-bar",
+  "system": "suspension",
+  "title": "Anti-roll bar",
+  "status": "comprehensive",
+  "text": "The anti-roll bar sits across the car and connects the left and right sides of one axle, usually through flexible rubber bushes [2]. It links the left and right suspension sides through a torsion spring. It is a torsion spring linking the two sides of that axle. Its job is to resist body roll in corners. It does this by acting as a torsion spring: when body roll twists the bar, its torsional resistance adds roll stiffness. Because the bar couples the two wheels, a one-wheel bump affects the opposite wheel, and the bar transfers load between the two wheels on the same axle. Many cars have one at the front, some also at the rear, and sometimes only at the front [2]. Because the bar is constantly twisting and flexing, its rubber mounting bushes carry great load and gradually wear out; over years the rubber hardens and cracks, and oil contamination can soften or even destroy the bushes [2]. Worn bushes let the bar move, so you can check by pushing and pulling the components by hand with the car safely supported and the wheels off — if anything moves, the bushes are worn [5]. The symptom a driver notices is that the car leans more in corners. The repair means renewing the bushes: the bar is unbolted from its mounts, and any washers, shims and spacers must go back in exactly the same order, and locknuts are always renewed [1]. The anti-roll bar couples the two wheels, so a one-wheel bump affects the opposite wheel. A broken anti-roll bar eliminates the torsional connection between the two sides of the axle, reducing roll stiffness at that axle and increasing body roll. This shifts the car’s cornering balance, typically increasing understeer or oversteer depending on the axle affected.",
+  "support": 1.0,
+  "key_claims": [
+   "An anti-roll bar is a torsion bar crossing the car through two pivots, with each end attached to a wheel usually through rubber bushes.",
+   "It twists only to a limited degree, restraining the car from rolling or leaning over in corners.",
+   "Its rubber mounting bushes wear, harden, crack, and can be softened or destroyed by oil contamination.",
+   "Worn bushes can be detected by pushing and pulling the anti-roll-bar components by hand."
+  ],
+  "sources": [
+   {
+    "url": "https://www.howacarworks.com/suspension/how-to-replace-anti-roll-bar-bushes",
+    "host": "howacarworks.com"
+   },
+   {
+    "url": "https://www.howacarworks.com/suspension/how-to-replace-anti-roll-bar-bushes",
+    "host": "howacarworks.com"
+   }
+  ]
+ },
+ {
+  "component_id": "steering-rack",
+  "system": "suspension",
+  "title": "Steering rack",
+  "status": "comprehensive",
+  "text": "The steering rack sits across the car and connects the steering wheel to the front wheels through pivoted joints [1][2]. It is the main part of rack-and-pinion steering gear [1]. Its job is to turn the rotation of the steering wheel into a sideways movement that swivels the front road wheels, so the driver can steer a heavy car with light effort [3]. The steering rack converts rotary steering wheel input into linear motion. Rotary input from the steering wheel becomes linear rack movement. Inside, a small pinion gear meshes with the toothed rack. Turning the wheel pushes the rack left or right, and the rack moves the tie rods to steer the wheels. It moves the front wheels left and right to steer the car. On power-assisted cars, valves open as you turn and oil pushes a piston to help, but the wheel stays linked to the road wheels [1]. It can fail in a few ways: the tie rod ends, steering shaft couplings or rack bushings can become loose, making steering sloppy and inaccurate [2]. A failed steering rack causes loss of steering control. Warning signs include excessive play, fluid leaks, and hard steering. A driver would notice play or vagueness in the wheel, and a dry park check, rocking the wheel while watching for play, helps find it [2]. Repair usually means replacing the worn joints or bushings [2]. A vehicle with a failed rack should be towed, not driven, since steering control may be lost. The pivoted joints also let the wheels move up and down with the suspension without changing the steering angle, and they must be adjusted very precisely, because even a little looseness makes steering dangerously sloppy [2]. A vehicle with a failed steering rack should be towed, not driven.",
+  "support": 1.0,
+  "key_claims": [
+   "The steering rack converts steering wheel rotation into sideways movement that swivels the front wheels.",
+   "A pinion gear meshes with a toothed rack to push it left or right.",
+   "Power assistance uses valves and oil to push a piston, but the wheel stays mechanically linked to the road wheels.",
+   "Worn tie rod ends, shaft couplings or rack bushings cause loose, sloppy steering."
+  ],
+  "sources": [
+   {
+    "url": "https://www.howacarworks.com/basics/how-the-steering-system-works",
+    "host": "howacarworks.com"
+   },
+   {
+    "url": "https://www.howacarworks.com/basics/how-the-steering-system-works",
+    "host": "howacarworks.com"
+   },
+   {
+    "url": "https://www.howacarworks.com/basics/how-the-steering-system-works",
+    "host": "howacarworks.com"
+   }
+  ]
+ },
+ {
+  "component_id": "steering-column",
+  "system": "suspension",
+  "title": "Steering column",
+  "status": "comprehensive",
+  "text": "The steering column sits between the steering wheel and the steering gear. It connects the wheel to a rack-and-pinion or steering-box unit, and the effort then passes through pivoted joints to the wheels [2]. The column is the shaft that carries the turning motion of the steering wheel down toward the steering gear. It supports and mounts the steering wheel. Its job is to transmit steering wheel rotation to the steering gear. Universal joints allow the column to route at an angle to the steering gear. On many modern cars an electric motor is mounted on the column or the rack; sensors read steering position, rate and torque, and a control module commands the motor to add assist [1]. Some systems are hydraulic instead, with valves opening as the driver turns to let oil push a piston [3]. Collapsible or energy-absorbing sections reduce driver injury in a crash. Failure modes include a free-spinning wheel, binding, or column collapse. A failed steering column breaks the link between the steering wheel and the steering gear, and the driver cannot steer the vehicle when the column fails. A driver would notice vague, sloppy steering that wanders and needs constant correction [2]. Repair usually means replacing the worn joints or the failed switch [2]. The steering column includes a collapsible energy-absorbing section for crash safety, and collapsible or energy-absorbing sections reduce driver injury in a crash.",
+  "support": 1.0,
+  "key_claims": [
+   "The steering column carries steering wheel rotation toward the steering gear.",
+   "The steering system lets a driver use light force to steer a heavy car.",
+   "Electric power steering can use a motor mounted on the steering column or rack.",
+   "Loose steering joints make steering dangerously sloppy and inaccurate.",
+   "Replacing a column-mounted ignition switch may require removing the steering wheel and deactivating the airbag."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Power_steering",
+    "host": "en.wikipedia.org"
+   },
+   {
+    "url": "https://www.howacarworks.com/basics/how-the-steering-system-works",
+    "host": "howacarworks.com"
+   },
+   {
+    "url": "https://www.howacarworks.com/basics/how-the-steering-system-works",
+    "host": "howacarworks.com"
+   }
+  ]
+ },
+ {
+  "component_id": "brake-disc",
+  "system": "brakes",
+  "title": "Brake disc",
+  "status": "comprehensive",
+  "text": "The brake disc sits at each wheel, mounted to the wheel hub, and rotates with the wheel. It is the round metal plate the wheel spins with. Its job is to give the brake pads a smooth surface to squeeze against so the car can slow or stop. The brake pads clamp the rotating disc to create friction. That friction converts kinetic energy into heat, which the disc dissipates. When you press the pedal, the caliper pushes the pads onto the disc. The pads stay in light contact with the disc, and as they wear, the caliper piston moves out to take up the gap, so no adjustment is possible [6]. On many cars with rear discs, a small drum brake sits inside the disc centre and works the handbrake [2]. Several things can go wrong. A caliper piston may partly or totally seize, so the pad does not press the disc promptly; it may then jerk free at full pedal pressure, and the delay can cause uneven braking or a skid on slippery surfaces [6]. A piston that fails to retract, often after long storage outdoors in bad conditions, is another cause, and on high-mileage cars the piston seals may leak and must be fixed promptly [2]. If a pad wears down to its metal backing, braking can suffer and the disc may be badly scored or ruined [5]. A failed disc can crack, warp, or fracture, reducing braking force at that wheel. Disc failure can cause vibration, pulling, or loss of directional control. A driver may notice the car pulling to one side or a delayed, uneven grab when braking. The repair usually means freeing or replacing the seized caliper and fitting new pads. A cracked or deeply scored disc must be replaced, not resurfaced. A failed disc can also damage the pads and caliper, and uneven pad or rotor wear can signal low pressure or a failed brake circuit [1]. The disc works with the caliper, pads, and wheel hub. A failed brake disc can crack, warp, or fracture, reducing braking force at that wheel. Disc failure can also cause vibration, pulling, or loss of directional control.",
+  "support": 1.0,
+  "key_claims": [
+   "The brake disc is the round metal plate that brake pads squeeze against to slow the car.",
+   "As pads wear, the caliper piston moves out to take up the gap, so no adjustment is possible.",
+   "A partly or totally seized caliper piston can delay braking and cause uneven braking or a skid.",
+   "A pad worn to its metal backing can score or ruin the disc."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Master_cylinder",
+    "host": "en.wikipedia.org"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Disc_brake",
+    "host": "en.wikipedia.org"
+   }
+  ]
+ },
+ {
+  "component_id": "brake-pad",
+  "system": "brakes",
+  "title": "Brake pad",
+  "status": "comprehensive",
+  "text": "A brake pad sits inside the brake caliper, straddling the spinning brake disc at each wheel. It connects to the caliper piston on its inner side and to the caliper body on its outer side. The pad is a steel backing plate faced with friction material. Brake pads press against the brake disc; brake shoes press against the drum. When you press the pedal, hydraulic pressure pushes the caliper piston, which clamps the pad against the disc. Friction from the pads converts kinetic energy into heat to slow the car and the wheel. The friction material wears gradually while the backing plate carries the load. A pad can fail by losing its friction material or separating from its backing plate. Braking force at the affected wheel is then reduced, which increases stopping distance. If the pad wears through, metal-on-metal contact can damage the rotor and lead to brake failure. A driver may notice longer stopping distances, grinding, or uneven braking. Uneven pad wear can also point to low pressure or a failure in one brake circuit [1]. The repair involves pushing the piston back to make room for the thicker new pads [5], then fitting new pads. Front pads usually wear faster than rear ones because the front brakes do more of the work [2]. Brake pads press against the brake disc, whereas brake shoes press against the drum. Brake pads wear over time and must be replaced when the friction material is worn.",
+  "support": 1.0,
+  "key_claims": [
+   "A brake pad presses against the brake disc to slow the car.",
+   "Pads wear down and have minimum safe thicknesses of 1.6mm or 3.2mm.",
+   "A jammed piston can hold pads against the disc, causing drag and rapid wear.",
+   "Front pads usually wear faster than rear pads."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Master_cylinder",
+    "host": "en.wikipedia.org"
+   },
+   {
+    "url": "https://auto.howstuffworks.com/auto-parts/brakes/brake-types/brake.htm",
+    "host": "auto.howstuffworks.com"
+   }
+  ]
+ },
+ {
+  "component_id": "master-cylinder",
+  "system": "brakes",
+  "title": "Master cylinder",
+  "status": "comprehensive",
+  "text": "The master cylinder sits on the bulkhead, usually directly in front of the brake pedal, and is held there by two bolts or nuts on studs [1][4]. It connects the pedal to the brake lines and the fluid reservoir. It is the part that turns your foot pressing the brake pedal into hydraulic pressure. Its job is to convert mechanical pedal force into hydraulic pressure that applies the brakes. Inside is a piston and a reservoir of brake fluid. A piston pressurizes brake fluid in the master cylinder and forces it into the brake lines. Tandem master cylinders use two separate circuits for redundancy. Split or dual-circuit brake systems can retain partial braking after a master cylinder failure. In a diagonally split system, one circuit operates the front left and right rear brakes while the secondary works the other two wheels, so a failure in one brake line or caliper seal leaves the other circuit intact [2]. Each circuit works opposite corners to avoid destabilizing the vehicle, though stopping distances are significantly longer with only one circuit working [2]. A failed master cylinder cannot build normal hydraulic pressure. Over time, the internal seals can wear or leak, so fluid loss may be visible. A leaking master cylinder should be replaced [2]. The symptom a driver notices is a brake pedal that may feel spongy or sink to the floor. Whenever a master cylinder is dismantled, its seals should be renewed [3]. The repair involves replacement of a leaking unit [2], then refilling the system with brake fluid and bleeding it to remove air [5]. Mechanics inspecting pads and rotors should watch for uneven component wear, which can signal low pressure or failure in one of the brake circuits [2]. If it is ignored, the brakes can fail.",
+  "support": 0.75,
+  "key_claims": [
+   "The master cylinder converts pedal force into hydraulic pressure.",
+   "It is mounted on the bulkhead, usually in front of its pedal, held by two bolts or nuts on studs.",
+   "Worn or leaking seals can cause a soft or sinking pedal and fluid loss.",
+   "Seals should be renewed whenever the master cylinder is dismantled.",
+   "After replacement, the system must be refilled and bled."
+  ],
+  "sources": [
+   {
+    "url": "https://auto.howstuffworks.com/auto-parts/brakes/brake-types/brake.htm",
+    "host": "auto.howstuffworks.com"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Master_cylinder",
+    "host": "en.wikipedia.org"
+   },
+   {
+    "url": "https://auto.howstuffworks.com/auto-parts/brakes/brake-types/brake.htm",
+    "host": "auto.howstuffworks.com"
+   }
+  ]
+ },
+ {
+  "component_id": "abs",
+  "system": "brakes",
+  "title": "Anti-lock braking system",
+  "status": "comprehensive",
+  "text": "The anti-lock braking system sits at the wheels and in the hydraulic brake lines. It connects to the wheel speed sensors at each wheel and to the brake hydraulic unit, which feeds the brakes at each wheel. It is a safety anti-skid braking system used on cars, motorcycles, trucks, and buses [3]. Its job is to prevent wheel lockup during hard braking and to let the driver steer while braking hard [3]. ABS uses wheel speed sensors to detect impending wheel lockup [2]. The controller watches the sensors and looks for a wheel slowing far faster than the others, which means it is about to lock [2]. The controller then modulates brake pressure via solenoid valves [2]. Pressure is cycled to keep the tires near peak slip and maintain steering control [2]. ABS modulates brake pressure rapidly at individual wheels, holding, releasing, and reapplying pressure many times a second [2]. The driver may feel a pulsing pedal or hear a buzzing noise [1]. Things that go wrong include a failed wheel speed sensor, damaged wiring, or a faulty hydraulic unit. These usually turn on the ABS warning light and disable the system. The symptom a driver notices is the ABS warning light staying on, and the pulsing pedal or buzzing noise may stop during hard braking [1]. Repair usually means finding the faulty sensor, wiring, or hydraulic unit and replacing it, then clearing the warning light. If it is ignored, the system stays disabled and the wheels can lock up in a hard stop. ABS generally improves control and shortens stops on dry and some slippery surfaces, but on loose gravel or snow it may lengthen braking distance while still improving steering [3]. It works with the wheel speed sensors and the hydraulic unit.",
+  "support": 0.8,
+  "key_claims": [
+   "ABS prevents wheels from locking during braking to maintain steering control.",
+   "It detects rapid wheel deceleration and rapidly adjusts brake pressure.",
+   "Solenoid valves modulate hydraulic pressure, causing pedal pulsation.",
+   "Sensor, wiring, or hydraulic unit faults can disable the system.",
+   "ABS may increase stopping distance on loose gravel or snow."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Anti-lock_braking_system",
+    "host": "en.wikipedia.org"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Anti-lock_braking_system",
+    "host": "en.wikipedia.org"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Anti-lock_braking_system",
+    "host": "en.wikipedia.org"
+   }
+  ]
+ },
+ {
+  "component_id": "battery",
+  "system": "electrical",
+  "title": "12 V battery",
+  "status": "comprehensive",
+  "text": "The 12 V battery sits in the engine compartment and connects to the starter, lights, sensors and control modules through cables in a closed circuit [3]. It is the car's main electrical power source, a store of energy that supplies DC power for engine cranking and electrical accessories. Its capacity is rated in amp/hours: a 56 amp/hour battery can deliver 1 amp for 56 hours, or 2 amps for 28 hours [1]. Its job is to provide the high current needed to crank the engine and to power electrical accessories when the engine is off. It also stabilizes voltage for the vehicle's electrical system. It stores energy through chemical reactions, charging when the generator makes more power than the car needs and discharging when it makes less [4]. The alternator recharges it while the engine runs [3]. It also provides the low-voltage current the ignition coil steps up to fire the spark plugs [5]. A failed battery cannot deliver enough current to crank the engine. It may not hold charge, causing no-start conditions after the vehicle sits. Electrical accessories and electronics can malfunction when battery voltage is insufficient. Batteries also fail when internal cells discharge at different rates, upsetting the charge balance so the battery will not recharge normally [2]. A driver would notice the engine cranking slowly or not starting, and lights and electronics growing dim or weak [1]. The repair usually means replacing the battery; once a lead-acid battery stops holding a charge it is not restored by recharging. A failed battery can also leave the alternator working harder and can strand the car, and on some models the 12 V battery is used during cold weather to start the engine and as a backup for the hybrid battery [2]. It works with the alternator, starter and ignition coil. The 12 V battery stabilizes voltage for the vehicle's electrical system. A failed 12 V battery cannot deliver enough current to crank the engine and may not hold charge, causing no-start conditions after the vehicle sits. When battery voltage is insufficient, electrical accessories and electronics can malfunction.",
+  "support": 1.0,
+  "key_claims": [
+   "The 12 V battery is the car's main electrical power source, feeding the starter, lights, sensors and control modules.",
+   "Battery capacity is measured in amp/hours, so a 56 amp/hour battery can deliver 1 amp for 56 hours or 2 amps for 28 hours.",
+   "The battery supplies low-voltage current that the ignition coil steps up to fire the spark plugs.",
+   "A battery fails when it can no longer hold a charge or when internal cells discharge at different rates and upset the charge balance."
+  ],
+  "sources": [
+   {
+    "url": "https://www.aa1car.com/library/honda_civic_hybrid_battery.htm",
+    "host": "aa1car.com"
+   },
+   {
+    "url": "https://www.aa1car.com/library/honda_civic_hybrid_battery.htm",
+    "host": "aa1car.com"
+   },
+   {
+    "url": "https://www.aa1car.com/library/honda_civic_hybrid_battery.htm",
+    "host": "aa1car.com"
+   }
+  ]
+ },
+ {
+  "component_id": "alternator",
+  "system": "electrical",
+  "title": "Alternator",
+  "status": "comprehensive",
+  "text": "The alternator sits at the front of the engine and is driven by a belt from the crankshaft [6]. It connects to the battery and the vehicle's electrical system through wiring. It is a device that converts engine mechanical energy into electrical energy. Its job is to charge the battery while the engine runs and to power the vehicle's electrical loads during operation [2]. Inside, a rotor becomes an electromagnet when current is fed to it, and as it spins it generates a higher current in the stator windings [3]. The electricity produced is alternating current, so diodes rectify it into a one-way flow that the battery can use [2]. A transistor-operated regulator controls the voltage by supplying more or less current to the electromagnet, and the rectifier and regulator are usually inside the alternator housing [1]. Things that go wrong include worn brushes, failed diodes, a faulty regulator, or a worn bearing, which can stop charging or cause noise [3]. Worn shaft bearings may rumble, buzz or squeal, and if the alternator locks up it will usually snap or throw the drive belt [3]. Dirt or water contamination can also damage the bearings, brushes and electronics inside the unit [3]. A failed alternator stops charging the battery while the engine runs. The vehicle then operates on battery power alone until the battery is drained. The battery/charge warning light usually comes on when charging stops [2]. A mechanic will check charging voltage with the engine idling, and may also check the wiring and the PCM that regulates the charging circuit, since a fault there can mimic a bad alternator [2]. Because rebuilding takes skill and internal parts can be hard to source, most people simply replace a bad alternator [4]. A failed alternator stops charging the battery while the engine runs, so the battery is drained and the vehicle may not start [2]. It works with the battery, the drive belt and the wiring and ground connections in the charging circuit; dirty or loose connections raise resistance and make the alternator work harder [4].",
+  "support": 0.88,
+  "key_claims": [
+   "The alternator is belt-driven from the crankshaft and charges the battery while the engine runs.",
+   "Diodes rectify the alternating current into direct current, and a regulator controls voltage.",
+   "Common failures include worn brushes, failed diodes, a faulty regulator, or a worn bearing.",
+   "A dashboard warning light indicates when the battery is not being adequately charged.",
+   "Replacement is usually easier than rebuilding a failed alternator."
+  ],
+  "sources": [
+   {
+    "url": "https://www.aa1car.com/library/alternator_failure_causes.htm",
+    "host": "aa1car.com"
+   },
+   {
+    "url": "https://www.aa1car.com/library/alternator_failure_causes.htm",
+    "host": "aa1car.com"
+   },
+   {
+    "url": "https://www.aa1car.com/library/alternator_failure_causes.htm",
+    "host": "aa1car.com"
+   }
+  ]
+ },
+ {
+  "component_id": "crumple-zone",
+  "system": "body-safety",
+  "title": "Crumple zone",
+  "status": "comprehensive",
+  "text": "The crumple zone sits at the front of the car body, and sometimes at the rear, ahead of the passenger cabin. It connects the outer bodywork to the rigid safety cell that surrounds the occupants. It is a sacrificial section of the car body, built to crush in a controlled way during a crash [5]. Its job is to absorb crash energy so the passenger cabin stays rigid and intact [2]. Crumple zones absorb crash energy by deforming plastically. Crumple zones absorb kinetic energy through controlled deformation. Deformation increases deceleration distance and time, reducing peak forces on occupants. They reduce the forces transferred to the passenger compartment. The passenger compartment is designed as a rigid safety cell that resists deformation, using reinforcing beams and high-strength steel [2]. A mechanic would note that the outer sections are deliberately weakened while the cabin is reinforced, and that energy reaching the safety cell is spread over as wide an area as possible [2]. A failed crumple zone cannot absorb crash energy through controlled deformation. More crash energy is transferred to the passenger compartment and occupants. Occupant deceleration forces and structural intrusion can increase. One failure mode is damage or poor repair, since the zone may no longer crush as designed. Another is impact incompatibility, where a taller vehicle's hard points override a lower car's crumple zone instead of engaging it [3]. A driver would notice a crash that feels harsher than it should, or visible buckling and gaps in the front bodywork. Repair usually means replacing the crushed sections and checking the safety cell for damage. A failure damages the safety cell and raises forces on occupants, and it works with the seat belts and airbags as part of one energy-management system [1]. The passenger compartment is designed as a rigid safety cell that resists deformation.",
+  "support": 0.75,
+  "key_claims": [
+   "A crumple zone is a controlled-deformation body section that absorbs crash energy.",
+   "It lengthens deceleration time to reduce peak force on occupants.",
+   "The passenger cabin is made rigid as a safety cell.",
+   "Damage or poor repair can stop it working as designed.",
+   "Impact incompatibility can let taller vehicles override a lower car's crumple zone."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Crumple_zone",
+    "host": "en.wikipedia.org"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Crumple_zone",
+    "host": "en.wikipedia.org"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Crumple_zone",
+    "host": "en.wikipedia.org"
+   }
+  ]
+ },
+ {
+  "component_id": "seatbelt",
+  "system": "body-safety",
+  "title": "Seat belt",
+  "status": "comprehensive",
+  "text": "The seat belt sits inside the cabin at each seating position. It connects the seat frame and the body structure to the occupant. The belt is a strap, usually webbing, with a buckle and a retractor reel. Most modern cars use a three-point belt: a lap belt over the waist and a shoulder belt across the chest [1]. Its job is to hold occupants in their seats during a crash. It prevents occupants from hitting the interior or being ejected. The belt spreads crash forces across the pelvis and rib cage, strong parts of the body, instead of letting the body take the load in one spot. In a sudden stop, the retractor locks on sudden deceleration or rapid belt pull-out. A pawl engages and holds the strap in place. Pretensioners remove belt slack at impact, so the belt is tight right away. Things can go wrong with age and use. Common failure modes include buckle release, webbing tearing, and retractor lock failure. A failed seat belt does not restrain the occupant during a crash. Seat belt failure increases the risk of ejection and serious injury or death. The symptom a driver notices is a belt that will not pull out smoothly, will not retract, or will not click firmly into the buckle. Repair usually means replacing the belt, the retractor, or the buckle. If ignored, the belt may not restrain you in a crash. A mechanic would also check the anchor bolts and the buckle stalk for damage, and confirm the belt is not twisted in the guide loop. The belt works with the seat frame and the body structure, and with the pretensioner, which is often part of the retractor assembly. A seat belt spreads crash forces over the pelvis and chest.",
+  "support": 0.44,
+  "key_claims": [
+   "A seat belt is a strap that holds you in your seat during a crash.",
+   "Most modern cars use a three-point belt combining a lap and shoulder belt.",
+   "The three-point belt was developed to its modern form by Nils Bohlin for Volvo and made standard in 1959.",
+   "Common failures include fraying, a retractor that stops retracting, and a sticking buckle.",
+   "Unbelted rear passengers increase the risk of death for belted front occupants by nearly five times."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Seat_belt",
+    "host": "en.wikipedia.org"
+   }
+  ]
+ },
+ {
+  "component_id": "airbag",
+  "system": "body-safety",
+  "title": "Airbag",
+  "status": "comprehensive",
+  "text": "The airbag sits in the steering wheel, dashboard, and other trim panels, and it connects to the car's crash sensors and wiring. It is a safety cushion that inflates in a crash to soften the impact between you and the car's interior [2]. Its job is to cushion occupants and reduce injury from interior impacts, working with crumple zones and seat belts to lower the peak force on your body [1]. A crash sensor detects rapid deceleration and sends an electrical signal to the airbag module. An inflator then ignites a gas-generating propellant that fills the bag with nitrogen in milliseconds. The bag inflates rapidly in a moderate-to-severe crash, and vent holes release the gas after deployment so the bag deflates and absorbs energy. Deployment must occur above a set threshold, such as a barrier crash of at least about 23 km/h under US rules [4]. Modern triggering uses tiny MEMS sensors, which replaced older mechanical devices in the mid-1990s [3]. Things can go wrong. A failed airbag may not deploy in a crash, removing supplemental protection. An airbag can deploy unexpectedly when the system has a fault. A fault may also prevent deployment in a crash [1]. An airbag fault usually illuminates the airbag warning light on the dashboard. Before any work near an airbag, such as replacing an ignition switch, the system should be deactivated by removing its power fuse or disconnecting the battery, and you should wait at least 15 minutes for reserve power to discharge [2]. A follow-up review of past recalls found some replaced airbags were installed incorrectly or not replaced at all, so verify recall work was done properly [1].",
+  "support": 0.83,
+  "key_claims": [
+   "Airbags deploy in frontal or near-frontal crashes above a regulated threshold [4].",
+   "MEMS sensors replaced older mechanical devices in airbags in the mid-1990s [3].",
+   "Airbags are designed to deploy in a vehicle fire at about 150–200 °C [3].",
+   "The airbag system should be deactivated and given at least 15 minutes before work [2].",
+   "Faults can prevent deployment, and some recalled airbag work was not done correctly or at all [1]."
+  ],
+  "sources": [
+   {
+    "url": "https://www.aa1car.com/library/airbag_recalls.htm",
+    "host": "aa1car.com"
+   },
+   {
+    "url": "https://www.aa1car.com/library/ignition_switch.htm",
+    "host": "aa1car.com"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Airbag",
+    "host": "en.wikipedia.org"
+   }
+  ]
+ },
+ {
+  "component_id": "tire",
+  "system": "wheels-tires",
+  "title": "Tire",
+  "status": "comprehensive",
+  "text": "The tire is the black rubber ring mounted on each wheel. It is the only part of the car that touches the road, connecting the wheel hub to the driving surface. The tire is a flexible, air-filled casing made of rubber, fabric, and steel reinforcement. Its job is to support the vehicle's weight and load. It also transmits acceleration, braking, and cornering forces to the road through friction. The tire carries vehicle load through pressurized air inside the carcass. Tread rubber generates grip through adhesion and hysteresis friction. As the tire rolls, the tread and sidewall deform to match the road, and the air inside supports the load. In most tires the grip falls slightly as load rises, so overloading reduces effectiveness [1]. Pressure rises as the tire heats up from driving, so checks should be done when cold [2]. A tire failure involves loss of inflation pressure or structural integrity. Common failure modes include belt separation, cracking, bulges, and blowouts, sometimes caused by manufacturing defects [2][3]. A blowout can cause loss of vehicle control and a pull toward the failed tire. The driver should hold the wheel firmly, release the accelerator, and avoid hard braking. A driver may notice a bulge, vibration, or sudden loss of pressure. Repair usually means replacing the tire, and defective tires may be covered by a recall [2]. A failure can also damage the wheel rim and nearby suspension or bodywork. The tire works with the wheel, which it is mounted on and sealed against at the bead. The tire carries vehicle load through pressurized air inside the carcass, and it cushions road irregularities and absorbs shocks. Tread rubber generates grip through adhesion and hysteresis friction.",
+  "support": 0.5,
+  "key_claims": [
+   "The tire is the only part of the car touching the road and carries load via compressed air.",
+   "Tire pressure should be checked when tires are cold because driving heat raises pressure.",
+   "Unequal tire pressures or sizes can make drivetrain systems act as if a wheel is slipping.",
+   "Indirect tire-pressure monitoring can miss equal pressure loss across all four tires."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Tire",
+    "host": "en.wikipedia.org"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Tire",
+    "host": "en.wikipedia.org"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Tire",
+    "host": "en.wikipedia.org"
+   }
+  ]
+ },
+ {
+  "component_id": "tpms",
+  "system": "wheels-tires",
+  "title": "Tire-pressure monitoring",
+  "status": "comprehensive",
+  "text": "The tire-pressure monitoring system sits at the wheels and ties into the car's electronics. Its sensors mount in the wheel valve stems, and they connect by radio to a receiver in the vehicle [3]. The system measures inflation pressure in the tires. Its job is to alert the driver when pressure drops below a set threshold. A TPMS failure usually triggers a warning light or message on the dashboard. When it fails, the system stops automatically detecting and warning about low tire pressure. The vehicle remains drivable but requires manual tire-pressure checks until repaired. There are two designs. Indirect TPMS infers pressure from wheel speed differences via ABS/ESC sensors [3]. It flags one tire spinning faster than the rest, but if all four lose pressure equally, nothing shows up [3]. Direct TPMS uses pressure sensors mounted in the wheel valve stems [3]. Direct sensors transmit radio signals to a vehicle receiver, so all four pressures can be read inside the car [3]. Common failure modes include dead sensor batteries, which usually cannot be exchanged, so the tire must be dismounted to replace the sensor [3]. Tire sealants can clog a sensor and make it temporarily inoperable [3]. Older indirect systems miss evenly lost pressure [3]. The symptom a driver notices is a warning light on the dashboard. Repair usually means dismounting the tire to replace the sensor. If the warning is ignored, the tire can fail while driving [5].",
+  "support": 1.0,
+  "key_claims": [
+   "TPMS warns the driver when tire pressure is low",
+   "US rules require new light vehicles to report under-inflation of 25 percent below cold placard pressure",
+   "Indirect systems use anti-lock brake sensors to spot one tire rotating faster than the rest",
+   "Direct sensors are mounted inside the tire and transmit pressure readings by radio",
+   "Sensor batteries are usually not replaceable, so replacement requires dismounting the tire",
+   "Tire sealants can temporarily disable an in-tire sensor"
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Tire-pressure_gauge",
+    "host": "en.wikipedia.org"
+   }
+  ]
+ },
+ {
+  "component_id": "piston",
+  "system": "engine",
+  "title": "Piston",
+  "text": "The piston sits inside the engine cylinder, riding up and down in the bore, and it connects to the connecting rod, which links it to the crankshaft. It is a moving plug that forms the bottom of the combustion chamber. Its job is to seal the combustion chamber with its piston rings, compress the air-fuel mixture, and transfer heat to the cylinder wall. It also carries combustion force to the connecting rod. The piston reciprocates in the cylinder and transfers force to the connecting rod. The connecting rod transmits force between the piston and crankshaft, and the crankshaft converts the piston's linear motion into rotation. Combustion pressure on the piston is converted into crankshaft rotation through the connecting rod. Piston rings seal combustion gases and control oil on the cylinder wall. The rings must float freely in their grooves to stay in contact with the cylinder; rings binding in the piston, usually from a build-up of combustion products or breakdown of the lubricating oil, can cause engine failure and is a common cause of failure for diesel engines [1]. A failed piston causes loss of compression and misfire. Oil burning from a failed piston produces blue exhaust smoke. Severe piston failure can score the cylinder wall or seize the engine. The driver notices a misfire, rough running, and blue smoke from the exhaust. The repair involves removing the cylinder head and often the engine, then replacing the piston and rings and checking the bore. A failure can damage the cylinder wall and, in interference engines, valve-to-piston contact from timing loss can cause catastrophic damage [2]. The piston works with the piston rings and connecting rod.",
+  "status": "comprehensive",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Piston_ring",
+    "host": "en.wikipedia.org"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Timing_belt_(camshaft)",
+    "host": "en.wikipedia.org"
+   }
+  ]
+ },
+ {
+  "component_id": "damper",
+  "system": "suspension",
+  "title": "Shock absorber",
+  "text": "The shock absorber sits between the vehicle body and the suspension, connecting the chassis to the moving suspension arm near each wheel. It is a hydraulic damper, a sealed tube filled with fluid and fitted with an internal piston and valving. Its job is to damp suspension spring oscillation, keeping the tires in contact with the road. It does this by pushing hydraulic fluid through restrictive orifices as the suspension moves, so damping is applied in both compression and rebound strokes. In this way the kinetic energy of suspension movement is converted into heat in the fluid, and the shock absorber converts kinetic energy into heat rather than letting the spring bounce freely. A failed shock absorber allows the wheel to bounce repeatedly after a bump. Loss of damping reduces tire road contact and increases stopping distance. Excessive body pitch and roll occur during braking, acceleration, and cornering. A mechanic will also check for fluid weeping past the seals, a bent or scored rod, worn bushings and mounts, and gas charge loss on gas-pressurized units; worn mounts can clunk over bumps. The symptom a driver notices is a floaty, bouncy ride, nose dive under braking, lean in corners, and a wheel that keeps hopping after a bump. The repair involves replacing the shock absorber, usually in axle pairs, and checking the mounts and related hardware. A failure damages elsewhere by accelerating tire wear and stressing the springs and bushings. It works with the suspension spring, which supports the load while the shock absorber controls its motion. Early friction disc dampers served mainly to damp down oscillation and gave only limited shock absorption [1]. Conventional shock absorbers simply dissipate energy as heat, while regenerative units recover it [2]. Air shock absorbers add an air chamber for load carrying [3].",
+  "status": "comprehensive",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Friction_disk_shock_absorber",
+    "host": "en.wikipedia.org"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Regenerative_shock_absorber",
+    "host": "en.wikipedia.org"
+   },
+   {
+    "url": "https://archive.org/download/tm-9-8000-principles-of-automotive-vehicles-1985/TM9-8000_Principles_of_automotive_vehicles_1985_djvu.txt",
+    "host": "archive.org"
+   }
+  ]
+ }
+]

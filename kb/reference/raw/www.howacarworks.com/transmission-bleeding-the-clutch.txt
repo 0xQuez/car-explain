@@ -1,0 +1,237 @@
+Close
+
+Basics
+
+Bodywork
+
+Brakes
+
+Electrical systems
+
+Cooling systems
+
+Accessories
+
+Engine
+
+Fuel systems
+
+Ignition System
+
+Steering
+
+Suspension
+
+Transmission
+
+Wheels and Tyres
+
+Technology
+
+Modifications
+
+Advanced Driving
+
+Enjoy a richer experience on our 
+free app!
+
+iOS
+
+Android
+
+How to bleed a clutch
+
+in 
+Transmission
+
+How a clutch pedal works
+
+ When the clutch pedal is depressed, fluid in the master cylinder is forced through to the slave cylinder where it operates the mechanism that engages and disengages the clutch plates.
+
+Many cars have 
+clutches
+ that work hydraulically. The mechanism that operates them is sturdy and long lasting, requiring only an occasional look in the fluid 
+
+reservoir
+
+ (See 
+
+Checking and removing a clutch master cylinder
+
+) to make sure the level is correct.
+
+If the fluid level in the reservoir is more than 6mm below the top (or the full mark), inspect the whole system immediately for leaks.
+
+Leakages let air into the system, causing erratic pedal response. After the trouble has been located and put right, 
+
+bleed
+
+the clutch
+
+ to expel air and replace it with clean, uncontaminated fluid.
+
+Front-wheel drive
+
+ On some front-wheel-drive cars, the clutch freeplay must be adjusted before bleeding. Check in your car handbook.
+
+On some front-wheel-drive cars, the clutch freeplay must be adjusted (See 
+
+Adjusting the clutch
+
+) before bleeding.
+
+Clutch fluid is the same as that used in braking systems, and must conform to strict international specifications. It should come in a sealed, airtight container 
+
+bearing
+
+ one of the three 
+
+current
+
+ specification marks: 
+
+SAE
+
+ J1703, US FMVSS or 116 DOT 3.
+
+Most cars use a type of fluid containing polyalkylene glycol ethers, but some use a mineral-based fluid. Check your car handbook - on no account should the two types be mixed.
+
+Side-mounted cylinder
+
+ On most rear-wheel-drive cars, the clutch slave cylinder is mounted on the side of the clutch housing and works directly on to the clutch release arm. 
+
+If the clutch pedal still has a spongy feeling after bleeding, bleed the system again.
+
+If the pedal still does not work the clutch effectively, examine the places where the pushrods enter the 
+
+master cylinder
+
+ and 
+
+slave cylinder
+
+, peeling back the rubber dust covers. The fluid is probably leaking past the 
+seals
+ (See 
+
+Checking and removing a clutch master cylinder
+
+).
+
+ Bleeding sequence
+
+Pour about an inch of new hydraulic fluid into a clean jar, and stand it on the 
+
+ground
+
+ under the slave 
+
+cylinder
+
+.
+
+Put the free end of the bleed tube into the jar, below the surface of the fluid. Air and fluid from the system will be pumped into the jar.
+
+ Unless the end of the bleed tube is covered with fluid, air will be sucked into the system during pumping. Use a spanner of the right size to open the bleed nipple. Unscrew it about three-quarters of a turn.
+
+Remove the bleed-nipple dust cover on the slave cylinder and 
+
+fit
+
+ the bleed tube as described (see right). The nipple is easily damaged, so use a spanner of the right size to unscrew it about three-quarters of a turn.
+
+Get a helper to press the clutch pedal smartly all the way down, then release it quickly. If bubbles flow from the end of the pipe in the jar, 
+
+pump
+
+ the pedal until no more appear. Keep the end of the tube immersed in the fluid all the time.
+
+If after six pedal 
+strokes
+ the bubbles have not cleared, top up the reservoir before you continue pumping. Otherwise, more air will be drawn into the system and it will have to be bled again.
+
+When the system is free of air, get the helper to hold the pedal down while you tighten the nipple.
+
+Before you remove the bleed tube and jar, depress the clutch pedal to ensure that the 
+
+pressure
+
+ required is normal.
+
+Top up the fluid reservoir and screw the cap on firmly. Get your helper to work the pedal vigorously several times while you inspect all the joints and piping of the system for leaks.
+
+Unless the end of the bleed tube is covered with fluid, air will be sucked into the system during pumping.
+
+Use a spanner of the right size to open the bleed nipple. Unscrew it about three-quarters of a turn.
+
+ Topping up the reservoir
+
+ Use only high-quality fluid from an airtight container to top up the master-cylinder fluid reservoir. 
+
+Allow the new clutch fluid to stand, unshaken, for at least 24 hours before using, to allow any bubbles to dispel.
+
+Wipe away any dirt that may have collected around the reservoir cap, so that no specks drop in when you unscrew it.
+
+Remove the cap and check that its sealing ring is sound and that the air hole is clear.
+
+Top up to the correct level with new clutch fluid. After pouring 
+
+liquid
+
+, tightly replace the container lid, or moisture will get into the liquid and spoil it.
+
+ Fitting a bleed tube
+
+ Fit one end of the bleed tube over the cleaned bleed nipple on the slave cylinder.
+
+A bleed tube can be rubber or plastic, about 2 ft (600 mm) long and about 5 mm in diameter.
+
+Find the bleed nipple of the clutch slave cylinder — it may have a rubber or plastic cover to protect it from dirt.
+
+Remove the cover and clean the nipple thoroughly. Fit the end of the bleed tube securely over the nipple. It must be a tight, push-on fit.
+
+A plastic tube will be easier to fit if you first soften the end by immersing it in warm water.
+
+ One-man method
+
+Read more
+
+Adjusting the clutch
+
+To work efficiently, 
+the clutch
+ needs the right amount of play in the 
+linkage
+ between the foo...
+
+Checking and removing a clutch master cylinder
+
+If a 
+clutch
+ fails to disengage fully when the pedal is pressed, the problem may be the 
+clutch
+...
+
+Fitting new clutch seals and removing a slave cylinder
+
+Always renew the 
+seals
+ whenever you dismantle the 
+master cylinder
+ or 
+slave cylinder
+.
+
+How a car clutch works
+
+The first stage in the 
+transmission
+ of a car with a manual gearbox is the 
+clutch
+.
+
+We're making the ultimate video course.
+
+Start watching →
+
+You can preview the video course here

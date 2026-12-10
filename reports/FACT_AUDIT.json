@@ -1,0 +1,208 @@
+{
+ "checked": 580,
+ "flags": [
+  {
+   "id": "air-filter-role",
+   "idx": 2,
+   "part": "air-filter",
+   "fact": "The air filter supports proper engine operation.",
+   "verdict": "vague",
+   "why": "Too broad; it does not specify how the air filter supports operation.",
+   "correct": "The air filter removes dust, dirt, and debris from intake air to protect the engine and maintain proper airflow."
+  },
+  {
+   "id": "anti-roll-bar-failure",
+   "idx": 2,
+   "part": "anti-roll-bar",
+   "fact": "The car's cornering balance shifts, typically increasing understeer or oversteer depending on the axle affected.",
+   "verdict": "vague",
+   "why": "True but too loose; it does not specify which axle causes which balance change.",
+   "correct": "A broken front anti-roll bar typically shifts balance toward oversteer; a broken rear anti-roll bar typically shifts it toward understeer."
+  },
+  {
+   "id": "camshaft-failure",
+   "idx": 1,
+   "part": "camshaft",
+   "fact": "Affected cylinders lose compression and the engine misfires or stalls.",
+   "verdict": "vague",
+   "why": "Does not specify the camshaft fault or that compression loss is conditional.",
+   "correct": "If the camshaft fails or is mistimed, affected cylinders can lose compression, causing the engine to misfire or stall."
+  },
+  {
+   "id": "camshaft-function",
+   "idx": 1,
+   "part": "camshaft",
+   "fact": "The camshaft rotates at half the speed of the crankshaft.",
+   "verdict": "vague",
+   "why": "Omits the four-stroke qualifier; not true for all engines with camshafts.",
+   "correct": "In a four-stroke engine, the camshaft rotates at half the crankshaft speed."
+  },
+  {
+   "id": "damper-failure",
+   "idx": 2,
+   "part": "damper",
+   "fact": "Excessive body pitch and roll occur during braking, acceleration, and cornering.",
+   "verdict": "vague",
+   "why": "Does not mention dampers; excessive pitch and roll is a general symptom and too loose as a damper-specific fact.",
+   "correct": "Worn or failed dampers can allow excessive body pitch and roll during braking, acceleration, and cornering."
+  },
+  {
+   "id": "driveshaft-failure",
+   "idx": 2,
+   "part": "driveshaft",
+   "fact": "Vehicle may coast or stall when the driveshaft fails under load.",
+   "verdict": "vague",
+   "why": "Too loose: a broken shaft causes loss of drive/coast; a seized shaft can stall. 'May coast or stall' does not specify failure mode.",
+   "correct": "A broken driveshaft causes loss of drive so the vehicle coasts; a seized driveshaft can stall the engine."
+  },
+  {
+   "id": "electrical-overview",
+   "idx": 0,
+   "part": "electrical-overview",
+   "fact": "Turning the key closes a circuit to a starter motor, which cranks the engine at several hundred amps.",
+   "verdict": "wrong",
+   "why": "The key energizes the starter solenoid/relay, which closes the high-current circuit to the starter motor.",
+   "correct": "Turning the key energizes the starter solenoid/relay, which closes the high-current circuit to the starter motor; the starter motor then cranks the engine, drawing several hundred amps."
+  },
+  {
+   "id": "hvac-function",
+   "idx": 2,
+   "part": "hvac",
+   "fact": "A fan blows air over it, and the warmed air enters the cabin.",
+   "verdict": "vague",
+   "why": "The pronoun 'it' has no clear antecedent.",
+   "correct": "A fan blows air over the heater core, and the warmed air enters the cabin."
+  },
+  {
+   "id": "hvac-role",
+   "idx": 2,
+   "part": "hvac",
+   "fact": "A fan blows air over it, and the warmed air enters the cabin.",
+   "verdict": "vague",
+   "why": "The pronoun 'it' has no clear antecedent.",
+   "correct": "A fan blows air over the heater core, and the warmed air enters the cabin."
+  },
+  {
+   "id": "ignition-overview",
+   "idx": 0,
+   "part": "ignition-overview",
+   "fact": "The coil is an electromagnetic device that converts low-tension current from the battery to high-tension current [1].",
+   "verdict": "wrong",
+   "why": "It converts low voltage to high voltage; current is not 'tension,' and the secondary current is lower, not a high-tension current.",
+   "correct": "The coil is an electromagnetic device that converts the battery's low voltage into the high voltage needed for the spark plugs."
+  },
+  {
+   "id": "piston-function",
+   "idx": 2,
+   "part": "piston",
+   "fact": "The connecting rod converts piston linear motion into crankshaft rotation.",
+   "verdict": "wrong",
+   "why": "The connecting rod transmits force; the crankshaft converts reciprocating motion into rotation.",
+   "correct": "The connecting rod transmits force between the piston and crankshaft; the crankshaft converts piston linear motion into rotation."
+  },
+  {
+   "id": "starter-failure",
+   "idx": 0,
+   "part": "starter",
+   "fact": "Repair usually means replacing the starter or its worn parts.",
+   "verdict": "vague",
+   "why": "Too broad; 'worn parts' is unspecified.",
+   "correct": "Starter repair typically involves replacing the starter assembly or specific worn components such as the solenoid, brushes, or drive."
+  },
+  {
+   "id": "starter-failure",
+   "idx": 1,
+   "part": "starter",
+   "fact": "The starter can fail in a few ways.",
+   "verdict": "vague",
+   "why": "Too broad; it does not specify the failure modes.",
+   "correct": "The starter can fail due to a faulty solenoid, worn brushes, a damaged drive/Bendix, or an open/short in the motor windings."
+  },
+  {
+   "id": "starter-function",
+   "idx": 2,
+   "part": "starter",
+   "fact": "Only then does the motor spin.",
+   "verdict": "vague",
+   "why": "The referent of 'then' is missing, so the sequence is not gradeable as written.",
+   "correct": "Only after the solenoid contacts close does the starter motor spin."
+  },
+  {
+   "id": "starter-role",
+   "idx": 2,
+   "part": "starter",
+   "fact": "Only then does the motor spin.",
+   "verdict": "vague",
+   "why": "The referent of 'then' is missing, so the sequence is not gradeable as written.",
+   "correct": "Only after the solenoid contacts close does the starter motor spin."
+  },
+  {
+   "id": "transmission-overview",
+   "idx": 0,
+   "part": "transmission-overview",
+   "fact": "In an automatic car a torque converter does that job with fluid, and a set of planetary gears chooses ratios without interrupting power.",
+   "verdict": "vague",
+   "why": "The phrase 'that job' has no clear antecedent.",
+   "correct": "In an automatic car, a torque converter transmits engine power to the transmission using fluid, and a set of planetary gears chooses ratios without interrupting power."
+  },
+  {
+   "id": "unibody-failure",
+   "idx": 1,
+   "part": "unibody",
+   "fact": "The structure can fail in a few ways.",
+   "verdict": "vague",
+   "why": "Too general; it does not specify the failure modes.",
+   "correct": "The unibody structure can fail by bending, buckling, tearing, or separation at seams and joints."
+  },
+  {
+   "id": "unibody-function",
+   "idx": 1,
+   "part": "unibody",
+   "fact": "A driver would notice poor alignment, uneven tire wear, or a car that does not track straight.",
+   "verdict": "vague",
+   "why": "True symptoms but too general; does not specify they indicate unibody or structural damage.",
+   "correct": "A driver may notice poor alignment, uneven tire wear, or poor straight-line tracking as symptoms of unibody or structural damage."
+  },
+  {
+   "id": "unibody-role",
+   "idx": 1,
+   "part": "unibody",
+   "fact": "A driver would notice poor alignment, uneven tire wear, or a car that does not track straight.",
+   "verdict": "vague",
+   "why": "True symptoms but too general; does not specify they indicate unibody or structural damage.",
+   "correct": "A driver may notice poor alignment, uneven tire wear, or poor straight-line tracking as symptoms of unibody or structural damage."
+  },
+  {
+   "id": "wheel-rim-role",
+   "idx": 2,
+   "part": "wheel-rim",
+   "fact": "A driver would notice a hard ride, damaged sidewalls, or a tyre that loses pressure or comes off the wheel.",
+   "verdict": "vague",
+   "why": "It lists symptoms without stating the rim-width condition that causes them.",
+   "correct": "An overly wide rim can cause a hard ride, sidewall damage, pressure loss, or the tyre coming off the wheel."
+  }
+ ],
+ "changes": [
+  {
+   "id": "electrical-overview",
+   "part": "electrical-overview",
+   "old": "Turning the key closes a circuit to a starter motor, which cranks the engine at several hundred amps.",
+   "new": "Turning the key energizes the starter solenoid/relay, which closes the high-current circuit to the starter motor; the starter motor then cranks the engine, drawing several hundred amps.",
+   "why": "The key energizes the starter solenoid/relay, which closes the high-current circuit to the starter motor."
+  },
+  {
+   "id": "ignition-overview",
+   "part": "ignition-overview",
+   "old": "The coil is an electromagnetic device that converts low-tension current from the battery to high-tension current [1].",
+   "new": "The coil is an electromagnetic device that converts the battery's low voltage into the high voltage needed for the spark plugs.",
+   "why": "It converts low voltage to high voltage; current is not 'tension,' and the secondary current is lower, not a high-tension current."
+  },
+  {
+   "id": "piston-function",
+   "part": "piston",
+   "old": "The connecting rod converts piston linear motion into crankshaft rotation.",
+   "new": "The connecting rod transmits force between the piston and crankshaft; the crankshaft converts piston linear motion into rotation.",
+   "why": "The connecting rod transmits force; the crankshaft converts reciprocating motion into rotation."
+  }
+ ]
+}

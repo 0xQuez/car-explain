@@ -1,0 +1,14 @@
+{
+  "documents": 515,
+  "chunks": 8100,
+  "avg_chars": 1168,
+  "short_dropped": 4384,
+  "noise_sections": 238,
+  "duplicate_chunks": 315,
+  "noisy_chunks_dropped": 2089,
+  "overrides_applied": {
+    "dropped": 0,
+    "replaced": 1
+  },
+  "chunks_with_components": 8100
+}
